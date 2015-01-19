@@ -60,7 +60,7 @@ Andreas Behrend, University of Bonn, Germany (Sahar to ask)
 **Volha Bryl**, University of Mannheim, Germany (confirmed)  
 **Sarven Capadisli**, Bern University of Applied Sciences, Switzerland / University of Bonn, Germany (confirmed)  
 Jeremy Debattista (Christoph to ask)  
-**Laura Dragan (Angelo to ask)  **
+Laura Dragan (Angelo to ask)   
 **Kai Eckert**, University of Mannheim, Germany (confirmed)  
 Eero Hyvönen, Aalto University, Finland (Angelo to ask)  
 Alexander García Castro, American Psychological Association, USA (invited – Christoph to ask once more)  
