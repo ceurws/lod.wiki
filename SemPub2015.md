@@ -54,6 +54,20 @@ Participants will be asked to submit both their dataset and the translation of t
 Participants’ overall performance in a task will be defined as the average F-measure over all queries of the task, with all queries having equal weight. For computing precision and recall we will use an automated tool we have developed for the 2014 challenge; this tool will be publicly available during the training phase.
 As we expect the best results in Task 3 only when Task 1 and 2 have produced sufficient context for linking, we will evaluate Task 3 not only in the way explained so far, but also once for each combination of solutions submitted to Task 1 and Task 2 by forming the union of a Task 1 dataset and a Task 2 dataset, re-applying the link discovery machinery submitted by a Task 3 participant (which is expected to make use of the core vocabularies prescribed), finally evaluating the Task 3 dataset resulting from that in the way explained above, and determining the overall average precision, recall and F-measure values.
 We reserve the right to disqualify participants whose dataset dumps are different from what their information extraction tools create from the source data, who are not using the core vocabulary, or whose SPARQL queries implement something different from the natural language queries given in the task definitions.
+
+### Feedback and Discussions   
+A discussion group is open for participants to ask questions and to receive updates about the challenge (see link at bottom). Participants are invited to subscribe to this group as soon as possible and to communicate their intention to participate. They are also invited to use this channel to discuss problems in the input dataset and to suggest changes.
+
+### Judging and Prizes    
+After a first round of review, the Program Committee and the chairs will select a number of submissions conforming to the challenge requirements that will be invited to present their work.  
+
+### How to participate?
+Participants are required to submit:
+* Abstract: no more than 200 words.  
+* Description: It should explain the details of the automated annotation system, including why the system is innovative, how it uses Semantic Web technology, what features or functions the system provides, what design choices were made and what lessons were learned. The description should also summarize how participants have addressed the evaluation tasks. An outlook towards how the data could be consumed is appreciated but not strictly required. Papers must be submitted in PDF format, following the style of the Springer's Lecture Notes in Computer Science (LNCS) series (http://www.springer.com/computer/lncs/lncs+authors), and not exceeding 5 pages in length.  
+* The Linked Open Dataset produced by their tool on the evaluation dataset (as a file or as a URL, in Turtle or RDF/XML).   
+* A set of SPARQL queries that work on that LOD and correspond to the natural language queries provided as input.
+
 ### Challenge Committee
 **Aliaksandr Birukou**, Springer Verlag, Heidelberg, Germany   
 **Volha Bryl**, University of Mannheim, Germany    
@@ -68,8 +82,10 @@ We reserve the right to disqualify participants whose dataset dumps are differen
 **Jerome David**, INRIA, France      
 ### Organising Committee
 The four organizers complement each other w.r.t. their skills and their responsibilities for organizational and technical aspects of the challenge.  
-**Angelo Di Iorio** (assistant professor at the University of Bologna, Italy) is one of the organizers of 2014 SemPub challenge. He has several publications on semantic publishing, most of which on citation networks and characterization. He will be responsible for task 2 and will develop the evaluation tool.  
-**Anastasia Dimou** (PhD student at Ghent University, Belgium) participated in 2014 challenge. Her previous experience as a participant was fundamental for shaping this new edition. She also has a long experience in data mapping and interlinking, and analyzing and visualising research networks. She will be responsible for task 3.  
-**Christoph Lange** (senior postdoc at the University of Bonn and Fraunhofer IAIS, Germany) organized the 2014 SemPub as well. He is the CEUR-WS.org technical editor and has organized four editions of the SePublica workshop related to this challenge. He has a deep knowledge of both the challenge domain and the required technologies. Thus he will be in charge of deploying the input dataset (from last year’s edition) and coordinating task 1.  
-**Sahar Vahdati** (PhD student at the University of Bonn, Germany) is currently working on quality assessment of open courseware and is involved in projects for creating and maintaining research data. She will support the overall process of generating and curating all data used for the challenge.  
+**Angelo Di Iorio** (assistant professor at the University of Bologna, Italy)   
+**Anastasia Dimou** (PhD student at Ghent University, Belgium)   
+**Christoph Lange** (senior postdoc at the University of Bonn and Fraunhofer IAIS, Germany)  
+**Sahar Vahdati** (PhD student at the University of Bonn, Germany)   
 
+### ESWC Challenge Coordinator
+**Milan Stankovic** (Sepage & Universite Paris-Sorbonne, FR)
