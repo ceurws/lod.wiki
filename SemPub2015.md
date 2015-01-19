@@ -68,6 +68,18 @@ Participants are required to submit:
 * The Linked Open Dataset produced by their tool on the evaluation dataset (as a file or as a URL, in Turtle or RDF/XML).   
 * A set of SPARQL queries that work on that LOD and correspond to the natural language queries provided as input.
 
+### Important Dates  
+* February 2, 2015: Publication of the full description of tasks, rules and queries; publication of the training/testing dataset
+* February 16, 2015, 23:59 (Hawaii time): Deadline for making remarks to the training/testing dataset
+* February 18, 2015: Publication of the final training/testing dataset
+* **March 20, 2015, 23:59 (Hawaii time)**: Paper Submission
+* April 9, 2015, 23:59 (Hawaii time): Notification and invitation to submit task results
+* April 14, 2015: Publication of the evaluation dataset
+* April 17, 2015, 23:59 (Hawaii time): Results submission
+* April 24, 2015: Full paper camera-ready
+* **May 31 - June 4**, 2015: Challenge days
+
+
 ### Challenge Committee
 **Aliaksandr Birukou**, Springer Verlag, Heidelberg, Germany   
 **Volha Bryl**, University of Mannheim, Germany    
