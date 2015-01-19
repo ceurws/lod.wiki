@@ -9,6 +9,7 @@ Concrete quality indicators to be computed include the following:
 * If the authors of a workshop paper also published a related paper in the conference the workshop is attached to (in the same or in the next year), could indicate that this workshop is an incubator for high quality papers.
 * A workshop that attracts submissions of authors affiliated with an organisation that has many papers in the field could be considered to be of high quality.
 The best data produced in the 2015 challenge will be published at CEUR-WS.org to lay an even broader foundation for further challenges, extending quality assessment to, e.g., the social networks of researchers.
+
 ### Dataset
 The primary dataset used is the Linked Open Dataset that has been extracted from the CEUR-WS.org workshop proceedings (HTML tables of content and PDF papers) using the winning extraction tool of the 2014 challenge, plus its full original HTML and PDF source documents (for extracting further information). The most recent workshop proceedings metadata have explicitly been released under the CC0 open data license; for the older proceedings CEUR-WS.org has the permission to make that data accessible. In addition to the primary dataset, we use (as linking targets) existing Linked Open Datasets containing related information: DBLP, Semantic Web Dog Food, the Semantic Web Journal data, COLINDA, and further datasets available under open licenses. 
 
