@@ -1,0 +1,1 @@
+[[Semantic Publishing Challenge at ESWC 2015|SemPub2015]]
