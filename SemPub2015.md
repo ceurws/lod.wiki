@@ -17,26 +17,26 @@ The evaluation dataset will comprise a dataset of around 100 workshop proceeding
 ### Tasks
 Our challenge invites competition in one or more out of three tasks, which are independent from each other but are conceptually connected by taking into account increasingly more contextual information. Some tasks include sub-tasks but participants will compete in a task as a whole. They are encouraged to address all sub-tasks (even partially) to increase their chance to win.
 
-Task 1: Extraction and assessment of workshop proceedings information
+**Task 1: Extraction and assessment of workshop proceedings information**  
 Participants are required to extract information from a set of HTML tables of contents and PDF papers published in CEUR-WS.org workshop proceedings. The extracted information is expected to answer queries about the quality of these workshops, for instance by measuring growth, longevity, etc. The task is an extension of the Task 1 of the 2014 Challenge: we will reuse the most challenging quality indicators from last year’s challenge, others will be defined more precisely, others will be completely new. Last year’s results, with an F-measure of 0.67 for the winning solution, show a lot of room for improving information extraction.
  
-Task 2: Extracting contextual information from the full text of the papers
+**Task 2: Extracting contextual information from the full text of the papers**  
 Participants are required to extract information from the textual content of the paper. That information should provide a deeper understanding of the context in which a paper was written. The task will mainly require NLP and Entity Recognition techniques.
 
-Subtask 2a: Citation network and contexts
+**Subtask 2a: Citation network and contexts**  
 Participants are required to extract bibliographic references and to identify the papers cited in the input dataset. The produced LOD has to include not only basic information about each citation – bibliographic references, reference lists, number of citations, self-citations, etc. – but also citation contexts – the sentence(s) where each paper is cited. 
 The task builds on the experience of Task 2 of the 2014 challenge but we focus only on some aspects of the citations (for instance, we do not require participants to identify the reason why papers are cited, i.e. citation functions, which proved extremely difficult in 2014).
-Subtask 2b: Research grants and fundings
+**Subtask 2b: Research grants and fundings**  
 Participants are required to extract information about research grants and funding bodies that supported the work presented in the papers of the input dataset. The task requires NLP and Entity Recognition techniques and builds on the experience of Task 2 of 2014. This year, we will extend this task and define it as a dedicated subtask so that teams can focus on such a text-based analysis. 
-Subtask 2c: Affiliations
+**Subtask 2c: Affiliations**  
 Participants are required to extract information about the affiliations of the authors of the papers in the input dataset. The produced dataset must contain information about either affiliations as specified in the papers (extracted from PDF sources) or current affiliations (extracted for instance from ORCID). This task was partially explored in the 2014 challenge; this year the affiliations will be required to be disambiguated and interlinked to existing datasets, as described in Task 3.
 
-Task 3: Interlinking
+**Task 3: Interlinking**  
 Participants are required to interlink the CEUR-WS.org linked dataset with relevant datasets already existing at the Linked Open Data cloud. Task 3 can be accomplished either as a named entity recognition and disambiguation task (NLP based entity linking), or as an entity interlinking task, or as a combination of methods. Moreover, as triples are generated from different sources and due to different activities (NER, mapping, interlinking) tracking provenance information becomes increasingly important.
 The subtasks of Task 3 are as follows:
-Subtask 3a: Linking persons, events and organizations
+**Subtask 3a: Linking persons, events and organizations**  
 Persons acting e.g as authors of a publication or editors of a workshop, and their affiliations might already appear on other datasets of LOD, e.g. DBLP, Semantic Web Dog Food, or the new SpringerLink open conference portal dataset extracted from LNCS and other series. Similarly, events, e.g. as conferences and workshops, might also appear on the aforementioned datasets or at COLINDA and their venue at GeoNames or DBpedia datasets. All those entities should be identified, disambiguated and interlinked to their correspondences at other LOD datasets.
-Subtask 3b: Linking papers/citations and proceedings 
+**Subtask 3b: Linking papers/citations and proceedings **  
 Subtask 3b involves linking publications, either as papers of CEUR-WS proceedings or as citations, to their correspondences at other LOD datasets such as DBLP.
 Subtask 3c: Classifying papers and events to ACM CCS
 This task requires publications, either as papers in CEUR-WS proceedings or as citations, and events, such as conferences and workshops, to be classified according to the ACM Computing Classification Scheme (ACM CCS).
