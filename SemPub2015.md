@@ -55,27 +55,17 @@ Participants’ overall performance in a task will be defined as the average F-m
 As we expect the best results in Task 3 only when Task 1 and 2 have produced sufficient context for linking, we will evaluate Task 3 not only in the way explained so far, but also once for each combination of solutions submitted to Task 1 and Task 2 by forming the union of a Task 1 dataset and a Task 2 dataset, re-applying the link discovery machinery submitted by a Task 3 participant (which is expected to make use of the core vocabularies prescribed), finally evaluating the Task 3 dataset resulting from that in the way explained above, and determining the overall average precision, recall and F-measure values.
 We reserve the right to disqualify participants whose dataset dumps are different from what their information extraction tools create from the source data, who are not using the core vocabulary, or whose SPARQL queries implement something different from the natural language queries given in the task definitions.
 ### Challenge Committee
-Andreas Behrend, University of Bonn, Germany (Sahar to ask)  
 **Aliaksandr Birukou**, Springer Verlag, Heidelberg, Germany (confirmed)  
 **Volha Bryl**, University of Mannheim, Germany (confirmed)  
 **Sarven Capadisli**, Bern University of Applied Sciences, Switzerland / University of Bonn, Germany (confirmed)  
-Jeremy Debattista (Christoph to ask)  
 Laura Dragan (Angelo to ask)   
 **Kai Eckert**, University of Mannheim, Germany (confirmed)  
-Eero Hyvönen, Aalto University, Finland (Angelo to ask)  
-Alexander García Castro, American Psychological Association, USA (invited – Christoph to ask once more)  
-Robert Isele, Brox IT-Solutions GmbH, Germany (Christoph to ask – interlinking)  
-Maxim Kolchin, ITMO University, Saint-Petersburg, Russia (confirmed)  
+**Maxim Kolchin**, ITMO University, Saint-Petersburg, Russia (confirmed)  
 **Fedor Kozlov**, ITMO University, Saint-Petersburg, Russia (confirmed)  
 **Peep Küngas**, University of Tartu, Estonia (confirmed)  
-Phillip Lord, Newcastle University, UK (Christoph to ask)  
 **Philipp Mayr**, GESIS, Germany (confirmed)  
-Axel-Cyrille Ngonga Ngomo, University of Leipzig, Germany (Christoph to ask – interlinking)  
-Sebastian Schaffert (Angelo to ask)  
 **Jodi Schneider**, INRIA, France (confirmed)  
-Ruzica Piskac, Yale University, USA / CEUR-WS.org (invited – Christoph to ask once more)  
 **Michael Wagner**, Schloss Dagstuhl, Leibniz-Zentrum für Informatik, Germany (confirmed)  
-Jerome Euzenat, INRIA, France (invited)  
 **Jerome David**, INRIA, France (confirmed)     
 ### Organising Committee
 The four organizers complement each other w.r.t. their skills and their responsibilities for organizational and technical aspects of the challenge.  
