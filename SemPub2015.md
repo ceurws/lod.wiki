@@ -8,6 +8,7 @@ Concrete quality indicators to be computed include the following:
 * A workshop paper whose extensions have been published in a conference and in a journal possibly has interesting ideas.
 * If the authors of a workshop paper also published a related paper in the conference the workshop is attached to (in the same or in the next year), could indicate that this workshop is an incubator for high quality papers.
 * A workshop that attracts submissions of authors affiliated with an organisation that has many papers in the field could be considered to be of high quality.  
+
 The best data produced in the 2015 challenge will be published at CEUR-WS.org to lay an even broader foundation for further challenges, extending quality assessment to, e.g., the social networks of researchers.
 
 ### Dataset
