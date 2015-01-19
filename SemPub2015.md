@@ -25,7 +25,7 @@ Participants are required to extract information from the textual content of the
 
 **Subtask 2a: Citation network and contexts**  
 Participants are required to extract bibliographic references and to identify the papers cited in the input dataset. The produced LOD has to include not only basic information about each citation – bibliographic references, reference lists, number of citations, self-citations, etc. – but also citation contexts – the sentence(s) where each paper is cited. 
-The task builds on the experience of Task 2 of the 2014 challenge but we focus only on some aspects of the citations (for instance, we do not require participants to identify the reason why papers are cited, i.e. citation functions, which proved extremely difficult in 2014).
+The task builds on the experience of Task 2 of the 2014 challenge but we focus only on some aspects of the citations (for instance, we do not require participants to identify the reason why papers are cited, i.e. citation functions, which proved extremely difficult in 2014).  
 **Subtask 2b: Research grants and fundings**  
 Participants are required to extract information about research grants and funding bodies that supported the work presented in the papers of the input dataset. The task requires NLP and Entity Recognition techniques and builds on the experience of Task 2 of 2014. This year, we will extend this task and define it as a dedicated subtask so that teams can focus on such a text-based analysis. 
 **Subtask 2c: Affiliations**  
