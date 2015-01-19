@@ -55,18 +55,17 @@ Participants’ overall performance in a task will be defined as the average F-m
 As we expect the best results in Task 3 only when Task 1 and 2 have produced sufficient context for linking, we will evaluate Task 3 not only in the way explained so far, but also once for each combination of solutions submitted to Task 1 and Task 2 by forming the union of a Task 1 dataset and a Task 2 dataset, re-applying the link discovery machinery submitted by a Task 3 participant (which is expected to make use of the core vocabularies prescribed), finally evaluating the Task 3 dataset resulting from that in the way explained above, and determining the overall average precision, recall and F-measure values.
 We reserve the right to disqualify participants whose dataset dumps are different from what their information extraction tools create from the source data, who are not using the core vocabulary, or whose SPARQL queries implement something different from the natural language queries given in the task definitions.
 ### Challenge Committee
-**Aliaksandr Birukou**, Springer Verlag, Heidelberg, Germany (confirmed)  
-**Volha Bryl**, University of Mannheim, Germany (confirmed)  
-**Sarven Capadisli**, Bern University of Applied Sciences, Switzerland / University of Bonn, Germany (confirmed)  
-Laura Dragan (Angelo to ask)   
-**Kai Eckert**, University of Mannheim, Germany (confirmed)  
-**Maxim Kolchin**, ITMO University, Saint-Petersburg, Russia (confirmed)  
-**Fedor Kozlov**, ITMO University, Saint-Petersburg, Russia (confirmed)  
-**Peep Küngas**, University of Tartu, Estonia (confirmed)  
-**Philipp Mayr**, GESIS, Germany (confirmed)  
-**Jodi Schneider**, INRIA, France (confirmed)  
-**Michael Wagner**, Schloss Dagstuhl, Leibniz-Zentrum für Informatik, Germany (confirmed)  
-**Jerome David**, INRIA, France (confirmed)     
+**Aliaksandr Birukou**, Springer Verlag, Heidelberg, Germany   
+**Volha Bryl**, University of Mannheim, Germany    
+**Sarven Capadisli**, Bern University of Applied Sciences, Switzerland / University of Bonn, Germany   
+**Kai Eckert**, University of Mannheim, Germany     
+**Maxim Kolchin**, ITMO University, Saint-Petersburg, Russia   
+**Fedor Kozlov**, ITMO University, Saint-Petersburg, Russia    
+**Peep Küngas**, University of Tartu, Estonia    
+**Philipp Mayr**, GESIS, Germany     
+**Jodi Schneider**, INRIA, France   
+**Michael Wagner**, Schloss Dagstuhl, Leibniz-Zentrum für Informatik, Germany   
+**Jerome David**, INRIA, France      
 ### Organising Committee
 The four organizers complement each other w.r.t. their skills and their responsibilities for organizational and technical aspects of the challenge.  
 **Angelo Di Iorio** (assistant professor at the University of Bologna, Italy) is one of the organizers of 2014 SemPub challenge. He has several publications on semantic publishing, most of which on citation networks and characterization. He will be responsible for task 2 and will develop the evaluation tool.  
