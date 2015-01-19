@@ -7,7 +7,7 @@ Concrete quality indicators to be computed include the following:
 * A workshop whose organisers have previously published many articles on the subject of the workshop possibly has a high quality.
 * A workshop paper whose extensions have been published in a conference and in a journal possibly has interesting ideas.
 * If the authors of a workshop paper also published a related paper in the conference the workshop is attached to (in the same or in the next year), could indicate that this workshop is an incubator for high quality papers.
-* A workshop that attracts submissions of authors affiliated with an organisation that has many papers in the field could be considered to be of high quality.
+* A workshop that attracts submissions of authors affiliated with an organisation that has many papers in the field could be considered to be of high quality.  
 The best data produced in the 2015 challenge will be published at CEUR-WS.org to lay an even broader foundation for further challenges, extending quality assessment to, e.g., the social networks of researchers.
 
 ### Dataset
@@ -27,7 +27,7 @@ Participants are required to extract information from the textual content of the
 Participants are required to extract bibliographic references and to identify the papers cited in the input dataset. The produced LOD has to include not only basic information about each citation – bibliographic references, reference lists, number of citations, self-citations, etc. – but also citation contexts – the sentence(s) where each paper is cited. 
 The task builds on the experience of Task 2 of the 2014 challenge but we focus only on some aspects of the citations (for instance, we do not require participants to identify the reason why papers are cited, i.e. citation functions, which proved extremely difficult in 2014).  
 **Subtask 2b: Research grants and fundings**  
-Participants are required to extract information about research grants and funding bodies that supported the work presented in the papers of the input dataset. The task requires NLP and Entity Recognition techniques and builds on the experience of Task 2 of 2014. This year, we will extend this task and define it as a dedicated subtask so that teams can focus on such a text-based analysis. 
+Participants are required to extract information about research grants and funding bodies that supported the work presented in the papers of the input dataset. The task requires NLP and Entity Recognition techniques and builds on the experience of Task 2 of 2014. This year, we will extend this task and define it as a dedicated subtask so that teams can focus on such a text-based analysis.     
 **Subtask 2c: Affiliations**  
 Participants are required to extract information about the affiliations of the authors of the papers in the input dataset. The produced dataset must contain information about either affiliations as specified in the papers (extracted from PDF sources) or current affiliations (extracted for instance from ORCID). This task was partially explored in the 2014 challenge; this year the affiliations will be required to be disambiguated and interlinked to existing datasets, as described in Task 3.
 
