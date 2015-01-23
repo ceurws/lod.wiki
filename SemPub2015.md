@@ -91,7 +91,9 @@ Participants are required to submit:
 **Philipp Mayr**, GESIS, Germany     
 **Jodi Schneider**, INRIA, France   
 **Michael Wagner**, Schloss Dagstuhl, Leibniz-Zentrum für Informatik, Germany   
-**Jerome David**, INRIA, France      
+**Jerome David**, INRIA, France    
+**Selver Softic**, Graz University of Technology Austria  
+  
 ### Organising Committee
 The four organizers complement each other w.r.t. their skills and their responsibilities for organizational and technical aspects of the challenge.  
 **Angelo Di Iorio** (assistant professor at the University of Bologna, Italy)   
