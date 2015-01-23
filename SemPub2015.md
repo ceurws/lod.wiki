@@ -91,6 +91,7 @@ Participants are required to submit:
 **Philipp Mayr**, GESIS, Germany     
 **Jodi Schneider**, INRIA, France   
 **Michael Wagner**, Schloss Dagstuhl, Leibniz-Zentrum für Informatik, Germany   
+**Jérôme Euzenat**, INRIA, France  
 **Jerome David**, INRIA, France    
 **Selver Softic**, Graz University of Technology Austria  
   
