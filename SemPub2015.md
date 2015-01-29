@@ -94,19 +94,20 @@ We invite the potential participants to subscribe to our mailing list at https:/
 
 ### Program Committee
 * **Aliaksandr Birukou**, Springer Verlag, Heidelberg, Germany
+* **Lukasz Bolikowski**, Centre for Open Science, ICM, University of Warsaw, Poland
 * **Volha Bryl**, University of Mannheim, Germany
 * **Sarven Capadisli**, Bern University of Applied Sciences, Switzerland / University of Bonn, Germany
 * **Paolo Ciancarini**, University of Bologna
+* **Jerome David**, INRIA, France
 * **Kai Eckert**, University of Mannheim, Germany
+* **Jérôme Euzenat**, INRIA, France
 * **Maxim Kolchin**, ITMO University, Saint-Petersburg, Russia
 * **Fedor Kozlov**, ITMO University, Saint-Petersburg, Russia
 * **Peep Küngas**, University of Tartu, Estonia
 * **Philipp Mayr**, GESIS, Germany
 * **Jodi Schneider**, INRIA, France
-* **Michael Wagner**, Schloss Dagstuhl, Leibniz-Zentrum für Informatik, Germany
-* **Jérôme Euzenat**, INRIA, France
-* **Jerome David**, INRIA, France
 * **Selver Softic**, Graz University of Technology Austria
+* **Michael Wagner**, Schloss Dagstuhl, Leibniz-Zentrum für Informatik, Germany
 
 We are inviting further members.
 
