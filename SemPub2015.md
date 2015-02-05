@@ -27,16 +27,16 @@ Further details about the organization will be provided [in the Challenge wiki](
 
 The Challenge will include three tasks:
 
-**Task 1: Extraction and assessment of workshop proceedings information**
+**[[Task 1: Extraction and assessment of workshop proceedings information|Task1]]**
 
 Participants are required to extract information from a set of HTML tables of contents and PDF papers published in the [CEUR-WS.org workshop proceedings](http://ceur-ws.org). The extracted information is expected to answer queries about the quality of these workshops, for instance by measuring growth, longevity, etc. The task is an extension of the Task 1 of the 2014 Challenge: we will reuse the most challenging quality indicators from last year’s challenge, others will be defined more precisely, others will be completely new.
 
-**Task 2: Extracting contextual information from the full text of the papers**
+**[[Task 2: Extracting contextual information from the full text of the papers|Task2]]**
 
 Participants are required to extract information from the textual content of the paper. That information should provide a deeper understanding of the context in which it was written. 
 In particular, the extracted information is expected to answer queries about authors’ affiliations and research institutions, research grants and funding bodies, and related works (papers presented in the same venue, addressing similar issues, etc.). The task mainly requires NLP and Entity Recognition techniques.
 
-**Task 3: Interlinking**
+**[[Task 3: Interlinking|Task3]]**
 
 Participants are required to interlink the CEUR-WS.org linked dataset with relevant datasets already existing in the [Linked Open Data cloud](http://lod-cloud.net). In particular, they are expected to interlink persons, papers, events, organizations and publications. All these entities should be identified, disambiguated and interlinked to their correspondences at other LOD datasets. Task 3 can be accomplished either as a named entity recognition and disambiguation task (NLP based entity linking), or as an entity interlinking task, or as a combination of methods.
 
