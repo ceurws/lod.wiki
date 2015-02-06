@@ -5,7 +5,7 @@
 ## News ##
 **The Challenge is open! Please subscribe to [the mailing list](#mailing-list) to be kept up to date.**
 
-**Training dataset and full description of tasks and queries coming on February 5th.**
+**Training dataset and full description of tasks and queries coming soon!**
 
 ### Motivation and objectives
 
