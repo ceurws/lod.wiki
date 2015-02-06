@@ -238,7 +238,7 @@ Same as the training dataset TD1, plus … (to be announced)
 
 List of URLs for one-time download (only those in addition to TD1; please also download the TD1 list above): …
 
-# Queries
+## Queries
 
 Participants are required to produce a dataset for answering the following queries, roughly ordered by difficulty: 
 
