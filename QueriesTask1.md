@@ -1,0 +1,639 @@
+# Queries for [[Task 1|Task1]] of the [[Semantic Publishing Challenge|SemPub2015]]
+
+More details and explanations will be gradually added to this page. Participants are invited to use [[the mailing list|SemPub2015#mailing-list]] to comment, to ask questions, and to and get in touch with chairs and other participants.
+
+## General information and rules
+
+Participants are required to translate the input queries into SPARQL queries that can be executed against the produced LOD. The dataset can use any vocabulary but the query result output must conform with the rules described on this page.
+
+Some preliminary information and general rules:
+
+* **queries must produce a CSV output, according to the rules detailed below**. The evaluation will be performed automatically by comparing this output (on the evaluation dataset) with the expected results.
+* IRIs of workshop volumes and papers must follow the following naming convention:
+
+| type of resource | URI example                         |
+|------------------|-------------------------------------|
+| workshop volume  | http://ceur-ws.org/Vol-1010/        |
+| paper            | http://ceur-ws.org/Vol-1099/#paper3 |
+
+Papers have fragment IDs like <code>paper3</code> in the most recently published workshop proceedings.  When processing older workshop proceedings, please derive such IDs from the filenames of the papers (e.g. <code>paper3.pdf</code> → <code>paper3</code>).
+
+* IRIs of other resources (e.g. persons) must also be within the http://ceur-ws.org/ namespace, but in a path separate from http://ceur-ws.org/Vol-NNN/ for any number NNN.
+* **All data relevant for the queries and available in the input dataset must be extracted and produced as output.** Though the evaluation mechanisms will be implemented so as to take minor differences into account and to normalize them, participants are asked to extract as much as information as possible. Further details are given below for each query.
+
+We do not provide further explanations for queries whose output looks clear. If they are not or there is any other issue, please feel free to ask.
+
+## Query Results Output
+
+* The order of output records does not matter.
+* Unless explicitly specified below, the documents in the training/evaluation dataset are the only source of information that should be processed in order to answer a query.  This means, e.g., that, unless explicitly specified, we do not take into account workshops that have not been published with CEUR-WS.org.
+* When the expected result is of type xsd:decimal, we tolerate deviations of 0.01.
+
+# Queries
+
+# Query Q1.1: Editors of a Proceedings Volume
+**Query:** List the full names of all editors of the proceedings of workshop *W*
+
+**Expected output format (CSV):**
+
+    workshop-iri,editor-name
+    <IRI>,rdfs:Literal
+    [...]
+
+
+## Example in TD
+
+Use these values for *W* in the query; run the query for all values at once using *OR*:
+* http://ceur-ws.org/Vol-1085/
+* http://ceur-ws.org/Vol-1008/
+* http://ceur-ws.org/Vol-1/
+
+**CSV output:**
+
+    workshop-iri,editor-name
+    <http://ceur-ws.org/Vol-1085/>,"Marc Aiguier"
+    <http://ceur-ws.org/Vol-1085/>,"Frédéric Boulanger"
+    <http://ceur-ws.org/Vol-1085/>,"Daniel Krob"
+    <http://ceur-ws.org/Vol-1085/>,"Clotilde Marchal"
+    <http://ceur-ws.org/Vol-1008/>,"Gioele Barabucci"
+    <http://ceur-ws.org/Vol-1008/>,"Uwe M. Borghoff"
+    <http://ceur-ws.org/Vol-1008/>,"Angelo Di Iorio"
+    <http://ceur-ws.org/Vol-1008/>,"Sonja Maier"
+    <http://ceur-ws.org/Vol-1/>,"Franz Baader"
+    <http://ceur-ws.org/Vol-1/>,"Martin Buchheit"
+    <http://ceur-ws.org/Vol-1/>,"Manfred A. Jeusfeld"
+    <http://ceur-ws.org/Vol-1/>,"Werner Nutt"
+
+
+# Query Q1.2: Numbers of Papers in a Workshop
+**Query:** Count the number of papers in workshop *W*
+
+**Expected output format (CSV):**
+
+    workshop-iri,paper-count
+    <IRI>,xsd:integer
+    [...]
+
+
+## Example in TD
+
+Use these values for *W* in the query; run the query for all values at once using *OR*:
+* http://ceur-ws.org/Vol-979/
+* http://ceur-ws.org/Vol-1008/
+* http://ceur-ws.org/Vol-994/
+* http://ceur-ws.org/Vol-1/
+
+**CSV output:**
+
+    workshop-iri,paper-count
+    <http://ceur-ws.org/Vol-1008/>,"8"^^xsd:integer
+    <http://ceur-ws.org/Vol-994/>,"8"^^xsd:integer
+    <http://ceur-ws.org/Vol-979/>,"11"^^xsd:integer
+    <http://ceur-ws.org/Vol-1/>,"15"^^xsd:integer
+
+
+## Notes
+
+* http://ceur-ws.org/Vol-979/ has a single list of papers.
+* In http://ceur-ws.org/Vol-1008/ the first link is to “preface”, not to a proper paper.
+* http://ceur-ws.org/Vol-994/ has some links to “auxiliary” papers that don't count as proper workshop papers.
+* In http://ceur-ws.org/Vol-1/ the papers are grouped by session; the first link is to “introduction”, not to a proper paper.
+
+# Query Q1.3: Authors of Papers
+**Query:** List the full names of all authors who have (co-)authored a paper in workshop *W*
+
+**Expected output format (CSV):**
+
+    workshop-iri,author-name
+    <IRI>,rdfs:Literal
+    [...]
+
+
+## Example in TD
+
+Use these values for *W* in the query; run the query for all values at once using *OR*:
+* http://ceur-ws.org/Vol-1085/
+* http://ceur-ws.org/Vol-994/
+
+**CSV output:**
+
+    workshop-iri,author-name
+    <http://ceur-ws.org/Vol-1085/>,"Alfredo Gomez"
+    <http://ceur-ws.org/Vol-1085/>,"André Ayoun"
+    <http://ceur-ws.org/Vol-1085/>,"Armin Hasse"
+    <http://ceur-ws.org/Vol-1085/>,"Arne Herberg"
+    <http://ceur-ws.org/Vol-1085/>,"Benoit Fonck"
+    <http://ceur-ws.org/Vol-1085/>,"Cees Michielsen"
+    <http://ceur-ws.org/Vol-1085/>,"Fabien Retho"
+    <http://ceur-ws.org/Vol-1085/>,"Fabio Roda"
+    <http://ceur-ws.org/Vol-1085/>,"Fernand Quartier",
+    <http://ceur-ws.org/Vol-1085/>,"Frederic Manon"
+    <http://ceur-ws.org/Vol-1085/>,"Gianni Inzerillo"
+    <http://ceur-ws.org/Vol-1085/>,"Guillaume Auriol"  
+    <http://ceur-ws.org/Vol-1085/>,"Hamid Demmou"
+    <http://ceur-ws.org/Vol-1085/>,"Hichem Smaoui"
+    <http://ceur-ws.org/Vol-1085/>,"Imad Sanduka"
+    <http://ceur-ws.org/Vol-1085/>,"Jean-Claude Vannier"
+    <http://ceur-ws.org/Vol-1085/>,"Kristin Paetzold"
+    <http://ceur-ws.org/Vol-1085/>,"Mikhail Belov"
+    <http://ceur-ws.org/Vol-1085/>,"Nabil Sadou"
+    <http://ceur-ws.org/Vol-1085/>,"Nicolas Daclin"
+    <http://ceur-ws.org/Vol-1085/>,"Olivier Rosec"
+    <http://ceur-ws.org/Vol-1085/>,"Pascal Rivière"
+    <http://ceur-ws.org/Vol-1085/>,"Philippe Dessante"
+    <http://ceur-ws.org/Vol-1085/>,"Roman Obermaisser"
+    <http://ceur-ws.org/Vol-1085/>,"Romaric Guillerm"
+    <http://ceur-ws.org/Vol-1085/>,"Thierry Sop Njindam"
+    <http://ceur-ws.org/Vol-1085/>,"Tim Lochow"
+    <http://ceur-ws.org/Vol-1085/>,"Torsten Metzler"
+    <http://ceur-ws.org/Vol-1085/>,"Udo Lindemann"
+    <http://ceur-ws.org/Vol-1085/>,"Vikas Shukla"
+    <http://ceur-ws.org/Vol-1085/>,"Vincent Chapurlat"
+    <http://ceur-ws.org/Vol-1085/>,"Yann Hourdel"
+    <http://ceur-ws.org/Vol-994/>,"Aleix Garrido"
+    <http://ceur-ws.org/Vol-994/>,"Alexander Garcia"
+    <http://ceur-ws.org/Vol-994/>,"Andrea Giovanni Nuzzolese"
+    <http://ceur-ws.org/Vol-994/>,"Angelo Di Iorio"
+    <http://ceur-ws.org/Vol-994/>,"Chris Mavergames"
+    <http://ceur-ws.org/Vol-994/>,"Christian Pietsch"
+    <http://ceur-ws.org/Vol-994/>,"Cord Wiljes"
+    <http://ceur-ws.org/Vol-994/>,"Dietrich Rebholz-Schuhmann"
+    <http://ceur-ws.org/Vol-994/>,"Esteban García-Cuesta"
+    <http://ceur-ws.org/Vol-994/>,"Florian Lier"
+    <http://ceur-ws.org/Vol-994/>,"Johanna Vompras"
+    <http://ceur-ws.org/Vol-994/>,"José Enrique Ruiz"
+    <http://ceur-ws.org/Vol-994/>,"José Manuel Gómez-Pérez"
+    <http://ceur-ws.org/Vol-994/>,"Jun Zhao"
+    <http://ceur-ws.org/Vol-994/>,"Leyla Jael García Castro"
+    <http://ceur-ws.org/Vol-994/>,"Lindsay Marshall"
+    <http://ceur-ws.org/Vol-994/>,"Lorne Becker"
+    <http://ceur-ws.org/Vol-994/>,"Najko Jahn"
+    <http://ceur-ws.org/Vol-994/>,"Paul Groth"
+    <http://ceur-ws.org/Vol-994/>,"Peter Murray-Rust"
+    <http://ceur-ws.org/Vol-994/>,"Philipp Cimiano"
+    <http://ceur-ws.org/Vol-994/>,"Phillip Lord"
+    <http://ceur-ws.org/Vol-994/>,"Rafael Berlanga"
+    <http://ceur-ws.org/Vol-994/>,"Sara Magliacane"
+    <http://ceur-ws.org/Vol-994/>,"Silver Oliver"
+    <http://ceur-ws.org/Vol-994/>,"Silvio Peroni"
+    <http://ceur-ws.org/Vol-994/>,"Thilo Paul-Stueve"
+
+
+## Notes
+
+* http://ceur-ws.org/Vol-994/ has some links to “auxiliary” papers that don't count as proper workshop papers.
+* Both http://ceur-ws.org/Vol-1085/ and http://ceur-ws.org/Vol-994/ use RDFa, but only the microformat markup distinguishes a proceedings preface, which doesn't count as a paper, from the proper papers.
+* http://ceur-ws.org/Vol-994/ has some links to “auxiliary” papers that don't count as proper papers.
+* Also be prepared to process tables of contents that don't use RDFa or microformats.  They obviously use different markup for the authors.
+
+# Query Q1.4: Length of Papers
+**Query:** Compute the average length (in numbers of pages) of a paper in workshop *W*
+
+**Expected output format (CSV):**
+
+    workshop-iri,avg-page-count
+    <IRI>,xsd:integer
+    [...]
+
+## Example in TD
+
+Use these values for *W* in the query; run the query for all values at once using *OR*:
+* http://ceur-ws.org/Vol-1085/
+* http://ceur-ws.org/Vol-994/
+
+**CSV output:**
+
+    workshop-iri,avg-page-count
+    <http://ceur-ws.org/Vol-1085/>,"11.93333333333333"^^xsd:decimal
+    <http://ceur-ws.org/Vol-994/>,"10.125"^^xsd:decimal
+
+
+## Notes
+
+* The papers of http://ceur-ws.org/Vol-1085/ always start on odd pages.
+* The page counting in http://ceur-ws.org/Vol-994/ doesn't start from 1.
+* http://ceur-ws.org/Vol-1085/ and http://ceur-ws.org/Vol-994/ use RDFa.  Also be prepared to process tables of contents that don't use RDFa or microformats.  They obviously use different markup for the page numbers.
+* Page numbers in tables of contents are optional at CEUR-WS.org.  You only need to be able to answer this query for proceedings volumes that use page numbers; we do not ask you to determine the length of the paper PDF documents.
+
+# Query Q1.5: Publication Turnaround
+**Query:** Find out whether the proceedings of workshop *W* were published on CEUR-WS.org before the workshop took place.
+
+**Expected output format (CSV):**
+
+    workshop-iri,published-before
+    <IRI>,xsd:boolean
+    [...]
+
+
+## Example in TD
+
+Use these values for *W* in the query; run the query for all values at once using *OR*:
+* http://ceur-ws.org/Vol-1085/
+* http://ceur-ws.org/Vol-1/
+
+**CSV output:**
+
+    workshop-iri,published-before
+    <http://ceur-ws.org/Vol-1085/>,"true"^^xsd:boolean
+    <http://ceur-ws.org/Vol-1/>,"false"^^xsd:boolean
+
+
+## Notes
+
+Old proceedings volumes do not have a separate “published” date, but only a “submitted” date.  For them, the “published” information is only available from the [http://ceur-ws.org/ main index].
+
+# Query Q1.6: Previous Editions of a Workshop
+**Query:** Identify all editions that the workshop series titled *T* has published with CEUR-WS.org
+
+**Expected output format (CSV):**
+
+    workshop-title,edition-iri
+    rdfs:Literal,<IRI>
+    [...]
+
+
+## Example in TD
+
+Use these values for *T* in the query; run the query for all values at once using *OR*:
+* "Linked Data on the Web"
+* "Workshop on Modular Ontologies"
+
+**CSV output:**
+
+    workshop-title,edition-iri
+    "Linked Data on the Web",<http://ceur-ws.org/Vol-996/>
+    "Linked Data on the Web",<http://ceur-ws.org/Vol-937/>
+    "Linked Data on the Web",<http://ceur-ws.org/Vol-813/>
+    "Linked Data on the Web",<http://ceur-ws.org/Vol-628/>
+    "Linked Data on the Web",<http://ceur-ws.org/Vol-538/>
+    "Linked Data on the Web",<http://ceur-ws.org/Vol-369/>
+    "Workshop on Modular Ontologies",<http://ceur-ws.org/Vol-1081/>
+    "Workshop on Modular Ontologies",<http://ceur-ws.org/Vol-875/>
+    "Workshop on Modular Ontologies",<http://ceur-ws.org/Vol-315/>
+    "Workshop on Modular Ontologies",<http://ceur-ws.org/Vol-232/>
+
+
+## Notes
+
+Implement the query by looking for workshop title strings that *start* with the value given for *T*.
+
+# Query Q1.7: Chairs over the History of a Workshop
+**Query:** Identify the full names of those chairs of the workshop series titled *T* that have so far been a chair in every edition of the workshop that was published with CEUR-WS.org
+
+**Expected output format (CSV):**
+
+    workshop-title,chair-name
+    rdfs:Literal,rdfs:Literal
+    [...]
+
+
+## Example in TD
+
+Use these values for *T* in the query; run the query for all values at once using *OR*:
+* "Linked Data on the Web"
+* "Semantic Publishing"
+* "URSW"
+
+**CSV output:**
+
+    workshop-title,chair-name
+    "Linked Data on the Web","Christian Bizer"
+    "Linked Data on the Web","Tom Heath"
+    "Linked Data on the Web","Tim Berners-Lee"
+    "Semantic Publishing","Alexander García Castro"
+    "Semantic Publishing","Christoph Lange"
+    "URSW","Paulo C. G. da Costa"
+    "URSW","Michael Pool"
+
+## Notes
+
+Implement the query by looking for workshop title strings that *start* with the value given for *T*.
+
+# Query Q1.8: All Workshops of a Conference
+**Query:** Identify all CEUR-WS.org proceedings volumes in which papers of workshops of conference *C* in year *Y* were published
+
+**Expected output format (CSV):**
+
+    conference-acronym,year,volume-iri
+    rdfs:Literal,xsd:integer,<IRI>
+    [...]
+
+
+## Example in TD
+
+Use these values in the query; run the query for all values at once using *OR*:
+* *C* = "LPNMR" and *Y* = 2013
+* *C* = "WWW" and *Y* = 2012
+
+**CSV output:**
+
+    conference-acronym,year,volume-iri
+    "LPNMR","2013"^^xsd:integer,<http://ceur-ws.org/Vol-1081/>
+    "LPNMR","2013"^^xsd:integer,<http://ceur-ws.org/Vol-1044/>
+    "WWW","2012"^^xsd:integer,<http://ceur-ws.org/Vol-937/>
+    "WWW","2012"^^xsd:integer,<http://ceur-ws.org/Vol-869/>
+    "WWW","2012"^^xsd:integer,<http://ceur-ws.org/Vol-859/>
+    "WWW","2012"^^xsd:integer,<http://ceur-ws.org/Vol-840/>
+    "WWW","2012"^^xsd:integer,<http://ceur-ws.org/Vol-838/>
+
+
+## Notes
+
+Conferences may be abbreviated in different ways, e.g. "CCCCYYYY", "CCCC YYYY" or "CCCC'YY".
+
+# Query Q1.9: Paper Co-Authored by Chairs
+**Query:** Identify those papers of workshop *W* that were (co-)authored by at least one chair of the workshop
+
+**Expected output format (CSV):**
+
+    workshop-iri,paper-iri
+    <IRI>,<IRI>
+    [...]
+
+
+## Example in TD
+
+Use these values for *W* in the query; run the query for all values at once using *OR*:
+* http://ceur-ws.org/Vol-1081/
+* http://ceur-ws.org/Vol-1008/
+* http://ceur-ws.org/Vol-721/
+* http://ceur-ws.org/Vol-1/
+
+**CSV output:**
+
+    workshop-iri,paper-iri
+    <http://ceur-ws.org/Vol-1081/>,<http://ceur-ws.org/Vol-1081/#womo2013_regular_paper_4>
+    <http://ceur-ws.org/Vol-721/>,<http://ceur-ws.org/Vol-721/#paper-01>
+    <http://ceur-ws.org/Vol-721/>,<http://ceur-ws.org/Vol-721/#paper-04>
+    <http://ceur-ws.org/Vol-1/>,<http://ceur-ws.org/Vol-1/#buchheit-et-al-long>
+    <http://ceur-ws.org/Vol-1/>,<http://ceur-ws.org/Vol-1/#jeusfeld-long>
+
+## Notes
+
+* http://ceur-ws.org/Vol-1081/ also list the proceedings, but they do not count as a paper.
+* http://ceur-ws.org/Vol-1008/ does not have a paper that was co-authored by a chair.
+* http://ceur-ws.org/Vol-1/ lists the full names of chairs but only initials for authors.  For answering this query you may assume that, if a proceedings volume's table of contents mentions a person “R. D. Fuller” and only one fully named person “R* D* Fuller” (e.g. “Ronald David Fuller”), these two are the same.
+
+# Query Q1.10: Invited Authors
+**Query:** List the full names of all authors of invited papers in workshop *W*
+
+**Expected output format (CSV):**
+
+    workshop-iri,author-name
+    <IRI>,rdfs:Literal
+    [...]
+
+
+## Example in TD
+
+Use these values for *W* in the query; run the query for all values at once using *OR*:
+* http://ceur-ws.org/Vol-1085/
+* http://ceur-ws.org/Vol-1081/
+* http://ceur-ws.org/Vol-1008/
+* http://ceur-ws.org/Vol-875/
+* http://ceur-ws.org/Vol-1/
+
+**CSV output:**
+
+    workshop-iri,author-name
+    <http://ceur-ws.org/Vol-1081/>,"Till Mossakowski"
+    <http://ceur-ws.org/Vol-1081/>,"Oliver Kutz"
+    <http://ceur-ws.org/Vol-1081/>,"Mihai Codescu"
+    <http://ceur-ws.org/Vol-1081/>,"Christoph Lange"
+    <http://ceur-ws.org/Vol-1081/>,"George A. Vouros"
+    <http://ceur-ws.org/Vol-1008/>,"Ethan Munson"
+    <http://ceur-ws.org/Vol-875/>,"Thomas Eiter"
+    <http://ceur-ws.org/Vol-875/>,"Luciano Serafini"
+    <http://ceur-ws.org/Vol-1/>,"M. Lenzerini"
+    <http://ceur-ws.org/Vol-1/>,"M. Scholl"
+
+## Notes
+
+* http://ceur-ws.org/Vol-1085/ has not had an invited paper.
+* Some workshops dedicate one session to invited papers, which is, if microformat markup is used in the table of contents, marked up as *CEURSESSION*.
+* Invited papers may also be listed as “invited *talks*” (e.g. in Vol-875 and Vol-1) or “keynotes”.
+
+# Query Q1.11: Number of Editions of a Workshop
+**Query:** Determine the overall number of editions that the workshop series titled *T* has had, regardless of whether published with CEUR-WS.org
+
+**Expected output format (CSV):**
+
+    workshop-title,edition-count
+    rdfs:Literal,xsd:integer
+    [...]
+
+
+## Example in TD
+
+Use these values for *T* in the query; run the query for all values at once using *OR*:
+* "Linked Data on the Web"
+* "Workshop on Modular Ontologies"
+
+**CSV output:**
+
+    workshop-title,edition-count
+    "Linked Data on the Web","6"^^xsd:integer
+    "Workshop on Modular Ontologies","7"^^xsd:integer
+
+
+## Notes
+
+If information such as a full title “n-th workshop on …” is available, make use of it.  You will see that some editions of the Workshop on Modular Ontologies have not been published with CEUR-WS.org.
+
+# Query Q1.12: Change of Workshop Title
+**Query:** Determine the title (without year) that workshop *W* had in its first edition
+
+**Expected output format (CSV):**
+
+    workshop-iri,first-title,first-iri
+    <IRI>,rdfs:Literal,<IRI>
+    [...]
+
+
+## Example in TD
+
+Use these values for *W* in the query; run the query for all values at once using *OR*:
+* http://ceur-ws.org/Vol-1074/
+* http://ceur-ws.org/Vol-1049/
+
+**CSV output:**
+
+    workshop-iri,first-title,first-iri
+    <http://ceur-ws.org/Vol-1074/>,"Non-functional System Properties in Domain Specific Modeling Languages 2008.",<http://ceur-ws.org/Vol-394/>
+    <http://ceur-ws.org/Vol-1049/>,"Forschungskolloquium Business Intelligence",<http://ceur-ws.org/Vol-542/>
+
+## Notes
+
+For answering this query you may assume that the “see also” links in the [http://ceur-ws.org main index] always point to previous editions of a workshop.  In reality, they sometimes point to closely related but different workshops, and in your LOD they should be represented in a way that also allows for the latter situation.
+
+# Query Q1.13: Workshops that have Died
+**Query:** Of the workshops of conference *C* in year *Y*, identify those that had taken place at least once before and did not publish with CEUR-WS.org in the following year (and that therefore probably no longer took place)
+
+**Expected output format (CSV):**
+
+    conference-acronym,year,volume-iri
+    rdfs:Literal,xsd:integer,<IRI>
+    [...]
+
+
+## Example in TD
+
+Use this value in the query:
+* *C* = "ISWC" and *Y* = 2012
+
+**CSV output:**
+
+    conference-acronym,year,volume-iri
+    "ISWC","2012"^^xsd:integer,<http://ceur-ws.org/Vol-951/> (*)
+    "ISWC","2012"^^xsd:integer,<http://ceur-ws.org/Vol-946/> (*)
+    "ISWC","2012"^^xsd:integer,<http://ceur-ws.org/Vol-936/>
+    "ISWC","2012"^^xsd:integer,<http://ceur-ws.org/Vol-929/> (*)
+    "ISWC","2012"^^xsd:integer,<http://ceur-ws.org/Vol-902/> (*)
+    "ISWC","2012"^^xsd:integer,<http://ceur-ws.org/Vol-901/>
+    "ISWC","2012"^^xsd:integer,<http://ceur-ws.org/Vol-890/>
+
+
+## Notes
+
+At the time of publishing this example (6 December 2013), the proceedings of [http://iswc2013.semanticweb.org/content/om-2013 Ontology Matching] (successor of [http://ceur-ws.org/Vol-946/ Vol-946]) and [http://iswc2013.semanticweb.org/content/wop-2013 Ontology Patterns] (successor of [http://ceur-ws.org/Vol-929/ Vol-929]), [http://iswc2013.semanticweb.org/content/lisc-2013 Linked Science] (successor of [http://ceur-ws.org/Vol-951/ Vol-951]) and [http://iswc2013.semanticweb.org/content/derive-2013 DeRiVE] (successor of [http://ceur-ws.org/Vol-902/ Vol-902]) had not yet been published.  Therefore, the records marked *(*)* in the example output may or may not be listed in your result set, depending on when you downloaded the [http://ceur-ws.org main index] and ran your information extraction tool on it.  For the final evaluation we will make sure not to use such moving targets.
+
+# Query Q1.14: Papers of a Workshop Published Jointly with Others
+**Query:** Identify the papers of the workshop titled *T* (which was published in a joint volume *V* with other workshops)
+
+**Expected output format (CSV):**
+
+    workshop-title,volume-iri,editor-name
+    rdfs:Literal,<IRI>,rdfs:Literal
+    [...]
+
+
+## Example in TD
+
+Use this value in the query:
+* *T* = "BeRSys" and *V* = http://ceur-ws.org/Vol-981/
+
+**CSV output:**
+
+    workshop-title,volume-iri,editor-name
+    "BeRSys",<http://ceur-ws.org/Vol-981/>,<http://ceur-ws.org/Vol-981/#BeRSys2013paper1>
+    "BeRSys",<http://ceur-ws.org/Vol-981/>,<http://ceur-ws.org/Vol-981/#BeRSys2013paper2>
+    "BeRSys",<http://ceur-ws.org/Vol-981/>,<http://ceur-ws.org/Vol-981/#BeRSys2013paper3>
+
+
+## Notes
+
+There is not currently a uniform markup for multi-workshop proceedings volumes.  The titles of the workshops in such a volume have to be extracted from the overall volume title, and the markup that groups the papers by workshop is no different from the markup used for multiple sessions in a single-workshop proceedings volume.
+
+# Query Q1.15: Editors of one Workshop Published Jointly with Others
+**Query:** List the full names of all editors of the proceedings of the workshop titled *T* (which was published in a joint volume *V* with other workshops)
+
+**Expected output format (CSV):**
+
+    workshop-title,volume-iri,editor-name
+    rdfs:Literal,<IRI>,rdfs:Literal
+    [...]
+
+
+## Notes
+
+There is not currently a uniform markup for multi-workshop proceedings volumes.  The titles of the workshops in such a volume have to be extracted from the overall volume title.
+
+## Example in TD
+
+Use this value in the query:
+* *T* = "BeRSys" and *V* = http://ceur-ws.org/Vol-981/
+
+**CSV output:**
+
+    workshop-title,volume-iri,editor-name
+    "BeRSys",<http://ceur-ws.org/Vol-981/>,"Irini Fundulaki"
+    "BeRSys",<http://ceur-ws.org/Vol-981/>,"Ioana Manolescu"
+    "BeRSys",<http://ceur-ws.org/Vol-981/>,"Ioan Toma"
+
+
+# Query Q1.16: Growth of a Workshop
+**Query:** Of the workshops that had editions at conference *C* both in year *Y* and *Y+1*, identify the workshop(s) with the biggest percentage of growth in their number of papers.  Return the respective proceedings volume of year *Y+1*.
+
+**Expected output format (CSV):**
+
+    conference-acronym,second-year,volume-iri
+    rdfs:Literal,xsd:integer,<IRI>
+    [...]
+
+
+## Example in TD
+
+Use this value in the query:
+* *C* = "WWW" and *Y* = 2012
+
+**CSV output:**
+
+    conference-acronym,second-year,volume-iri
+    "WWW","2013"^^xsd:integer,<http://ceur-ws.org/Vol-1019/>
+
+## Notes
+
+* The two candidate workshops for WWW 2012 are “Making Sense of Microposts” (grown from 10 to 14 papers) and “Linked Data on the Web” (shrunk from 18 to 13 papers).
+* For answering this query you may assume that the “see also” links in the [http://ceur-ws.org main index] always point to previous editions of a workshop.  In reality, they sometimes point to closely related but different workshops, and in your LOD they should be represented in a way that also allows for the latter situation.
+* “Number of papers” is defined as in [[#Query_Q1.2:_Numbers_of_Papers_in_a_Workshop|Q1.2]].
+
+# Query Q1.17: Change of Conference Affiliation
+**Query:** Return the acronyms of those workshops of conference *C* in year *Y* whose previous edition was co-located with a different conference series.  (Only take into account editions published with CEUR-WS.org; return the acronym in its year *Y* version.)
+
+**Expected output format (CSV):**
+
+    conference-acronym,year,workshop-acronym
+    rdfs:Literal,xsd:integer,rdfs:Literal
+    [...]
+
+
+## Example in TD
+
+Use these values in the query; run the query for all values at once using *OR*:
+* *C* = "ISWC" and *Y* = 2012
+* *C* = "FOIS" and *Y* = 2012
+* *C* = "ESWC" and *Y* = 2012
+
+**CSV output:**
+
+    conference-acronym,year,workshop-acronym
+    "ISWC","2012"^^xsd:integer,"HPCSW"
+    "FOIS","2012"^^xsd:integer,"OSEMA"
+    "ESWC","2012"^^xsd:integer,"SBPM"
+
+## Notes
+
+* In 2012, HPCSW was at ISWC (Vol-943); in 2011, it was at ESWC (Vol-736).
+* HPCSW 2012 was published in a joint volume with other workshops.  Therefore, the “see also” links in [http://ceur-ws.org/#Vol-943 its main index entry] also point to previous editions of other workshops.  Please only take into account the previous editions of HPCSW for answering this query.
+* In 2012, OSEMA was at FOIS (Vol-886); in 2011, it was at ESWC (Vol-748).
+* WoMO was with FOIS 2012 (Vol-875) but ESSLLI 2011 (not published with CEUR) and ESWC 2008 (then named WORM), or K-CAP 2007
+
+
+# Query Q1.18: Change of Workshop Dat*
+**Query:** Of the workshop series titled *T*, identify those editions that took place more than two months later/earlier than the previous edition that was published with CEUR-WS.org.  Return the years before and after the change.  For simplicity, count months, not exact days, e.g. “December – October = 2”.
+
+**Expected output format (CSV):**
+
+    workshop-title,year-before,year-after
+    rdfs:Literal,xsd:integer,xsd:integer
+    [...]
+
+
+## Example in TD
+
+Use these values for *T* in the query; run the query for all values at once using *OR*:
+* "Linked Data on the Web"
+* "Workshop on Modular Ontologies"
+* "Scalable and High-Performance Semantic Web"
+
+**CSV output:**
+
+    workshop-title,year-before,year-after
+    "Workshop on Modular Ontologies","2007"^^xsd:integer,"2012"^^xsd:integer
+    "Scalable and High-Performance Semantic Web Systems","2011"^^xsd:integer,"2012"^^xsd:integer
+
+## Notes
+
+* The date of “Linked Data on the Web” within the year has never changed by more than two months.
+* We are not taking into account those editions of the “Workshop on Modular Ontologies” that took place between 2007 and 2012, as they were not published with CEUR-WS.org.
+* While the third workshop was titled “Scalable and High-Performance Semantic Web Systems” in 2012, it was titled “High-Performance Computing for the Semantic Web” in 2011, but the links in the main index connect both editions.
