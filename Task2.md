@@ -262,7 +262,7 @@ To be announced a few days before the deadline.
 Participants are required to produce a dataset for answering the following queries.
 
 * **Q2.1 (Affiliations in a paper)**: Identify the affiliations of the authors of the paper X.
-* **Q2.2 (Papers from an organization)**: Identify the papers presented at the workshop X and written by researchers affiliated to the organization Y.
+* **Q2.2 (Papers from a country)**: Identify the papers presented at the workshop X and written by researchers affiliated to an organization located in the country Y.
 * **Q2.3 (Cited works)**: Identify all works cited by the paper X
 * **Q2.4 (Recent cited works)**: Identify all works cited by the paper X and published after the year Y.
 * **Q2.5 (Cited journal papers)**: Identify all journal papers cited by the paper X
