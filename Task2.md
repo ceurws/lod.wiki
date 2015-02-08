@@ -259,7 +259,7 @@ To be announced a few days before the deadline.
 
 ## Queries
 
-Participants are required to produce a dataset for answering the following queries. The first group of queries (1-5) mainly requires PDF content extraction techniques, while the last ones (6-10) require natural language processing and entity recognition.
+Participants are required to produce a dataset for answering the following queries.
 
 * **Q2.1 (Affiliations in a paper)**: Identify the affiliations of the authors of the paper X.
 * **Q2.2 (Papers from an organization)**: Identify the papers presented at the workshop X and written by researchers affiliated to the organization Y.
