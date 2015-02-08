@@ -8,8 +8,6 @@
 ## News ##
 **The Challenge is open! Please subscribe to [the mailing list](#mailing-list) to be kept up to date.**
 
-**Training dataset and full description of tasks and queries coming soon!**
-
 ### Motivation and objectives
 
 This is the next iteration of the successful [Semantic Publishing Challenge of ESWC 2014](http://challenges.2014.eswc-conferences.org/index.php/SemPub/). We continue pursuing the objective of assessing the quality of scientific output,  evolving the dataset bootstrapped in 2014 to take into account the wider ecosystem of publications. 
