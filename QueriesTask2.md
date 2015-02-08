@@ -22,6 +22,7 @@ Papers have fragment IDs like <code>paper3</code> in the most recently published
 * the structure of the IRI used in the examples is not normative and does not provide any indication. **Participants are free to use their own IRI structure and their own organization of classes and instances**
 * **All data relevant for the queries and available in the input dataset must be extracted and produced as output.** Though the evaluation mechanisms will be implemented so as to take minor differences into account and to normalize them, participants are asked to extract as much as information as possible. Further details are given below for each query.
 * Since most of the queries take as input a paper (usually denoted as X), participants are required to use an unambiguous way of identifying input papers. To avoid errors, papers are identified by the _URL of the PDF file_, as available in http://ceur-ws-org.
+* **The order of output records does not matter**.
 
 We do not provide further explanations for queries whose output looks clear. If they are not or there is any other issue, please feel free to ask on the mailing list.
 
@@ -447,4 +448,3 @@ resource-iri, ontology-name
 The same output is expected for the following query, since in the abstract no new ontology is claimed to be presented (but a library of ontologies).
 
 **Query:** _Identify the ontologies introduced in the paper http://ceur-ws.org/Vol-523/Noy.pdf (according to the abstract)_
-
