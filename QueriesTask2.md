@@ -249,7 +249,7 @@ resource-iri, grant-identifier, grant-name
 
 ## Query Q2.7: Funding agencies
 
-**Query:** _Identify the funding agencies that supported the research presented in the paper X (or part of it)._
+**Query:** _Identify the funding agencies that funded the research presented in the paper X (or part of it)._
 
 The analysis is restricted to agencies explicitly mentioned in the paper. During the evaluation process, queries that do not meet this requirement will not be used.
 
@@ -271,7 +271,7 @@ funding-agency-iri, funding-agency-name
 
 ### Examples in TD
 
-**Query:** _Identify the funding agencies that supported the research presented in the paper http://ceur-ws.org/Vol-1123/paper5.pdf (or part of it)._
+**Query:** _Identify the funding agencies that funded the research presented in the paper http://ceur-ws.org/Vol-1123/paper5.pdf (or part of it)._
 
 _CSV output:_
 <pre>
@@ -280,7 +280,7 @@ funding-agency-iri, funding-agency-name
 </pre>
 
 
-**Query:** _Identify the funding agencies that supported the research presented in the paper http://ceur-ws.org/Vol-1155/paper-04.pdf (or part of it)._
+**Query:** _Identify the funding agencies that funded the research presented in the paper http://ceur-ws.org/Vol-1155/paper-04.pdf (or part of it)._
 
 _CSV output:_
 <pre>
