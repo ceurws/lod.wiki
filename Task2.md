@@ -10,7 +10,7 @@ The extracted information should provide a deeper understanding of the _context_
 
 The queries participants are required to answer approximate some of these indicators and are shown below.
 
-The task requires techniques for mining data from PDF, sided by techniques for Named-entity Recognition and Natural Language Processing.
+The task requires techniques for extracting data from PDF, sided by techniques for Named-entity Recognition and Natural Language Processing.
 
 ## Data Source
 
