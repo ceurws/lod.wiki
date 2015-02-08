@@ -32,11 +32,11 @@ The Challenge will include three tasks:
 
 **[[Task 1: Extraction and assessment of workshop proceedings information|Task1]]**
 
-Participants are required to extract information from a set of HTML tables of contents and PDF papers published in the [CEUR-WS.org workshop proceedings](http://ceur-ws.org). The extracted information is expected to answer queries about the quality of these workshops, for instance by measuring growth, longevity, etc. The task is an extension of the Task 1 of the 2014 Challenge: we will reuse the most challenging quality indicators from last year’s challenge, others will be defined more precisely, others will be completely new.
+Participants are required to extract information from a set of HTML tables of contents published in the [CEUR-WS.org workshop proceedings](http://ceur-ws.org). The extracted information is expected to answer queries about the quality of these workshops, for instance by measuring growth, longevity, etc. The task is an extension of the Task 1 of the 2014 Challenge: we will reuse the most challenging quality indicators from last year’s challenge, others will be defined more precisely, others will be completely new.
 
 **[[Task 2: Extracting contextual information from the full text of the papers|Task2]]**
 
-Participants are required to extract information from the textual content of the paper. That information should provide a deeper understanding of the context in which it was written. 
+Participants are required to extract information from the textual content of the papers (in PDF). That information should provide a deeper understanding of the context in which it was written. 
 In particular, the extracted information is expected to answer queries about authors’ affiliations and research institutions, research grants and funding bodies, and related works (papers presented in the same venue, addressing similar issues, etc.). The task mainly requires NLP and Entity Recognition techniques.
 
 **[[Task 3: Interlinking|Task3]]**
