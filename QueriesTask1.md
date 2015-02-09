@@ -46,6 +46,7 @@ We do not provide further explanations for queries whose output looks clear. If 
 Use these values for *W* in the query; run the query for all values at once using *OR*:
 * http://ceur-ws.org/Vol-1085/
 * http://ceur-ws.org/Vol-1008/
+* http://ceur-ws.org/Vol-540/
 * http://ceur-ws.org/Vol-1/
 
 **CSV output:**
@@ -59,6 +60,13 @@ Use these values for *W* in the query; run the query for all values at once usin
     <http://ceur-ws.org/Vol-1008/>,"Uwe M. Borghoff"
     <http://ceur-ws.org/Vol-1008/>,"Angelo Di Iorio"
     <http://ceur-ws.org/Vol-1008/>,"Sonja Maier"
+    <http://ceur-ws.org/Vol-540/>,"Schahram Dustdar"
+    <http://ceur-ws.org/Vol-540/>,"Manfred Hauswirth"
+    <http://ceur-ws.org/Vol-540/>,"Juan José Hierro (Juanjo)"
+    <http://ceur-ws.org/Vol-540/>,"Javier Soriano"
+    <http://ceur-ws.org/Vol-540/>,"Florian Urmetzer"
+    <http://ceur-ws.org/Vol-540/>,"Knud Möller"
+    <http://ceur-ws.org/Vol-540/>,"Ismael Rivera"
     <http://ceur-ws.org/Vol-1/>,"Franz Baader"
     <http://ceur-ws.org/Vol-1/>,"Martin Buchheit"
     <http://ceur-ws.org/Vol-1/>,"Manfred A. Jeusfeld"
@@ -609,7 +617,7 @@ Use these values in the query; run the query for all values at once using *OR*:
 * WoMO was with FOIS 2012 (Vol-875) but ESSLLI 2011 (not published with CEUR) and ESWC 2008 (then named WORM), or K-CAP 2007
 
 
-# Query Q1.18: Change of Workshop Dat*
+# Query Q1.18: Change of Workshop Date
 **Query:** Of the workshop series titled *T*, identify those editions that took place more than two months later/earlier than the previous edition that was published with CEUR-WS.org.  Return the years before and after the change.  For simplicity, count months, not exact days, e.g. “December – October = 2”.
 
 **Expected output format (CSV):**
@@ -617,7 +625,6 @@ Use these values in the query; run the query for all values at once using *OR*:
     workshop-title,year-before,year-after
     rdfs:Literal,xsd:integer,xsd:integer
     [...]
-
 
 ## Example in TD
 
@@ -637,3 +644,57 @@ Use these values for *T* in the query; run the query for all values at once usin
 * The date of “Linked Data on the Web” within the year has never changed by more than two months.
 * We are not taking into account those editions of the “Workshop on Modular Ontologies” that took place between 2007 and 2012, as they were not published with CEUR-WS.org.
 * While the third workshop was titled “Scalable and High-Performance Semantic Web Systems” in 2012, it was titled “High-Performance Computing for the Semantic Web” in 2011, but the links in the main index connect both editions.
+
+# Query Q1.19: Institutional Diversity and Internationality of a Workshop's Chairs
+**Query:** Identify the affiliations and countries of all editors of the proceedings of workshop *W*.  Use DBpedia resources for the countries.
+
+This extends [[Query 1|#query-q11-editors-of-a-proceedings-volume]].
+
+**Expected output format (CSV):**
+
+    workshop-iri,editor-name,affiliation,country
+    <IRI>,rdfs:Literal,rdfs:Literal,<IRI>
+    [...]
+
+## Example in TD
+
+Use these values for *W* in the query; run the query for all values at once using *OR*:
+
+* http://ceur-ws.org/Vol-1085/
+* http://ceur-ws.org/Vol-1008/
+* http://ceur-ws.org/Vol-540/
+* http://ceur-ws.org/Vol-1/
+
+**CSV output:**
+
+    workshop-iri,editor-name
+    <http://ceur-ws.org/Vol-1085/>,"Marc Aiguier","Laboratoire MAS",<http://dbpedia.org/resource/France>
+    <http://ceur-ws.org/Vol-1085/>,"Frédéric Boulanger","Supélec - E3S",<http://dbpedia.org/resource/France>
+    <http://ceur-ws.org/Vol-1085/>,"Daniel Krob","École Polytechnique - LIX",<http://dbpedia.org/resource/France>
+    <http://ceur-ws.org/Vol-1085/>,"Clotilde Marchal","EADS",<http://dbpedia.org/resource/France>
+    <http://ceur-ws.org/Vol-1008/>,"Gioele Barabucci","Università di Bologna, Dipartimento di Informatica: Scienza e Ingegneria",
+    <http://ceur-ws.org/Vol-1008/>,"Uwe M. Borghoff","Universität der Bundeswehr München, Institut für Softwaretechnologie",
+    <http://ceur-ws.org/Vol-1008/>,"Angelo Di Iorio","Università di Bologna, Dipartimento di Informatica: Scienza e Ingegneria"
+    <http://ceur-ws.org/Vol-1008/>,"Sonja Maier","Universität der Bundeswehr München, Institut für Softwaretechnologie",
+    <http://ceur-ws.org/Vol-540/>,"Schahram Dustdar","TU Vienna",<http://dbpedia.org/resource/Austria>
+    <http://ceur-ws.org/Vol-540/>,"Manfred Hauswirth","DERI/NUIG",<http://dbpedia.org/resource/Republic_of_Ireland>
+    <http://ceur-ws.org/Vol-540/>,"Juan José Hierro (Juanjo)","Telefonica I+D",<http://dbpedia.org/resource/Spain>
+    <http://ceur-ws.org/Vol-540/>,"Javier Soriano","UPM",<http://dbpedia.org/resource/Spain>
+    <http://ceur-ws.org/Vol-540/>,"Florian Urmetzer","SAP",<http://dbpedia.org/resource/Switzerland>
+    <http://ceur-ws.org/Vol-540/>,"Knud Möller","DERI/NUIG",<http://dbpedia.org/resource/Republic_of_Ireland>
+    <http://ceur-ws.org/Vol-540/>,"Ismael Rivera","DERI/NUIG",<http://dbpedia.org/resource/Republic_of_Ireland>
+    <http://ceur-ws.org/Vol-1/>,"Franz Baader","RWTH Aachen, Informatik",<http://dbpedia.org/resource/Germany>
+    <http://ceur-ws.org/Vol-1/>,"Martin Buchheit","DFKI GmbH",<http://dbpedia.org/resource/Germany>
+    <http://ceur-ws.org/Vol-1/>,"Manfred A. Jeusfeld","RWTH Aachen, Informatik",<http://dbpedia.org/resource/Germany>
+    <http://ceur-ws.org/Vol-1/>,"Werner Nutt","DFKI GmbH",<http://dbpedia.org/resource/Germany>
+
+## Notes
+
+* Vol-1008 does not contain information about the country, so you are not expected to generate countries.
+* It is OK to include the full affiliation including department names (e.g. Vol-1008), but addresses should be omitted (e.g. Vol-1).
+* Follow DBpedia's naming conventions, e.g. if you find “Ireland” in a paper, represent it as http://dbpedia.org/resource/Republic_of_Ireland.
+* Bear in mind that authors may move to different countries. For example, Manfred Jeusfeld was based in Germany in http://ceur-ws.org/Vol-1/, but in the Netherlands in http://ceur-ws.org/Vol-800/.
+* Finally, be ignorant of changes of names and borders of countries (by which few papers in CEUR-WS.org's history from 1994 to 2014 are affected anyway); use today's DBpedia resource, which represents the country with today's name and today's borders.
+* The markup for the chairs' affiliations in the proceedings tables of contents is not quite uniform, as you can see from comparing the volumes linked above.
+
+# Query Q1.20: Continuity of Authors
