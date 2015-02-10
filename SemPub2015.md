@@ -70,7 +70,7 @@ Participants are required to submit:
 Participants will also be asked to submit their tool (source and/or binaries, or a link these can be downloaded from, or a web service URL) for verification purposes.
 Further submission instructions will be published on the challenge wiki.
 
-All submissions should be provided via the submission system linked from the homepage.
+All submissions should be provided via the submission system: https://cmt.research.microsoft.com/SEMPUB2015/
 
 ### Mailing List
 We invite the potential participants to subscribe to our mailing list at https://groups.google.com/forum/#!forum/sempub2015 in order to be kept up to date with the latest news related to the challenge. 
