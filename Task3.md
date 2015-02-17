@@ -7,8 +7,15 @@
 Several information about papers published in CEUR-WS.org exists in other datasets. 
 Our goal is to interlink entities, e.g. publications, authors, events etc. with the same entities as they appear in other datasets.
 
-This way, the knowledge is extended beyond this dataset's boundaries.
+Persons acting e.g as authors of a publication or editors of a workshop, and their affiliations might already appear on other datasets of LOD, e.g. DBLP. 
+Similarly, events, as conferences and workshops, might also appear on the aforementioned datasets or at COLINDA and their venue at DBpedia. 
+All those entities should be identified, disambiguated and interlinked.
+
+This way, the knowledge regarding CEUR-WS proceedings is extended beyond the dataset's boundaries.
 Participants are required to identify the entities that appear in CEUR-WS dataset in other datasets too and interlink the CEUR-WS.org linked dataset with relevant datasets already existing at the Linked Open Data cloud. 
 Task 3 can be accomplished either as a named entity recognition and disambiguation task, or as an entity interlinking task, or as a combination of methods. Moreover, as triples are generated from different sources and due to different activities, tracking provenance information becomes increasingly important.
 
 
+## Data Source
+
+The input datasets consists of a set of PDF papers, taken from some of the workshops analysed in [[Task 1|Task1]].
