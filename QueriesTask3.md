@@ -47,7 +47,7 @@ who was also author of a main track paper at the same conference Z_
 _Identify full series of Workshops_
 Sometimes workshops change publisher over the course of time.
 
-## QueryQ3.7: Authors who organized events at the 
+## QueryQ3.7: Authors who organized other events
 **Query:**
 _Identify an author of a paper or editor X of proceedings 
 who is also an organizer of other Workshop and/or Conferences at the same year_
