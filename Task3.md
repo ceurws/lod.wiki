@@ -18,4 +18,4 @@ Task 3 can be accomplished either as a named entity recognition and disambiguati
 
 ## Data Source
 
-The input datasets consists of a set of PDF papers, taken from some of the workshops analysed in [[Task 1|Task1]].
+The input datasets consists of a set of datasets, taken from the Linked Open Data cloud and interlinked with the CEUR-WS dataset as derived from [[Task 1|Task1]].
