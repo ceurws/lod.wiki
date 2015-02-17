@@ -19,6 +19,25 @@ Such entities might refer to:
 * Persons (editors and/or authors)
 * Organized Event (Conference)
 
+**Expected output format (CSV):**
+
+<pre>
+resource-iri
+http://ceur-ws.org/resource/person/K.%20E.%20A.%20van%20de%20Sande
+http://ceur-ws.org/resource/person/Koen%20van%20de%20Sande 
+http://ceur-ws.org/resource/person/Koen%20E.%20A.%20van%20de%20Sande
+</pre>
+
+The aforementioned represent the same person, 
+although three different URIs appear within CEUR-WS dataset.
+Same for Workshops, see below:
+
+<pre>
+resource-iri
+http://ceur-ws.org/resource/conference/Petri%20Nets-2014
+http://ceur-ws.org/resource/conference/PETRI%20NETS-2014
+http://ceur-ws.org/resource/conference/PetriNets-2014
+</pre>
 
 ## Query Q3.2: Same entities in different datasets
 **Query:**
