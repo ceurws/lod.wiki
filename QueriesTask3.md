@@ -37,7 +37,7 @@ _Interlink the Call for Papers of each Workshop in CEUR-WS with the workshop ent
 **Query:**
 _Interlink the original Workshop and Conference URL of each Workshop and its co-located Conference in CEUR-WS with the original workshop URL (the HTML Webpage of the Workshop/Conference)_
 
-## QueryQ3.5: Overall authors contribution at the Conference
+## QueryQ3.5: Overall contribution to the Conference
 **Query:**
 _Identify an author X of a CEUR-WS paper presented at a workshop Y which is co-located with conference Z, 
 who was also author of a main track paper at the same conference Z_
