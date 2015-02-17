@@ -47,6 +47,14 @@ _Identify all different instances of the same entity in different datasets_:
 * Proceedings (e.g. entities from CEUR, Springer datasets)
 * Organized Event (Workshop, Conference - e.g. entities from CEUR, Springer, COLINDA, DBLP datasets )
 
+**Expected output format (CSV):**
+
+<pre>
+resource-iri
+http://ceur-ws.org/resource/conference/ECDL-2007
+http://colinda.org/resource/conference/ECDL/2007
+</pre>
+
 ## QueryQ3.3: Workshop Call for Papers
 **Query:**
 _Interlink the Call for Papers of each Workshop in CEUR-WS with the workshop entity that appears in CEUR-WS dataset_
