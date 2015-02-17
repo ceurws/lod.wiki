@@ -5,3 +5,53 @@ More details and explanations will be gradually added to this page. Participants
 # General information and rules
 
 Participants are required to translate the input queries into SPARQL queries that can be executed against the produced LOD. The dataset can use any vocabulary but the query result output must conform with the rules described on this page.
+
+# Queries
+
+## Query Q3.1: Same entities in CEUR-WS dataset
+**Query:** 
+_Identify and interlink same entities 
+that appear with different URIs within the CEUR dataset_
+
+Same authors and/or editors might have been assigned different URIs 
+or same conferences appearing with different URIs. 
+Such entities might refer to:
+* Persons (editors and/or authors)
+* Organized Event (Conference)
+
+
+## Query Q3.2: Same entities in different datasets of LOD
+**Query:**
+_Identify all different instances of the same entity in different datasets_:
+* Person (e.g. entities from CEUR: author, editor, Springer, DBLP datasets)
+* Article (e.g. entities from CEUR, DBLP datasets)
+* Proceedings (e.g. entities from CEUR, Springer datasets)
+* Organized Event (Workshop, Conference - e.g. entities from CEUR, Springer, COLINDA, DBLP datasets )
+
+## QueryQ3.3: Workshop Call for Papers
+**Query:**
+_Interlink the Call for Papers of each Workshop in CEUR-WS with the workshop entity that appears in CEUR-WS dataset_
+(interlink entities from CEUR-WS dataset and COLINDA: e.g. EventSeer and WikiCFP) 
+
+## QueryQ3.4: Workshop Webpage
+**Query:**
+_Interlink the original Workshop and Conference URL of each Workshop and its co-located Conference in CEUR-WS with the original workshop URL (the HTML Webpage of the Workshop/Conference)_
+
+## QueryQ3.5: Overall authors contribution at the Conference
+**Query:**
+_Identify an author X of a CEUR-WS paper presented at a workshop Y which is co-located with conference Z, 
+who was also author of a main track paper at the same conference Z_
+
+## QueryQ3.6: Full series of Workshops
+**Query:**
+_Identify full series of Workshops_
+Sometimes workshops change publisher over the course of time.
+
+## QueryQ3.7: Authors who organized events at the 
+**Query:**
+_Identify an author of a paper or editor X of proceedings 
+who is also an organizer of other Workshop and/or Conferences at the same year_
+
+## QueryQ3.8: Direct collaborations
+**Query:**
+_Identify all people directly associated with an author of a paper at a CEUR-WS proceedings and in which context (co-authors, co-organizers etc.)_
