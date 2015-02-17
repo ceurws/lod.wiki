@@ -18,4 +18,51 @@ Task 3 can be accomplished either as a named entity recognition and disambiguati
 
 ## Data Source
 
-The input datasets consists of a set of datasets, taken from the Linked Open Data cloud and interlinked with the CEUR-WS dataset as derived from [[Task 1|Task1]].
+The input datasets consists of a set of datasets, taken from the Linked Open Data cloud and interlinked with the CEUR-WS dataset.
+
+#### CEUR-WS
+
+homepage: http://ceur-ws.org/ 
+
+data dump: https://github.com/ceurws/lod/blob/master/rdfdb.ttl
+
+
+
+#### COLINDA
+
+homepage: http://www.colinda.org/
+
+endpoint: http://data.colinda.org/endpoint.html
+
+
+#### DBLP
+
+homepage: http://dblp.l3s.de/dblp++.php
+
+endpoint: http://dblp.l3s.de/d2r/sparql 
+
+LD fragments: http://data.linkeddatafragments.org/dblp 
+
+
+#### Semantic Lancet Triplestore 
+(Elsevier Journal of Web Semantics)
+
+homepage: http://www.semanticlancet.eu/
+
+endpoint: http://two.eelst.cs.unibo.it:8181/sparql.tpl 
+
+
+#### Semantic Web dog Food
+
+homepage: http://data.semanticweb.org/ 
+
+data dump: http://data.semanticweb.org/dumps/
+
+LD fragments: http://data.linkeddatafragments.org/dogfood
+
+
+#### Springer LD
+homepage: http://lod.springer.com
+
+endpoint: http://lod.springer.com/sparql
+
