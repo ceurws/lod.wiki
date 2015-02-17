@@ -20,7 +20,7 @@ Such entities might refer to:
 * Organized Event (Conference)
 
 
-## Query Q3.2: Same entities in different datasets of LOD
+## Query Q3.2: Same entities in different datasets
 **Query:**
 _Identify all different instances of the same entity in different datasets_:
 * Person (e.g. entities from CEUR: author, editor, Springer, DBLP datasets)
