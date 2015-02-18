@@ -92,19 +92,17 @@ _Identify full series of Workshops_
 Sometimes workshops change publisher over the course of time. 
 For instance, the Workshop on Modular Ontologies published its proceedings with CEUR-WS in 2006 and 2007, but afterwards it changed till 2012. 
 There are more Workshop like WoMO. 
-The goal of this task is to identify such cases and complete the Workshop series.
+The goal of this task is to identify such cases and complete the Workshop series that appear in CEUR-WS.
 
-<pre>
-workshop-iri,workshop-year
-<http://ceur-ws.org/Vol-1248/>,2014
-<http://ceur-ws.org/Vol-1081/>,2013
-<http://ceur-ws.org/Vol-875/>,2012
-<http://colinda.org/resource/conference/WOMO/2011>,2011
-<http://colinda.org/resource/conference/WOMO/2010>,2010
-<http://dblp.l3s.de/d2r/resource/publications/conf/womo/2008>,2008
-<http://ceur-ws.org/Vol-315/>,2007
-<http://ceur-ws.org/Vol-232/>,2006
-</pre>
+    workshop-iri,workshop-year
+    <http://ceur-ws.org/Vol-1248/>,2014
+    <http://ceur-ws.org/Vol-1081/>,2013
+    <http://ceur-ws.org/Vol-875/>,2012
+    <http://colinda.org/resource/conference/WOMO/2011>,2011
+    <http://colinda.org/resource/conference/WOMO/2010>,2010
+    <http://dblp.l3s.de/d2r/resource/publications/conf/womo/2008>,2008
+    <http://ceur-ws.org/Vol-315/>,2007
+    <http://ceur-ws.org/Vol-232/>,2006
 
 ## QueryQ3.7: Authors who organized other events
 **Query:**
