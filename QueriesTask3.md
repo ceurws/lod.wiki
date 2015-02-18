@@ -58,7 +58,7 @@ http://colinda.org/resource/conference/ECDL/2007
 ...
 </pre>
 
-## QueryQ3.3: Workshop Call for Papers
+## Query Q3.3: Workshop Call for Papers
 **Query:**
 _Interlink the Call for Papers of each Workshop in CEUR-WS with the workshop entity that appears in CEUR-WS dataset_
 (interlink entities from CEUR-WS dataset and COLINDA: e.g. EventSeer and WikiCFP) 
@@ -70,7 +70,7 @@ resource-ceur, resource-iri, WikiCfP, EventSeer
 http://ceur-ws.org/Vol-433/, http://colinda.org/resource/conference/CLA/2008, http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=2607, http://eventseer.net/e/6822/
 </pre>
 
-## QueryQ3.4: Workshop Webpage
+## Query Q3.4: Workshop Webpage
 **Query:**
 _Interlink the original Workshop and Conference URL of each Workshop and its co-located Conference in CEUR-WS with the original workshop URL (the HTML Webpage of the Workshop/Conference)_
 
@@ -81,12 +81,12 @@ resource-ceur, resource-iri, Webpage
 http://ceur-ws.org/Vol-433/, http://colinda.org/resource/conference/CLA/2008, http://cla2008.inf.upol.cz
 </pre>
 
-## QueryQ3.5: Overall contribution to the Conference
+## Query Q3.5: Overall contribution to the Conference
 **Query:**
 _Identify an author X of a CEUR-WS paper presented at a workshop Y which is co-located with conference Z, 
 who was also author of a main track paper at the same conference Z_
 
-## QueryQ3.6: Full series of Workshops
+## Query Q3.6: Full series of Workshops
 **Query:**
 _Identify full series of Workshops_
 Sometimes workshops change publisher over the course of time. 
@@ -104,11 +104,11 @@ The goal of this task is to identify such cases and complete the Workshop series
     <http://ceur-ws.org/Vol-315/>,2007
     <http://ceur-ws.org/Vol-232/>,2006
 
-## QueryQ3.7: Authors who organized other events
+## Query Q3.7: Authors who organized other events
 **Query:**
 _Identify an author of a paper or editor X of proceedings 
 who is also an organizer of other Workshop and/or Conferences at the same year_
 
-## QueryQ3.8: Direct collaborations
+## Query Q3.8: Direct collaborations
 **Query:**
 _Identify all people directly associated with an author of a paper at a CEUR-WS proceedings and in which context (co-authors, co-organizers etc.)_
