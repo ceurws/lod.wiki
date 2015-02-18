@@ -22,6 +22,8 @@ The input datasets consists of a set of datasets, taken from the Linked Open Dat
 
 #### CEUR-WS
 
+Metadata about CEUR-WS.org Workshop Proceedings
+
 homepage: http://ceur-ws.org/ 
 
 data dump: https://github.com/ceurws/lod/master/data/ceur-ws.ttl
@@ -29,6 +31,8 @@ data dump: https://github.com/ceurws/lod/master/data/ceur-ws.ttl
 LD fragments: http://data.linkeddatafragments.org/ceur-ws
 
 #### COLINDA
+
+Metadata about events announced at Eventseer and WikiCfP
 
 homepage: http://www.colinda.org/
 
@@ -40,6 +44,8 @@ LD fragments: http://data.linkeddatafragments.org/colinda
 
 #### DBLP
 
+Metadata about Computer Science publications in the DBLP collection
+
 homepage: http://dblp.l3s.de/dblp++.php
 
 data dump: http://dblp.l3s.de/dblp-2015-02-14.sql.gz
@@ -50,7 +56,8 @@ LD fragments: http://data.linkeddatafragments.org/dblp
 
 
 #### Semantic Lancet Triplestore 
-(Elsevier Journal of Web Semantics)
+
+Metadata about papers published in the Journal of Web Semantics by Elsevier
 
 homepage: http://www.semanticlancet.eu/
 
@@ -70,6 +77,9 @@ LD fragments: http://data.linkeddatafragments.org/dogfood
 
 
 #### Springer LD
+
+Metadata about conference proceedings published at Springer
+
 homepage: http://lod.springer.com
 
 data dump: https://github.com/ceurws/lod/blob/master/data/springer.nt
