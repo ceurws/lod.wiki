@@ -26,7 +26,7 @@ homepage: http://ceur-ws.org/
 
 data dump: https://github.com/ceurws/lod/blob/master/rdfdb.ttl
 
-
+LD fragments: http://data.linkeddatafragments.org/ceur-ws
 
 #### COLINDA
 
@@ -34,6 +34,7 @@ homepage: http://www.colinda.org/
 
 endpoint: http://data.colinda.org/endpoint.html
 
+LD fragments: 
 
 #### DBLP
 
@@ -51,6 +52,7 @@ homepage: http://www.semanticlancet.eu/
 
 endpoint: http://two.eelst.cs.unibo.it:8181/sparql.tpl 
 
+LD fragments: http://data.linkeddatafragments.org/lancet
 
 #### Semantic Web dog Food
 
@@ -66,3 +68,4 @@ homepage: http://lod.springer.com
 
 endpoint: http://lod.springer.com/sparql
 
+LD fragments: http://data.linkeddatafragments.org/springer
