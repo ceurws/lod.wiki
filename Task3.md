@@ -16,7 +16,7 @@ Participants are required to identify the entities that appear in CEUR-WS datase
 Task 3 can be accomplished either as a named entity recognition and disambiguation task, or as an entity interlinking task, or as a combination of methods. Moreover, as triples are generated from different sources and due to different activities, tracking provenance information becomes increasingly important.
 
 
-## Data Source
+## Training Datasets
 
 The input datasets consists of a set of datasets, taken from the Linked Open Data cloud and interlinked with the CEUR-WS dataset.
 
@@ -87,3 +87,5 @@ data dump: https://github.com/ceurws/lod/blob/master/data/springer.nt
 endpoint: http://lod.springer.com/sparql
 
 LD fragments: http://data.linkeddatafragments.org/springer
+
+## Evaluation Datasets
