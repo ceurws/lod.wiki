@@ -34,7 +34,7 @@ homepage: http://www.colinda.org/
 
 endpoint: http://data.colinda.org/endpoint.html
 
-LD fragments: 
+LD fragments: http://data.linkeddatafragments.org/colinda
 
 #### DBLP
 
