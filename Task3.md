@@ -24,13 +24,15 @@ The input datasets consists of a set of datasets, taken from the Linked Open Dat
 
 homepage: http://ceur-ws.org/ 
 
-data dump: https://github.com/ceurws/lod/blob/master/rdfdb.ttl
+data dump: https://github.com/ceurws/lod/master/data/ceur-ws.ttl
 
 LD fragments: http://data.linkeddatafragments.org/ceur-ws
 
 #### COLINDA
 
 homepage: http://www.colinda.org/
+
+data dump: https://github.com/ceurws/lod/blob/master/data/colinda.nt
 
 endpoint: http://data.colinda.org/endpoint.html
 
@@ -39,6 +41,8 @@ LD fragments: http://data.linkeddatafragments.org/colinda
 #### DBLP
 
 homepage: http://dblp.l3s.de/dblp++.php
+
+data dump: http://dblp.l3s.de/dblp-2015-02-14.sql.gz
 
 endpoint: http://dblp.l3s.de/d2r/sparql 
 
@@ -49,6 +53,8 @@ LD fragments: http://data.linkeddatafragments.org/dblp
 (Elsevier Journal of Web Semantics)
 
 homepage: http://www.semanticlancet.eu/
+
+data dump: https://github.com/ceurws/lod/blob/master/data/lancet.ttl
 
 endpoint: http://two.eelst.cs.unibo.it:8181/sparql.tpl 
 
@@ -65,6 +71,8 @@ LD fragments: http://data.linkeddatafragments.org/dogfood
 
 #### Springer LD
 homepage: http://lod.springer.com
+
+data dump: https://github.com/ceurws/lod/blob/master/data/springer.nt
 
 endpoint: http://lod.springer.com/sparql
 
