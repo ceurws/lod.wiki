@@ -98,7 +98,30 @@ For instance, if the person is 'Ruben Verborgh' and the conference is ISWC14, th
     <http://dblp.l3s.de/d2r/resource/publications/conf/semweb/VerborghHMHVSCCMW14>
     <http://dblp.l3s.de/d2r/resource/publications/conf/semweb/VerborghHMHVSCCMW14a>
 
-## Query Q3.6: Full series of Workshops
+## Query Q3.6: Overall activity in a Year
+**Query:**
+_Identify for an author X of a CEUR-WS paper presented at a workshop Y which is co-located with conference Z, all his activity in year Z_
+
+For instance, if the person is 'Ruben Verborgh' and the year is 2014, the following list summarizes his overall activity for the year, besides his papers published by CEUR-WS:
+
+    resource-iri
+    http://ceur-ws.org/Vol-1268/
+    http://ceur-ws.org/Vol-1165/
+    http://ceur-ws.org/Vol-1268/#paper3
+    http://ceur-ws.org/Vol-1184/#ldow2014_paper_01
+    http://ceur-ws.org/Vol-1184/#ldow2014_paper_04
+    http://ceur-ws.org/Vol-1184/#ldow2014_paper_11
+    http://ceur-ws.org/Vol-1282/#lisc2014_submission_3
+    http://ceur-ws.org/Vol-1279/#iesd14_5
+    http://ceur-ws.org/Vol-1280/#paper4
+    http://ceur-ws.org/Vol-1272/#paper_10
+    http://dblp.l3s.de/d2r/resource/publications/conf/www/SteinerMVCEP14
+    http://dblp.l3s.de/d2r/resource/publications/conf/www/DimouSCVMW14
+    http://dblp.l3s.de/d2r/resource/publications/conf/www/VerborghSCCMW14
+    http://dblp.l3s.de/d2r/resource/publications/conf/esws/DimouSCVVMW14
+    http://dblp.l3s.de/d2r/resource/publications/conf/esws/ColpaertVMW14
+
+## Query Q3.7: Full series of Workshops
 **Query:**
 _Identify full series of Workshops_
 Sometimes workshops change publisher over the course of time. 
@@ -116,11 +139,11 @@ The goal of this task is to identify such cases and complete the Workshop series
     <http://ceur-ws.org/Vol-315/>,2007
     <http://ceur-ws.org/Vol-232/>,2006
 
-## Query Q3.7: Authors who organized other events
+## Query Q3.8: Authors who organized other events
 **Query:**
 _Identify an author of a paper or editor X of proceedings 
 who is also an organizer of other Workshop and/or Conferences at the same year_
 
-## Query Q3.8: Direct collaborations
+## Query Q3.9: Direct collaborations
 **Query:**
 _Identify all people directly associated with an author of a paper at a CEUR-WS proceedings and in which context (co-authors, co-organizers etc.)_
