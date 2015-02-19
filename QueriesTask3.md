@@ -86,6 +86,18 @@ http://ceur-ws.org/Vol-433/, http://colinda.org/resource/conference/CLA/2008, ht
 _Identify an author X of a CEUR-WS paper presented at a workshop Y which is co-located with conference Z, 
 who was also author of a main track paper at the same conference Z_
 
+For instance, if the person is 'Ruben Verborgh' and the conference is ISWC14, the following list summarizes his contribution to the the conference:
+
+    resource-iri
+    <http://ceur-ws.org/Vol-1268/>
+    <http://ceur-ws.org/Vol-1268/#paper3>
+    <http://ceur-ws.org/Vol-1282/#lisc2014_submission_3>
+    <http://ceur-ws.org/Vol-1279/#iesd14_5>
+    <http://ceur-ws.org/Vol-1280/#paper4>
+    <http://ceur-ws.org/Vol-1272/#paper_10>
+    <http://dblp.l3s.de/d2r/resource/publications/conf/semweb/VerborghHMHVSCCMW14>
+    <http://dblp.l3s.de/d2r/resource/publications/conf/semweb/VerborghHMHVSCCMW14a>
+
 ## Query Q3.6: Full series of Workshops
 **Query:**
 _Identify full series of Workshops_
