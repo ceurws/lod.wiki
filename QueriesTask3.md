@@ -54,13 +54,14 @@ _Identify all different instances of the same entity in different datasets_:
 
 ## Query Q3.3: Workshop Call for Papers
 **Query:**
-_Interlink the Call for Papers of each Workshop in CEUR-WS with the workshop entity that appears in CEUR-WS dataset_
+_Interlink a Workshop X that appears in CEUR-WS dataset with the Call for Papers as it was announced at EventSeer and/or WikiCfP_
 (interlink entities from CEUR-WS dataset and COLINDA: e.g. EventSeer and WikiCFP) 
+Clarifications: there might exist more than one resources returned.
 
 **Expected output format (CSV):**
 
     resource-ceur, resource-iri, WikiCfP, EventSeer
-    <http://ceur-ws.org/Vol-433/>, <http://colinda.org/resource/conference/CLA/2008>, <http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=2607>, <http://eventseer.net/e/6822/>
+    <http://ceur-ws.org/resource/workshop/433>, <http://colinda.org/resource/conference/CLA/2008>, <http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=2607>, <http://eventseer.net/e/6822/>
 
 ## Query Q3.4: Workshop Webpage
 **Query:**
