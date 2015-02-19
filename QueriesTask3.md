@@ -21,25 +21,21 @@ Such entities might refer to:
 
 **Expected output format (CSV):**
 
-<pre>
-resource-iri
-http://ceur-ws.org/resource/person/K.%20E.%20A.%20van%20de%20Sande
-http://ceur-ws.org/resource/person/Koen%20van%20de%20Sande 
-http://ceur-ws.org/resource/person/Koen%20E.%20A.%20van%20de%20Sande
-...
-</pre>
+    resource-iri
+    <http://ceur-ws.org/resource/person/K.%20E.%20A.%20van%20de%20Sande>
+    <http://ceur-ws.org/resource/person/Koen%20van%20de%20Sande> 
+    <http://ceur-ws.org/resource/person/Koen%20E.%20A.%20van%20de%20Sande>
+    ...
 
 The aforementioned represent the same person, 
 although three different URIs appear within CEUR-WS dataset.
 Same for Workshops, see below:
 
-<pre>
-resource-iri
-http://ceur-ws.org/resource/conference/Petri%20Nets-2014
-http://ceur-ws.org/resource/conference/PETRI%20NETS-2014
-http://ceur-ws.org/resource/conference/PetriNets-2014
-...
-</pre>
+    resource-iri
+    <http://ceur-ws.org/resource/conference/Petri%20Nets-2014>
+    <http://ceur-ws.org/resource/conference/PETRI%20NETS-2014>
+    <http://ceur-ws.org/resource/conference/PetriNets-2014>
+    ...
 
 ## Query Q3.2: Same entities in different datasets
 **Query:**
@@ -51,12 +47,10 @@ _Identify all different instances of the same entity in different datasets_:
 
 **Expected output format (CSV):**
 
-<pre>
-resource-iri
-http://ceur-ws.org/resource/conference/ECDL-2007
-http://colinda.org/resource/conference/ECDL/2007
-...
-</pre>
+    resource-iri
+    <http://ceur-ws.org/resource/conference/ECDL-2007>
+    <http://colinda.org/resource/conference/ECDL/2007>
+    ...
 
 ## Query Q3.3: Workshop Call for Papers
 **Query:**
@@ -65,10 +59,8 @@ _Interlink the Call for Papers of each Workshop in CEUR-WS with the workshop ent
 
 **Expected output format (CSV):**
 
-<pre>
-resource-ceur, resource-iri, WikiCfP, EventSeer
-http://ceur-ws.org/Vol-433/, http://colinda.org/resource/conference/CLA/2008, http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=2607, http://eventseer.net/e/6822/
-</pre>
+    resource-ceur, resource-iri, WikiCfP, EventSeer
+    <http://ceur-ws.org/Vol-433/>, <http://colinda.org/resource/conference/CLA/2008>, <http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=2607>, <http://eventseer.net/e/6822/>
 
 ## Query Q3.4: Workshop Webpage
 **Query:**
@@ -76,10 +68,9 @@ _Interlink the original Workshop and Conference URL of each Workshop and its co-
 
 **Expected output format (CSV):**
 
-<pre>
-resource-ceur, resource-iri, Webpage
-http://ceur-ws.org/Vol-433/, http://colinda.org/resource/conference/CLA/2008, http://cla2008.inf.upol.cz
-</pre>
+    resource-ceur, resource-iri, Webpage
+    <http://ceur-ws.org/Vol-433/>, <http://colinda.org/resource/conference/CLA/2008>, <http://cla2008.inf.upol.cz>
+
 
 ## Query Q3.5: Overall contribution to the Conference
 **Query:**
