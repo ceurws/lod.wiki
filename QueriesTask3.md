@@ -64,12 +64,12 @@ _Interlink the Call for Papers of each Workshop in CEUR-WS with the workshop ent
 
 ## Query Q3.4: Workshop Webpage
 **Query:**
-_Interlink the original Workshop and Conference URL of each Workshop and its co-located Conference in CEUR-WS with the original workshop URL (the HTML Webpage of the Workshop/Conference)_
+_Interlink a Workshop or Conference X that appears in CEUR-WS dataset with the original Workshop or Conference URL (the HTML Webpage of the Workshop/Conference)_
 
 **Expected output format (CSV):**
 
     resource-ceur, resource-iri, Webpage
-    <http://ceur-ws.org/Vol-433/>, <http://colinda.org/resource/conference/CLA/2008>, <http://cla2008.inf.upol.cz>
+    <http://ceur-ws.org/resource/workshop/433>, <http://colinda.org/resource/conference/CLA/2008>, <http://cla2008.inf.upol.cz>
 
 
 ## Query Q3.5: Overall contribution to the Conference
