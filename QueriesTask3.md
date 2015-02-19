@@ -105,21 +105,21 @@ _Identify for an author X of a CEUR-WS paper presented at a workshop Y which is 
 For instance, if the person is 'Ruben Verborgh' and the year is 2014, the following list summarizes his overall activity for the year, besides his papers published by CEUR-WS:
 
     resource-iri
-    http://ceur-ws.org/Vol-1268/
-    http://ceur-ws.org/Vol-1165/
-    http://ceur-ws.org/Vol-1268/#paper3
-    http://ceur-ws.org/Vol-1184/#ldow2014_paper_01
-    http://ceur-ws.org/Vol-1184/#ldow2014_paper_04
-    http://ceur-ws.org/Vol-1184/#ldow2014_paper_11
-    http://ceur-ws.org/Vol-1282/#lisc2014_submission_3
-    http://ceur-ws.org/Vol-1279/#iesd14_5
-    http://ceur-ws.org/Vol-1280/#paper4
-    http://ceur-ws.org/Vol-1272/#paper_10
-    http://dblp.l3s.de/d2r/resource/publications/conf/www/SteinerMVCEP14
-    http://dblp.l3s.de/d2r/resource/publications/conf/www/DimouSCVMW14
-    http://dblp.l3s.de/d2r/resource/publications/conf/www/VerborghSCCMW14
-    http://dblp.l3s.de/d2r/resource/publications/conf/esws/DimouSCVVMW14
-    http://dblp.l3s.de/d2r/resource/publications/conf/esws/ColpaertVMW14
+    <http://ceur-ws.org/Vol-1268/>
+    <http://ceur-ws.org/Vol-1165/>
+    <http://ceur-ws.org/Vol-1268/#paper3>
+    <http://ceur-ws.org/Vol-1184/#ldow2014_paper_01>
+    <http://ceur-ws.org/Vol-1184/#ldow2014_paper_04>
+    <http://ceur-ws.org/Vol-1184/#ldow2014_paper_11>
+    <http://ceur-ws.org/Vol-1282/#lisc2014_submission_3>
+    <http://ceur-ws.org/Vol-1279/#iesd14_5>
+    <http://ceur-ws.org/Vol-1280/#paper4>
+    <http://ceur-ws.org/Vol-1272/#paper_10>
+    <http://dblp.l3s.de/d2r/resource/publications/conf/www/SteinerMVCEP14>
+    <http://dblp.l3s.de/d2r/resource/publications/conf/www/DimouSCVMW14>
+    <http://dblp.l3s.de/d2r/resource/publications/conf/www/VerborghSCCMW14>
+    <http://dblp.l3s.de/d2r/resource/publications/conf/esws/DimouSCVVMW14>
+    <http://dblp.l3s.de/d2r/resource/publications/conf/esws/ColpaertVMW14>
 
 ## Query Q3.7: Full series of Workshops
 **Query:**
@@ -139,11 +139,15 @@ The goal of this task is to identify such cases and complete the Workshop series
     <http://ceur-ws.org/Vol-315/>,2007
     <http://ceur-ws.org/Vol-232/>,2006
 
-## Query Q3.8: Authors who organized other events
+## Query Q3.8: Other direct collaborations
 **Query:**
-_Identify an author of a paper or editor X of proceedings 
-who is also an organizer of other Workshop and/or Conferences at the same year_
+_Identify people directly associated with an author X of a paper Y at a CEUR-WS proceedings that do not appear to collaborate with him based on the CEUR-WS dataset_
 
-## Query Q3.9: Direct collaborations
-**Query:**
-_Identify all people directly associated with an author of a paper at a CEUR-WS proceedings and in which context (co-authors, co-organizers etc.)_
+For instance, if the person is 'Ruben Verborgh' and the year is 2014, the following list summarizes people he collaborated with in 2014 but not in papers or workshops published by CEUR-WS: 
+
+    resource-iri
+    <http://dblp.l3s.de/d2r/resource/authors/Beno%C3%AEt_Encelle>
+    <http://dblp.l3s.de/d2r/resource/authors/Simon_Mayer>
+    <http://dblp.l3s.de/d2r/resource/authors/Nadine_Inhelder>
+
+    
