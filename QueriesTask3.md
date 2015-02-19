@@ -27,9 +27,9 @@ Such entities might refer to:
     <http://ceur-ws.org/resource/person/Koen%20E.%20A.%20van%20de%20Sande>
     ...
 
-The aforementioned represent the same person, 
+The aforementioned represent the same person, "Koen van de Sande", 
 although three different URIs appear within CEUR-WS dataset.
-Same for Workshops, see below:
+Same for Workshops, e.g. Petri Nets, see below:
 
     resource-iri
     <http://ceur-ws.org/resource/conference/Petri%20Nets-2014>
@@ -39,11 +39,13 @@ Same for Workshops, see below:
 
 ## Query Q3.2: Same entities in different datasets
 **Query:**
-_Identify all different instances of the same entity in different datasets_:
-* Person (e.g. entities from CEUR: author, editor, Springer, DBLP datasets)
-* Article (e.g. entities from CEUR, DBLP datasets)
+_Identify all different instances of the same entity in different datasets_
+Same entities might appear in different datasets with different URIs. 
+Such entities might refer to:
+* Persons (e.g. entities from CEUR: author, editor, Springer, DBLP datasets)
+* Articles (e.g. entities from CEUR, DBLP datasets)
 * Proceedings (e.g. entities from CEUR, Springer datasets)
-* Organized Event (Workshop, Conference - e.g. entities from CEUR, Springer, COLINDA, DBLP datasets )
+* Organized Events (Workshops, Conferences - e.g. entities from CEUR, Springer, COLINDA, DBLP datasets )
 
 **Expected output format (CSV):**
 
@@ -55,8 +57,10 @@ _Identify all different instances of the same entity in different datasets_:
 ## Query Q3.3: Workshop Call for Papers
 **Query:**
 _Interlink a Workshop X that appears in CEUR-WS dataset with the Call for Papers as it was announced at EventSeer and/or WikiCfP_
-(interlink entities from CEUR-WS dataset and COLINDA: e.g. EventSeer and WikiCFP) 
-Clarifications: there might exist more than one resources returned.
+
+Interlink entities from CEUR-WS dataset and COLINDA: e.g. EventSeer and WikiCFP 
+
+Clarification: there might exist more than one resources returned.
 
 **Expected output format (CSV):**
 
@@ -75,8 +79,8 @@ _Interlink a Workshop or Conference X that appears in CEUR-WS dataset with the o
 
 ## Query Q3.5: Overall contribution to the Conference
 **Query:**
-_Identify an author X of a CEUR-WS paper presented at a workshop Y which is co-located with conference Z, 
-who was also author of a main track paper at the same conference Z_
+_Identify all papers edited by an author X of a CEUR-WS paper Y presented at a workshop Z which is co-located with conference Q, 
+and who was also author of a main track paper at the same conference Q_
 
 For instance, if the person is 'Ruben Verborgh' and the conference is ISWC14, the following list summarizes his contribution to the the conference:
 
@@ -92,7 +96,9 @@ For instance, if the person is 'Ruben Verborgh' and the conference is ISWC14, th
 
 ## Query Q3.6: Overall activity in a Year
 **Query:**
-_Identify for an author X of a CEUR-WS paper presented at a workshop Y which is co-located with conference Z, all his activity in year Z_
+_Identify, for an author X of a CEUR-WS paper Y, all his activity in year Z_
+
+Clarification: An activity can be considered both being author of a paper or editor of proceedings.
 
 For instance, if the person is 'Ruben Verborgh' and the year is 2014, the following list summarizes his overall activity for the year, besides his papers published by CEUR-WS:
 
@@ -116,6 +122,7 @@ For instance, if the person is 'Ruben Verborgh' and the year is 2014, the follow
 ## Query Q3.7: Full series of Workshops
 **Query:**
 _Identify full series of Workshops_
+
 Sometimes workshops change publisher over the course of time. 
 For instance, the Workshop on Modular Ontologies published its proceedings with CEUR-WS in 2006 and 2007, but afterwards it changed till 2012. 
 There are more Workshop like WoMO. 
@@ -133,9 +140,11 @@ The goal of this task is to identify such cases and complete the Workshop series
 
 ## Query Q3.8: Other direct collaborations
 **Query:**
-_Identify people directly associated with an author X of a paper Y at a CEUR-WS proceedings that do not appear to collaborate with him based on the CEUR-WS dataset_
+_Identify people who directly collaborated with an author X of a paper Y published by CEUR-WS that do not appear to collaborate with him based on the CEUR-WS dataset in year Z_
 
-For instance, if the person is 'Ruben Verborgh' and the year is 2014, the following list summarizes people he collaborated with in 2014 but not in papers or workshops published by CEUR-WS: 
+Clarification: Directly collaborated means that they were co-authors of papers, co-editors of proceedings or co-organizers of an event.
+
+For instance, if the person is 'Ruben Verborgh' and the year is 2014, the following list summarizes people he collaborated with in 2014 but not known based on CEUR-WS dataset: 
 
     resource-iri
     <http://dblp.l3s.de/d2r/resource/authors/Beno%C3%AEt_Encelle>
