@@ -28,7 +28,7 @@ homepage: http://ceur-ws.org/
 
 data dump: https://github.com/ceurws/lod/master/data/ceur-ws.ttl
 
-LD fragments: http://data.linkeddatafragments.org/ceur-ws
+Triple Pattern Fragments: http://data.linkeddatafragments.org/ceur-ws
 
 #### COLINDA
 
@@ -40,7 +40,7 @@ data dump: https://github.com/ceurws/lod/blob/master/data/colinda.nt
 
 endpoint: http://data.colinda.org/endpoint.html
 
-LD fragments: http://data.linkeddatafragments.org/colinda
+Triple Pattern Fragments: http://data.linkeddatafragments.org/colinda
 
 #### DBLP
 
@@ -52,7 +52,7 @@ data dump: http://dblp.l3s.de/dblp-2015-02-14.sql.gz
 
 endpoint: http://dblp.l3s.de/d2r/sparql 
 
-LD fragments: http://data.linkeddatafragments.org/dblp 
+Triple Pattern Fragments: http://data.linkeddatafragments.org/dblp 
 
 
 #### Semantic Lancet Triplestore 
@@ -65,7 +65,7 @@ data dump: https://github.com/ceurws/lod/blob/master/data/lancet.ttl
 
 endpoint: http://two.eelst.cs.unibo.it:8181/sparql.tpl 
 
-LD fragments: http://data.linkeddatafragments.org/lancet
+Triple Pattern Fragments: http://data.linkeddatafragments.org/lancet
 
 #### Semantic Web dog Food
 
@@ -73,7 +73,7 @@ homepage: http://data.semanticweb.org/
 
 data dump: http://data.semanticweb.org/dumps/
 
-LD fragments: http://data.linkeddatafragments.org/dogfood
+Triple Pattern Fragments: http://data.linkeddatafragments.org/dogfood
 
 
 #### Springer LD
@@ -86,6 +86,6 @@ data dump: https://github.com/ceurws/lod/blob/master/data/springer.nt
 
 endpoint: http://lod.springer.com/sparql
 
-LD fragments: http://data.linkeddatafragments.org/springer
+Triple Pattern Fragments: http://data.linkeddatafragments.org/springer
 
 ## Evaluation Datasets
