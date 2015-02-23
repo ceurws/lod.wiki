@@ -1,3 +1,5 @@
+__NOTOC__
+
 === Challenge general rules ===
 
 This page describes the overall organization and evaluation process of the Semantic Publishing Challenge tasks. General information about the Challenge is available in [[SemPub]].
