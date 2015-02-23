@@ -648,7 +648,7 @@ Use these values for *T* in the query; run the query for all values at once usin
 # Query Q1.19: Institutional Diversity and Internationality of a Workshop's Chairs
 **Query:** Identify the affiliations and countries of all editors of the proceedings of workshop *W*.  Use DBpedia resources for the countries.
 
-This extends [[Query 1|#query-q11-editors-of-a-proceedings-volume]].
+This extends [[Query 1|QueriesTask1#query-q11-editors-of-a-proceedings-volume]].
 
 **Expected output format (CSV):**
 
@@ -701,7 +701,7 @@ Use these values for *W* in the query; run the query for all values at once usin
 
 **Query:** Identify the full names of those *authors* of papers in the workshop series titled *T* that have so far been a (co-)author of a paper in every edition of the workshop that was published with CEUR-WS.org
 
-This is a variant of [[Query 7|#query-q17-chairs-over-the-history-of-a-workshop]].
+This is a variant of [[Query 7|QueriesTask1#query-q17-chairs-over-the-history-of-a-workshop]].
 
 **Expected output format (CSV):**
 
