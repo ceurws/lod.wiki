@@ -269,12 +269,14 @@ Use these values for *T* in the query; run the query for all values at once usin
 **CSV output:**
 
     workshop-title,edition-iri
+    "Linked Data on the Web",<http://ceur-ws.org/Vol-1184/>
     "Linked Data on the Web",<http://ceur-ws.org/Vol-996/>
     "Linked Data on the Web",<http://ceur-ws.org/Vol-937/>
     "Linked Data on the Web",<http://ceur-ws.org/Vol-813/>
     "Linked Data on the Web",<http://ceur-ws.org/Vol-628/>
     "Linked Data on the Web",<http://ceur-ws.org/Vol-538/>
     "Linked Data on the Web",<http://ceur-ws.org/Vol-369/>
+    "Workshop on Modular Ontologies",<http://ceur-ws.org/Vol-1248/>
     "Workshop on Modular Ontologies",<http://ceur-ws.org/Vol-1081/>
     "Workshop on Modular Ontologies",<http://ceur-ws.org/Vol-875/>
     "Workshop on Modular Ontologies",<http://ceur-ws.org/Vol-315/>
@@ -440,13 +442,17 @@ Use these values for *T* in the query; run the query for all values at once usin
 **CSV output:**
 
     workshop-title,edition-count
-    "Linked Data on the Web","6"^^xsd:integer
-    "Workshop on Modular Ontologies","7"^^xsd:integer
+    "Linked Data on the Web","7"^^xsd:integer
+    "Workshop on Modular Ontologies","8"^^xsd:integer
 
 
 ## Notes
 
 If information such as a full title “n-th workshop on …” is available, make use of it.  You will see that some editions of the Workshop on Modular Ontologies have not been published with CEUR-WS.org.
+
+## Changes
+
+* 2015-02-23: updated counts w.r.t. 2014 editions
 
 # Query Q1.12: Change of Workshop Title
 **Query:** Determine the title (without year) that workshop *W* had in its first edition
