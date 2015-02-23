@@ -698,3 +698,29 @@ Use these values for *W* in the query; run the query for all values at once usin
 * The markup for the chairs' affiliations in the proceedings tables of contents is not quite uniform, as you can see from comparing the volumes linked above.
 
 # Query Q1.20: Continuity of Authors
+
+**Query:** Identify the full names of those *authors* of papers in the workshop series titled *T* that have so far been a (co-)author of a paper in every edition of the workshop that was published with CEUR-WS.org
+
+This is a variant of [[Query 7|#query-q17-chairs-over-the-history-of-a-workshop]].
+
+**Expected output format (CSV):**
+
+    workshop-title,author-name
+    rdfs:Literal,rdfs:Literal
+    [...]
+
+## Example in TD
+
+Use these values for *T* in the query; run the query for all values at once using *OR*:
+* "Mathematical User Interfaces"
+* "Ontology Matching"
+
+**CSV output:**
+
+    workshop-title,chair-name
+    "Mathematical User Interface","Andrea Kohlhase"
+    "Ontology Matching","Jérôme Euzenat"
+
+## Notes
+
+Implement the query by looking for workshop title strings that *start* with the value given for *T*.
