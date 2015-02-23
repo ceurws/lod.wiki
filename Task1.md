@@ -44,6 +44,7 @@ Datasets can be downloaded here:
 CEUR-WS.org index page and several proceedings volumes.  Individual description given here; list of URLs for convenient one-time download below.
 
 * [index page](http://ceur-ws.org/) (valid HTML 4.01)
+* [Vol-1317](http://ceur-ws.org/Vol-1317/) (valid HTML5, microformats)
 * [Vol-1186](http://ceur-ws.org/Vol-1186/) (valid HTML5, microformats; multi-workshop volume)
 * [Vol-1128](http://ceur-ws.org/Vol-1128/) (valid HTML5, microformats)
 * [Vol-1123](http://ceur-ws.org/Vol-1123/) (valid HTML5, microformats)
@@ -107,23 +108,27 @@ CEUR-WS.org index page and several proceedings volumes.  Individual description 
 * [Vol-745](http://ceur-ws.org/Vol-745/) (invalid HTML 4.01, microformats)
 * [Vol-737](http://ceur-ws.org/Vol-737/) (mostly valid HTML 4.01, microformats)
 * [Vol-736](http://ceur-ws.org/Vol-736/) (mostly valid HTML 4.01, microformats)
-* [Vol-736](http://ceur-ws.org/Vol-736/) (mostly valid HTML 4.01, microformats)
 * [Vol-721](http://ceur-ws.org/Vol-721/) (invalid HTML 4.01, microformats)
 * [Vol-718](http://ceur-ws.org/Vol-718/) (invalid HTML 4.01, microformats)
 * [Vol-717](http://ceur-ws.org/Vol-717/) (mostly valid HTML 4.01, microformats)
+* [Vol-689](http://ceur-ws.org/Vol-689/) (invalid HTML 4.01, microformats)
 * [Vol-671](http://ceur-ws.org/Vol-671/) (invalid HTML 4.01, microformats)
 * [Vol-669](http://ceur-ws.org/Vol-669/) (mostly valid HTML 4.01, microformats)
 * [Vol-658](http://ceur-ws.org/Vol-658/) (invalid HTML 4.01, microformats)
 * [Vol-628](http://ceur-ws.org/Vol-628/) (invalid HTML 4.01, microformats)
 * [Vol-573](http://ceur-ws.org/Vol-573/) (invalid HTML 4.01, microformats)
 * [Vol-571](http://ceur-ws.org/Vol-571/) (invalid HTML 4.01, microformats)
+* [Vol-551](http://ceur-ws.org/Vol-551/) (invalid HTML 4.01, no semantic markup)
 * [Vol-538](http://ceur-ws.org/Vol-538/) (invalid HTML 4.01, no semantic markup)
 * [Vol-540](http://ceur-ws.org/Vol-540/) (valid XHTML+RDFa; RDFa different from later volumes)
 * [Vol-477](http://ceur-ws.org/Vol-477/) (invalid HTML 4.01, no semantic markup)
+* [Vol-431](http://ceur-ws.org/Vol-431/) (invalid HTML 4.01, no semantic markup)
 * [Vol-369](http://ceur-ws.org/Vol-369/) (invalid HTML 4.01, no semantic markup)
 * [Vol-353](http://ceur-ws.org/Vol-353/) (invalid HTML 4.01, no semantic markup)
 * [Vol-315](http://ceur-ws.org/Vol-315/) (invalid HTML 4.01, no semantic markup)
+* [Vol-304](http://ceur-ws.org/Vol-304/) (invalid HTML 4.01, no semantic markup)
 * [Vol-250](http://ceur-ws.org/Vol-250/) (invalid HTML 4.01, no semantic markup; poster abstracts tagged in a non-standard way, which is not to be confused with author names)
+* [Vol-225](http://ceur-ws.org/Vol-225/) (mostly valid HTML 4.01, no semantic markup)
 * [Vol-232](http://ceur-ws.org/Vol-232/) (invalid HTML 4.01, no semantic markup)
 * [Vol-189](http://ceur-ws.org/Vol-189/) (invalid HTML 4.01, no semantic markup; using a markup variant for the editors' affiliations)
 * [Vol-147](http://ceur-ws.org/Vol-147/) (invalid HTML 4.01, no semantic markup)
@@ -141,15 +146,24 @@ CEUR-WS.org index page and several proceedings volumes.  Individual description 
 List of URLs for one-time download:
 
     http://ceur-ws.org/
+    http://ceur-ws.org/Vol-1317/
+    http://ceur-ws.org/Vol-1186/
+    http://ceur-ws.org/Vol-1128/
+    http://ceur-ws.org/Vol-1123/
+    http://ceur-ws.org/Vol-1116/
+    http://ceur-ws.org/Vol-1111/
     http://ceur-ws.org/Vol-1085/
     http://ceur-ws.org/Vol-1081/
     http://ceur-ws.org/Vol-1044/
     http://ceur-ws.org/Vol-1019/
+    http://ceur-ws.org/Vol-1014/
+    http://ceur-ws.org/Vol-1010/
     http://ceur-ws.org/Vol-1008/
     http://ceur-ws.org/Vol-996/
     http://ceur-ws.org/Vol-994/
     http://ceur-ws.org/Vol-981/
     http://ceur-ws.org/Vol-979/
+    http://ceur-ws.org/Vol-958/
     http://ceur-ws.org/Vol-951/
     http://ceur-ws.org/Vol-946/
     http://ceur-ws.org/Vol-943/
@@ -157,6 +171,7 @@ List of URLs for one-time download:
     http://ceur-ws.org/Vol-936/
     http://ceur-ws.org/Vol-930/
     http://ceur-ws.org/Vol-929/
+    http://ceur-ws.org/Vol-921/
     http://ceur-ws.org/Vol-919/
     http://ceur-ws.org/Vol-914/
     http://ceur-ws.org/Vol-906/
@@ -170,57 +185,53 @@ List of URLs for one-time download:
     http://ceur-ws.org/Vol-890/
     http://ceur-ws.org/Vol-875/
     http://ceur-ws.org/Vol-869/
+    http://ceur-ws.org/Vol-862/
     http://ceur-ws.org/Vol-859/
+    http://ceur-ws.org/Vol-856/
+    http://ceur-ws.org/Vol-846/
+    http://ceur-ws.org/Vol-843/
     http://ceur-ws.org/Vol-840/
     http://ceur-ws.org/Vol-839/
     http://ceur-ws.org/Vol-838/
+    http://ceur-ws.org/Vol-830/
     http://ceur-ws.org/Vol-814/
     http://ceur-ws.org/Vol-813/
+    http://ceur-ws.org/Vol-809/
     http://ceur-ws.org/Vol-800/
     http://ceur-ws.org/Vol-798/
     http://ceur-ws.org/Vol-784/
     http://ceur-ws.org/Vol-783/
     http://ceur-ws.org/Vol-782/
+    http://ceur-ws.org/Vol-781/
     http://ceur-ws.org/Vol-779/
     http://ceur-ws.org/Vol-778/
     http://ceur-ws.org/Vol-775/
-    http://ceur-ws.org/Vol-736/
-    http://ceur-ws.org/Vol-721/
-    http://ceur-ws.org/Vol-671/
-    http://ceur-ws.org/Vol-669/
-    http://ceur-ws.org/Vol-658/
-    http://ceur-ws.org/Vol-628/
-    http://ceur-ws.org/Vol-538/
-    http://ceur-ws.org/Vol-369/
-    http://ceur-ws.org/Vol-315/
-    http://ceur-ws.org/Vol-232/
-    http://ceur-ws.org/Vol-1/
-    http://ceur-ws.org/Vol-1128/
-    http://ceur-ws.org/Vol-1123/
-    http://ceur-ws.org/Vol-1116/
-    http://ceur-ws.org/Vol-1111/
-    http://ceur-ws.org/Vol-1014/
-    http://ceur-ws.org/Vol-1010/
-    http://ceur-ws.org/Vol-958/
-    http://ceur-ws.org/Vol-921/
-    http://ceur-ws.org/Vol-862/
-    http://ceur-ws.org/Vol-856/
-    http://ceur-ws.org/Vol-846/
-    http://ceur-ws.org/Vol-843/
-    http://ceur-ws.org/Vol-830/
-    http://ceur-ws.org/Vol-809/
-    http://ceur-ws.org/Vol-781/
     http://ceur-ws.org/Vol-748/
     http://ceur-ws.org/Vol-745/
     http://ceur-ws.org/Vol-737/
     http://ceur-ws.org/Vol-736/
+    http://ceur-ws.org/Vol-721/
     http://ceur-ws.org/Vol-718/
     http://ceur-ws.org/Vol-717/
+    http://ceur-ws.org/Vol-689/
+    http://ceur-ws.org/Vol-671/
+    http://ceur-ws.org/Vol-669/
+    http://ceur-ws.org/Vol-658/
+    http://ceur-ws.org/Vol-628/
     http://ceur-ws.org/Vol-573/
     http://ceur-ws.org/Vol-571/
+    http://ceur-ws.org/Vol-551/
+    http://ceur-ws.org/Vol-538/
+    http://ceur-ws.org/Vol-540/
     http://ceur-ws.org/Vol-477/
+    http://ceur-ws.org/Vol-431/
+    http://ceur-ws.org/Vol-369/
     http://ceur-ws.org/Vol-353/
+    http://ceur-ws.org/Vol-315/
+    http://ceur-ws.org/Vol-304/
     http://ceur-ws.org/Vol-250/
+    http://ceur-ws.org/Vol-225/
+    http://ceur-ws.org/Vol-232/
     http://ceur-ws.org/Vol-189/
     http://ceur-ws.org/Vol-147/
     http://ceur-ws.org/Vol-104/
@@ -232,6 +243,7 @@ List of URLs for one-time download:
     http://ceur-ws.org/Vol-22/
     http://ceur-ws.org/Vol-11/
     http://ceur-ws.org/Vol-5/
+    http://ceur-ws.org/Vol-1/
 
 ### Evalation dataset ED1
 
@@ -261,5 +273,7 @@ Participants are required to produce a dataset for answering the following queri
 * Q1.16: Of the workshops that had editions at conference *C* both in year *Y* and *Y+1*, identify the workshop(s) with the biggest percentage of growth
 * Q1.17: Return the acronyms of those workshops of conference *C* in year *Y* whose previous edition was co-located with a different conference series.
 * Q1.18: Of the workshop series titled *T*, identify those editions that took place more than two months later/earlier than the previous edition that was published with CEUR-WS.org
+* Q1.19: Identify the affiliations and countries of all editors of the proceedings of workshop *W*. Use DBpedia resources for the countries.
+* Q1.20: Identify the full names of those authors of papers in the workshop series titled *T* that have so far been a (co-)author of a paper in every edition of the workshop that was published with CEUR-WS.org
 
 These queries have to be translated in SPARQL according to the [[challenge's general rules|ChallengeStructure]] and have to produce an output according to the [[detailed rules|QueriesTask1]].
