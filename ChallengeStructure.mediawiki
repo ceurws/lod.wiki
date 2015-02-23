@@ -2,7 +2,7 @@ __NOTOC__
 
 === Challenge general rules ===
 
-This page describes the overall organization and evaluation process of the Semantic Publishing Challenge tasks. General information about the Challenge is available in [[SemPub]].
+This page describes the overall organization and evaluation process of the Semantic Publishing Challenge tasks. General information about the Challenge is available in [[SemPub2015]].
 
 '''Participants can participate in any number of tasks, as the tasks are independent.'''
 
