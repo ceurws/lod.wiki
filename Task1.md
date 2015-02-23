@@ -44,6 +44,7 @@ Datasets can be downloaded here:
 CEUR-WS.org index page and several proceedings volumes.  Individual description given here; list of URLs for convenient one-time download below.
 
 * [index page](http://ceur-ws.org/) (valid HTML 4.01)
+* [Vol-1186](http://ceur-ws.org/Vol-1186/) (valid HTML5, microformats; multi-workshop volume)
 * [Vol-1128](http://ceur-ws.org/Vol-1128/) (valid HTML5, microformats)
 * [Vol-1123](http://ceur-ws.org/Vol-1123/) (valid HTML5, microformats)
 * [Vol-1116](http://ceur-ws.org/Vol-1116/) (valid HTML5, microformats)
