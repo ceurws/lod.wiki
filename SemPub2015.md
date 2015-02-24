@@ -8,6 +8,8 @@
 ## News ##
 **The Challenge is open! Please subscribe to [the mailing list](#mailing-list) to be kept up to date.**
 
+**1500 Euros has been secured for the final prizes!**
+
 ### Motivation and objectives
 
 This is the next iteration of the successful [Semantic Publishing Challenge of ESWC 2014](http://challenges.2014.eswc-conferences.org/index.php/SemPub/). We continue pursuing the objective of assessing the quality of scientific output,  evolving the dataset bootstrapped in 2014 to take into account the wider ecosystem of publications. 
@@ -59,6 +61,8 @@ We are also planning to allow winners to present their work in a special slot of
 Six winners will be selected. For each task we will select:
 * best performing tool, given to the paper which will get the highest score in the evaluation
 * most original approach, selected by the Challenge Committee with the reviewing process
+
+**An amount of 1500 Euro has been secured for the final prizes. We are currently working on securing further funding.**
 
 ### How to participate
 Participants are required to submit:
