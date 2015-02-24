@@ -82,7 +82,7 @@ We invite the potential participants to subscribe to our mailing list at https:/
 ### Important dates
 
 * February 9, 2015: Publication of the full description of tasks, rules and queries; publication of the training/testing dataset
-* March 7, 2015, 23:59 (Hawaii time): Deadline for making remarks to the training/testing dataset
+* March 8, 2015, 23:59 (Hawaii time): Deadline for making remarks to the training/testing dataset
 * March 10, 2015: Publication of the final training/testing dataset
 * March 20, 2015, 23:59 (Hawaii time): Abstract Submission
 * **March 27, 2015, 23:59 (Hawaii time)**: Paper Submission
