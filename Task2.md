@@ -207,15 +207,15 @@ List of URLs for one-time download:
     http://ceur-ws.org/Vol-1123/paper4.pdf
     http://ceur-ws.org/Vol-1123/paper5.pdf
     http://ceur-ws.org/Vol-1123/paper6.pdf
-    http://ceur-ws.org/Vol-813/ldow2011-paper1.pdf 
-    http://ceur-ws.org/Vol-813/ldow2011-paper2.pdf
-    http://ceur-ws.org/Vol-813/ldow2011-paper3.pdf
-    http://ceur-ws.org/Vol-813/ldow2011-paper4.pdf
-    http://ceur-ws.org/Vol-813/ldow2011-paper5.pdf
-    http://ceur-ws.org/Vol-813/ldow2011-paper6.pdf
-    http://ceur-ws.org/Vol-813/ldow2011-paper7.pdf
-    http://ceur-ws.org/Vol-813/ldow2011-paper8.pdf
-    http://ceur-ws.org/Vol-813/ldow2011-paper9.pdf
+    http://ceur-ws.org/Vol-813/ldow2011-paper01.pdf 
+    http://ceur-ws.org/Vol-813/ldow2011-paper02.pdf
+    http://ceur-ws.org/Vol-813/ldow2011-paper03.pdf
+    http://ceur-ws.org/Vol-813/ldow2011-paper04.pdf
+    http://ceur-ws.org/Vol-813/ldow2011-paper05.pdf
+    http://ceur-ws.org/Vol-813/ldow2011-paper06.pdf
+    http://ceur-ws.org/Vol-813/ldow2011-paper07.pdf
+    http://ceur-ws.org/Vol-813/ldow2011-paper08.pdf
+    http://ceur-ws.org/Vol-813/ldow2011-paper09.pdf
     http://ceur-ws.org/Vol-813/ldow2011-paper10.pdf
     http://ceur-ws.org/Vol-813/ldow2011-paper11.pdf
     http://ceur-ws.org/Vol-813/ldow2011-paper12.pdf
