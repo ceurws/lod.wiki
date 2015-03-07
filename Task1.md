@@ -276,4 +276,4 @@ Participants are required to produce a dataset for answering the following queri
 * Q1.19: Identify the affiliations and countries of all editors of the proceedings of workshop *W*. Use DBpedia resources for the countries.
 * Q1.20: Identify the full names of those authors of papers in the workshop series titled *T* that have so far been a (co-)author of a paper in every edition of the workshop that was published with CEUR-WS.org
 
-These queries have to be translated in SPARQL according to the [[challenge's general rules|ChallengeStructure]] and have to produce an output according to the [[detailed rules|QueriesTask1]].
+These queries have to be translated in SPARQL according to the [[challenge's general rules|GeneralRules]] and have to produce an output according to the [[detailed rules|QueriesTask1]].
