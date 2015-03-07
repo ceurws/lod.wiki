@@ -200,7 +200,7 @@ Use these values for *W* in the query; run the query for all values at once usin
 **Expected output format (CSV):**
 
     workshop-iri,avg-page-count
-    <IRI>,xsd:integer
+    <IRI>,xsd:decimal
     [...]
 
 ## Example in TD
@@ -215,13 +215,16 @@ Use these values for *W* in the query; run the query for all values at once usin
     <http://ceur-ws.org/Vol-1085/>,"11.93333333333333"^^xsd:decimal
     <http://ceur-ws.org/Vol-994/>,"10.125"^^xsd:decimal
 
-
 ## Notes
 
 * The papers of http://ceur-ws.org/Vol-1085/ always start on odd pages.
 * The page counting in http://ceur-ws.org/Vol-994/ doesn't start from 1.
 * http://ceur-ws.org/Vol-1085/ and http://ceur-ws.org/Vol-994/ use RDFa.  Also be prepared to process tables of contents that don't use RDFa or microformats.  They obviously use different markup for the page numbers.
 * Page numbers in tables of contents are optional at CEUR-WS.org.  You only need to be able to answer this query for proceedings volumes that use page numbers; we do not ask you to determine the length of the paper PDF documents.
+
+## Changes
+
+* 2015-03-07: fixed datatype in “expected output format” to *xsd:decimal*
 
 # Query Q1.5: Publication Turnaround
 **Query:** Find out whether the proceedings of workshop *W* were published on CEUR-WS.org before the workshop took place.
@@ -248,7 +251,7 @@ Use these values for *W* in the query; run the query for all values at once usin
 
 ## Notes
 
-Old proceedings volumes do not have a separate “published” date, but only a “submitted” date.  For them, the “published” information is only available from the [http://ceur-ws.org/ main index].
+Old proceedings volumes do not have a separate “published” date, but only a “submitted” date.  For them, the “published” information is only available from the [main index](http://ceur-ws.org/).
 
 # Query Q1.6: Previous Editions of a Workshop
 **Query:** Identify all editions that the workshop series titled *T* has published with CEUR-WS.org
@@ -282,7 +285,6 @@ Use these values for *T* in the query; run the query for all values at once usin
     "Workshop on Modular Ontologies",<http://ceur-ws.org/Vol-315/>
     "Workshop on Modular Ontologies",<http://ceur-ws.org/Vol-232/>
 
-
 ## Notes
 
 Implement the query by looking for workshop title strings that *start* with the value given for *T*.
@@ -302,7 +304,7 @@ Implement the query by looking for workshop title strings that *start* with the 
 Use these values for *T* in the query; run the query for all values at once using *OR*:
 * "Linked Data on the Web"
 * "Semantic Publishing"
-* "URSW"
+* "Uncertainty Reasoning for the Semantic Web"
 
 **CSV output:**
 
@@ -312,12 +314,16 @@ Use these values for *T* in the query; run the query for all values at once usin
     "Linked Data on the Web","Tim Berners-Lee"
     "Semantic Publishing","Alexander García Castro"
     "Semantic Publishing","Christoph Lange"
-    "URSW","Paulo C. G. da Costa"
-    "URSW","Michael Pool"
+    "Uncertainty Reasoning for the Semantic Web","Paulo C. G. da Costa"
+    "Uncertainty Reasoning for the Semantic Web","Michael Pool"
 
 ## Notes
 
 Implement the query by looking for workshop title strings that *start* with the value given for *T*.
+
+## Changes
+
+* 2015-03-07: fixed title of third example workshop: using full title “Uncertainty Reasoning for the Semantic Web” instead of abbreviation “URSW”.
 
 # Query Q1.8: All Workshops of a Conference
 **Query:** Identify all CEUR-WS.org proceedings volumes in which papers of workshops of conference *C* in year *Y* were published
@@ -351,7 +357,7 @@ Use these values in the query; run the query for all values at once using *OR*:
 
 Conferences may be abbreviated in different ways, e.g. "CCCCYYYY", "CCCC YYYY" or "CCCC'YY".
 
-# Query Q1.9: Paper Co-Authored by Chairs
+# Query Q1.9: Papers Co-Authored by Chairs
 **Query:** Identify those papers of workshop *W* that were (co-)authored by at least one chair of the workshop
 
 **Expected output format (CSV):**
@@ -422,6 +428,11 @@ Use these values for *W* in the query; run the query for all values at once usin
 * http://ceur-ws.org/Vol-1085/ has not had an invited paper.
 * Some workshops dedicate one session to invited papers, which is, if microformat markup is used in the table of contents, marked up as *CEURSESSION*.
 * Invited papers may also be listed as “invited *talks*” (e.g. in Vol-875 and Vol-1) or “keynotes”.
+* We do not require author name disambiguation here (but do so in [[Task 3|Task3]]).  As you can see for http://ceur-ws.org/Vol-1/ above, if authors are not listed with their full names but only with their initials, that's what this query should return.
+
+## Changes
+
+* 2015-03-07: added explanatory note on author names with initials
 
 # Query Q1.11: Number of Editions of a Workshop
 **Query:** Determine the overall number of editions that the workshop series titled *T* has had, regardless of whether published with CEUR-WS.org
@@ -444,7 +455,6 @@ Use these values for *T* in the query; run the query for all values at once usin
     workshop-title,edition-count
     "Linked Data on the Web","7"^^xsd:integer
     "Workshop on Modular Ontologies","8"^^xsd:integer
-
 
 ## Notes
 
@@ -478,7 +488,7 @@ Use these values for *W* in the query; run the query for all values at once usin
 
 ## Notes
 
-For answering this query you may assume that the “see also” links in the [http://ceur-ws.org main index] always point to previous editions of a workshop.  In reality, they sometimes point to closely related but different workshops, and in your LOD they should be represented in a way that also allows for the latter situation.
+For answering this query you may assume that the “see also” links in the [main index](http://ceur-ws.org) always point to previous editions of a workshop.  In reality, they sometimes point to closely related but different workshops, and in your LOD they should be represented in a way that also allows for the latter situation.
 
 # Query Q1.13: Workshops that have Died
 **Query:** Of the workshops of conference *C* in year *Y*, identify those that had taken place at least once before and did not publish with CEUR-WS.org in the following year (and that therefore probably no longer took place)
@@ -498,18 +508,18 @@ Use this value in the query:
 **CSV output:**
 
     conference-acronym,year,volume-iri
-    "ISWC","2012"^^xsd:integer,<http://ceur-ws.org/Vol-951/> (*)
-    "ISWC","2012"^^xsd:integer,<http://ceur-ws.org/Vol-946/> (*)
     "ISWC","2012"^^xsd:integer,<http://ceur-ws.org/Vol-936/>
-    "ISWC","2012"^^xsd:integer,<http://ceur-ws.org/Vol-929/> (*)
-    "ISWC","2012"^^xsd:integer,<http://ceur-ws.org/Vol-902/> (*)
     "ISWC","2012"^^xsd:integer,<http://ceur-ws.org/Vol-901/>
     "ISWC","2012"^^xsd:integer,<http://ceur-ws.org/Vol-890/>
 
-
 ## Notes
 
-At the time of publishing this example (6 December 2013), the proceedings of [http://iswc2013.semanticweb.org/content/om-2013 Ontology Matching] (successor of [http://ceur-ws.org/Vol-946/ Vol-946]) and [http://iswc2013.semanticweb.org/content/wop-2013 Ontology Patterns] (successor of [http://ceur-ws.org/Vol-929/ Vol-929]), [http://iswc2013.semanticweb.org/content/lisc-2013 Linked Science] (successor of [http://ceur-ws.org/Vol-951/ Vol-951]) and [http://iswc2013.semanticweb.org/content/derive-2013 DeRiVE] (successor of [http://ceur-ws.org/Vol-902/ Vol-902]) had not yet been published.  Therefore, the records marked *(*)* in the example output may or may not be listed in your result set, depending on when you downloaded the [http://ceur-ws.org main index] and ran your information extraction tool on it.  For the final evaluation we will make sure not to use such moving targets.
+* For the purpose of this task, http://ceur-ws.org/Vol-914/ (posters and demonstrations) can also be considered a “workshop” of the conference.
+
+## Changes
+
+* 2015-03-07: updated list of workshops; we now know for sure what workshops of ISWC 2013 published with CEUR-WS.org.
+* 2015-03-07: added clarifying note about “posters and demonstrations”
 
 # Query Q1.14: Papers of a Workshop Published Jointly with Others
 **Query:** Identify the papers of the workshop titled *T* (which was published in a joint volume *V* with other workshops)
@@ -588,7 +598,7 @@ Use this value in the query:
 ## Notes
 
 * The two candidate workshops for WWW 2012 are “Making Sense of Microposts” (grown from 10 to 14 papers) and “Linked Data on the Web” (shrunk from 18 to 13 papers).
-* For answering this query you may assume that the “see also” links in the [http://ceur-ws.org main index] always point to previous editions of a workshop.  In reality, they sometimes point to closely related but different workshops, and in your LOD they should be represented in a way that also allows for the latter situation.
+* For answering this query you may assume that the “see also” links in the [main index](http://ceur-ws.org) always point to previous editions of a workshop.  In reality, they sometimes point to closely related but different workshops, and in your LOD they should be represented in a way that also allows for the latter situation.
 * “Number of papers” is defined as in [[#Query_Q1.2:_Numbers_of_Papers_in_a_Workshop|Q1.2]].
 
 # Query Q1.17: Change of Conference Affiliation
@@ -618,7 +628,7 @@ Use these values in the query; run the query for all values at once using *OR*:
 ## Notes
 
 * In 2012, HPCSW was at ISWC (Vol-943); in 2011, it was at ESWC (Vol-736).
-* HPCSW 2012 was published in a joint volume with other workshops.  Therefore, the “see also” links in [http://ceur-ws.org/#Vol-943 its main index entry] also point to previous editions of other workshops.  Please only take into account the previous editions of HPCSW for answering this query.
+* HPCSW 2012 was published in a joint volume with other workshops.  Therefore, the “see also” links in [its main index entry](http://ceur-ws.org/#Vol-943) also point to previous editions of other workshops.  Please only take into account the previous editions of HPCSW for answering this query.
 * In 2012, OSEMA was at FOIS (Vol-886); in 2011, it was at ESWC (Vol-748).
 * WoMO was with FOIS 2012 (Vol-875) but ESSLLI 2011 (not published with CEUR) and ESWC 2008 (then named WORM), or K-CAP 2007
 
@@ -705,7 +715,7 @@ Use these values for *W* in the query; run the query for all values at once usin
 
 # Query Q1.20: Continuity of Authors
 
-**Query:** Identify the full names of those *authors* of papers in the workshop series titled *T* that have so far been a (co-)author of a paper in every edition of the workshop that was published with CEUR-WS.org
+**Query:** Identify the full names of those *authors* of papers in the workshop series titled *T* that have so far been a (co-)author of a paper in every edition of the workshop that was published with CEUR-WS.org.
 
 This is a variant of [[Query 7|QueriesTask1#query-q17-chairs-over-the-history-of-a-workshop]].
 
@@ -729,4 +739,9 @@ Use these values for *T* in the query; run the query for all values at once usin
 
 ## Notes
 
-Implement the query by looking for workshop title strings that *start* with the value given for *T*.
+* Implement the query by looking for workshop title strings that *start* with the value given for *T*.
+* “Mathematical User Interfaces” has always been published in a multi-workshop volume.
+
+## Changes
+
+* 2015-03-07: added clarification about multi-workshop volumes
