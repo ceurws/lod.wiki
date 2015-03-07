@@ -1,6 +1,6 @@
 # Semantic Publishing Challenge 2015
 
-… co-located with: <a href="http://2015.eswc-conferences.org">Extended Semantic Web Conference 2015</a>
+… co-located with: <a href="http://2015.eswc-conferences.org">Extended Semantic Web Conference 2015</a>, which also hosts [SePublica](http://sepublica.info), a workshop on semantic publishing.
 
 … sponsored by: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.mendeley.com"><img src="https://www.mendeley.com/assets/weblet-homepage/images/mendeley-logo-red.png" width="120px" title="Sponsored by Mendeley" alt="Sponsored by Mendeley" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.springer.com/"><img src="http://www.springer.com/spcom/sites/sgw/images/logo.png" width="200px" title="Sponsored by Springer" alt="Sponsored by Springer"/></a>
 
