@@ -26,7 +26,7 @@ Metadata about CEUR-WS.org Workshop Proceedings
 
 homepage: http://ceur-ws.org/ 
 
-data dump: https://github.com/ceurws/lod/master/data/ceur-ws.ttl
+data dump: https://github.com/ceurws/lod/blob/master/data/ceur-ws.ttl
 
 Triple Pattern Fragments: http://data.linkeddatafragments.org/ceur-ws
 
