@@ -106,6 +106,7 @@ We invite the potential participants to subscribe to our mailing list at https:/
 * **Sarven Capadisli**, Bern University of Applied Sciences, Switzerland / University of Bonn, Germany
 * **Paolo Ciancarini**, University of Bologna
 * **Jerome David**, INRIA, France
+* **Laura Drăgan**, University of Southampton, UK
 * **Kai Eckert**, University of Mannheim, Germany
 * **Jérôme Euzenat**, INRIA, France
 * **Maxim Kolchin**, ITMO University, Saint-Petersburg, Russia
