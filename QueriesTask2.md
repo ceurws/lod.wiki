@@ -293,8 +293,9 @@ The following output would be considered correct as well:
 _CSV output:_
 <pre>
 funding-agency-iri, funding-agency-name 
-&lt;http://ceur-ws.org/agency/royal-netherlands-academy-of-arts&gt;,"Federal Ministry of Education and Research"
+&lt;http://ceur-ws.org/agency/federal-ministry-of-education-and-research&gt;,"Federal Ministry of Education and Research"
 </pre>
+
 
 
 
