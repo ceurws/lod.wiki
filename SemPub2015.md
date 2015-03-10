@@ -109,9 +109,11 @@ We invite the potential participants to subscribe to our mailing list at https:/
 * **Laura Drăgan**, University of Southampton, UK
 * **Kai Eckert**, University of Mannheim, Germany
 * **Jérôme Euzenat**, INRIA, France
+* **Alexander García Castro**, American Psychological Association, US
 * **Maxim Kolchin**, ITMO University, Saint-Petersburg, Russia
 * **Fedor Kozlov**, ITMO University, Saint-Petersburg, Russia
 * **Peep Küngas**, University of Tartu, Estonia
+* **Philipp Lord**, Newcastle University, UK
 * **Philipp Mayr**, GESIS, Germany
 * **Jodi Schneider**, INRIA, France
 * **Selver Softic**, Graz University of Technology Austria
