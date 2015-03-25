@@ -91,8 +91,8 @@ We invite the potential participants to subscribe to our mailing list at https:/
 * March 8, 2015, 23:59 (Hawaii time): Deadline for making remarks to the training/testing dataset
 * March 10, 2015: Publication of the final training/testing dataset
 * March 20, 2015, 23:59 (Hawaii time): Abstract Submission
-* **April, 5, 23:59 (Hawaii time)**: Paper Submission (EXTENDED)
-* April 9, 2015, 23:59 (Hawaii time): Notification and invitation to submit task results
+* **April, 5, 23:59 (Hawaii time)**: Paper Submission (**EXTENDED**)
+* April 12, 2015, 23:59 (Hawaii time): Notification and invitation to submit task results
 * April 24, 2015: Full paper camera-ready
 * April 27, 2015: Publication of the evaluation dataset
 * **April 30, 2015, 23:59 (Hawaii time)**: Results submission
