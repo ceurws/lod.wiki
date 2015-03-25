@@ -7,9 +7,9 @@
 
 ## News ##
 
-**Paper submissions deadline EXTENDED until April, 5th**
+**Paper submissions deadline EXTENDED until April, 5th.**
 
-**Submissions are also accepted in RASH format or Linked Research format**
+**Submissions are also accepted in RASH format or Linked Research format.**
 
 **1500 Euros has been secured for the final prizes!**
 
