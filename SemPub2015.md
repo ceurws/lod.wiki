@@ -6,9 +6,15 @@
 
 
 ## News ##
-**The Challenge is open! Please subscribe to [the mailing list](#mailing-list) to be kept up to date.**
+
+**Paper submissions deadline EXTENDED until April, 5th**
+
+**Submissions are also accepted in RASH format or Linked Research format**
 
 **1500 Euros has been secured for the final prizes!**
+
+**The Challenge is open! Please subscribe to [the mailing list](#mailing-list) to be kept up to date.**
+
 
 ### Motivation and objectives
 
@@ -85,7 +91,7 @@ We invite the potential participants to subscribe to our mailing list at https:/
 * March 8, 2015, 23:59 (Hawaii time): Deadline for making remarks to the training/testing dataset
 * March 10, 2015: Publication of the final training/testing dataset
 * March 20, 2015, 23:59 (Hawaii time): Abstract Submission
-* **March 27, 2015, 23:59 (Hawaii time)**: Paper Submission
+* **April, 5, 23:59 (Hawaii time)**: Paper Submission (EXTENDED)
 * April 9, 2015, 23:59 (Hawaii time): Notification and invitation to submit task results
 * April 24, 2015: Full paper camera-ready
 * April 27, 2015: Publication of the evaluation dataset
