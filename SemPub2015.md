@@ -119,7 +119,7 @@ We invite the potential participants to subscribe to our mailing list at https:/
 * **Maxim Kolchin**, ITMO University, Saint-Petersburg, Russia
 * **Fedor Kozlov**, ITMO University, Saint-Petersburg, Russia
 * **Peep Küngas**, University of Tartu, Estonia
-* **Philipp Lord**, Newcastle University, UK
+* **Phillip Lord**, Newcastle University, UK
 * **Philipp Mayr**, GESIS, Germany
 * **Jodi Schneider**, INRIA, France
 * **Selver Softic**, Graz University of Technology Austria
