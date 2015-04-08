@@ -626,15 +626,22 @@ Use these values in the query; run the query for all values at once using *OR*:
     conference-acronym,year,workshop-acronym
     "ISWC","2012"^^xsd:integer,"HPCSW"
     "FOIS","2012"^^xsd:integer,"OSEMA"
-    "ESWC","2012"^^xsd:integer,"SBPM"
+    "FOIS","2012"^^xsd:integer,"WoMO"
+    "ESWC","2012"^^xsd:integer,"IWEST"
 
 ## Notes
 
 * In 2012, HPCSW was at ISWC (Vol-943); in 2011, it was at ESWC (Vol-736).
 * HPCSW 2012 was published in a joint volume with other workshops.  Therefore, the “see also” links in [its main index entry](http://ceur-ws.org/#Vol-943) also point to previous editions of other workshops.  Please only take into account the previous editions of HPCSW for answering this query.
 * In 2012, OSEMA was at FOIS (Vol-886); in 2011, it was at ESWC (Vol-748).
-* WoMO was with FOIS 2012 (Vol-875) but ESSLLI 2011 (not published with CEUR) and ESWC 2008 (then named WORM), or K-CAP 2007
+* WoMO was with FOIS 2012 (Vol-875), but its previous editions were with: ESSLLI 2011 (not published with CEUR; challenge participants are not expected to know this), ESWC 2008 (the “see also” links point there, even though it was named WORM back then), and K-CAP 2007.  ESWC 2008 or K-CAP 2007 (or both of them) justify that WoMO should be included in the results.
+* In 2012, IWEST was at ESWC (Vol-843); in 2010, it was at ISWC (Vol-666).
 
+## Changes
+
+* 2015-04-08: added WoMO 2012 to expected results, and justified.
+* 2015-04-08: removed SBPM 2012 from expected results, as it took place at ESWC 2012 and at ESWC 2010.  It also took place, in its 6th edition, at ESWC 2011, but this edition was not published with CEUR-WS.org.
+* 2015-04-08: added IWEST 2012 to expected results, and justified.
 
 # Query Q1.18: Change of Workshop Date
 **Query:** Of the workshop series titled *T*, identify those editions that took place more than two months later/earlier than the previous edition that was published with CEUR-WS.org.  Return the years before and after the change.  For simplicity, count months, not exact days, e.g. “December – October = 2”.
