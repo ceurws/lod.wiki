@@ -54,6 +54,8 @@ Participants are required to interlink the CEUR-WS.org linked dataset with relev
 Participants will be requested to submit the LOD that their tool produces from the evaluation dataset, as well as a paper that describes their approach. They will also be given a set of queries in natural language form and will be asked to translate those queries into a SPARQL form that works on their LOD.
 The results of the queries on the produced LOD will be compared with the expected output, and precision and recall will be measured to identify the best performing approach. Separately, the most original approach will be assigned by the Program Committee.
 
+For details, see our [[general rules|GeneralRules]].
+
 ### Feedback and discussion
 [A discussion group is open](#mailing-list) for participants to ask questions and to receive updates about the challenge.
 
