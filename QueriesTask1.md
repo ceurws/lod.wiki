@@ -72,6 +72,9 @@ Use these values for *W* in the query; run the query for all values at once usin
     <http://ceur-ws.org/Vol-1/>,"Manfred A. Jeusfeld"
     <http://ceur-ws.org/Vol-1/>,"Werner Nutt"
 
+## Notes
+
+* In the [main index](http://ceur-ws.org/) the editors of http://ceur-ws.org/Vol-1/ are given with initials instead of full given names (e.g. “M.A. Jeusfeld”).  Returning these names in *addition* to the full names (which are given in the table of contents) is fine, but we expect at least the full names to be returned.
 
 # Query Q1.2: Numbers of Papers in a Workshop
 **Query:** Count the number of papers in workshop *W*
