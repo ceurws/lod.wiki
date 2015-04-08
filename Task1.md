@@ -83,7 +83,7 @@ CEUR-WS.org index page and several proceedings volumes.  Individual description 
 * [Vol-890](http://ceur-ws.org/Vol-890/) (invalid HTML 4.01, microformats)
 * [Vol-875](http://ceur-ws.org/Vol-875/) (mostly valid HTML 4.01, microformats)
 * [Vol-869](http://ceur-ws.org/Vol-869/) (invalid HTML 4.01, microformats)
-* [Vol-862](http://ceur-ws.org/Vol-862/) (invalid HTML 4.01, microformats)
+* [Vol-862](http://ceur-ws.org/Vol-862/) (invalid HTML 4.01, microformats; multi-workshop volume)
 * [Vol-859](http://ceur-ws.org/Vol-859/) (invalid HTML 4.01, microformats)
 * [Vol-856](http://ceur-ws.org/Vol-856/) (invalid HTML 4.01, microformats)
 * [Vol-846](http://ceur-ws.org/Vol-846/) (invalid HTML 4.01, microformats)
