@@ -123,6 +123,7 @@ We invite the potential participants to subscribe to our mailing list at https:/
 * **Peep Küngas**, University of Tartu, Estonia
 * **Phillip Lord**, Newcastle University, UK
 * **Philipp Mayr**, GESIS, Germany
+* **Axel-Cyrille Ngonga Ngomo**, University of Leipzig, Germany
 * **Jodi Schneider**, INRIA, France
 * **Selver Softic**, Graz University of Technology Austria
 * **Michael Wagner**, Schloss Dagstuhl, Leibniz-Zentrum für Informatik, Germany
