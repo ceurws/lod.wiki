@@ -253,9 +253,197 @@ List of URLs for one-time download:
     http://ceur-ws.org/Vol-315/paper8.pdf
 
    
-### Evalation dataset ED1
+### Evalation dataset ED2
 
-To be announced a few days before the deadline.
+The dataset ED2 is a superset of TD2. It includes **all papers in TD2 plus the papers listed below**.
+
+The PDF papers are available in CEUR-WS.org. Individual description given here; list of URLs for convenient one-time download below.
+
+**Vol-1301**
+* http://ceur-ws.org/Vol-1301/ontocomodise2014_1.pdf
+* http://ceur-ws.org/Vol-1301/ontocomodise2014_2.pdf
+* http://ceur-ws.org/Vol-1301/ontocomodise2014_3.pdf
+* http://ceur-ws.org/Vol-1301/ontocomodise2014_4.pdf
+* http://ceur-ws.org/Vol-1301/ontocomodise2014_5.pdf
+* http://ceur-ws.org/Vol-1301/ontocomodise2014_6.pdf
+* http://ceur-ws.org/Vol-1301/ontocomodise2014_7.pdf
+* http://ceur-ws.org/Vol-1301/ontocomodise2014_8.pdf
+* http://ceur-ws.org/Vol-1301/ontocomodise2014_9.pdf
+* http://ceur-ws.org/Vol-1301/ontocomodise2014_10.pdf
+
+**Vol-1184**
+* http://ceur-ws.org/Vol-1184/ldow2014_paper_01.pdf
+* http://ceur-ws.org/Vol-1184/ldow2014_paper_02.pdf
+* http://ceur-ws.org/Vol-1184/ldow2014_paper_03.pdf
+* http://ceur-ws.org/Vol-1184/ldow2014_paper_04.pdf
+* http://ceur-ws.org/Vol-1184/ldow2014_paper_05.pdf
+* http://ceur-ws.org/Vol-1184/ldow2014_paper_06.pdf
+* http://ceur-ws.org/Vol-1184/ldow2014_paper_07.pdf
+* http://ceur-ws.org/Vol-1184/ldow2014_paper_08.pdf
+* http://ceur-ws.org/Vol-1184/ldow2014_paper_09.pdf
+* http://ceur-ws.org/Vol-1184/ldow2014_paper_10.pdf
+* http://ceur-ws.org/Vol-1184/ldow2014_paper_11.pdf
+* http://ceur-ws.org/Vol-1184/ldow2014_paper_12.pdf
+* http://ceur-ws.org/Vol-1184/ldow2014_paper_13.pdf
+
+**Vol-1116**
+* http://ceur-ws.org/Vol-1116/paper1.pdf
+* http://ceur-ws.org/Vol-1116/paper2.pdf
+* http://ceur-ws.org/Vol-1116/paper3.pdf
+* http://ceur-ws.org/Vol-1116/paper4.pdf
+* http://ceur-ws.org/Vol-1116/paper5.pdf
+* http://ceur-ws.org/Vol-1116/paper6.pdf
+* http://ceur-ws.org/Vol-1116/paper7.pdf
+* http://ceur-ws.org/Vol-1116/paper8.pdf
+
+**Vol-1044**
+* http://ceur-ws.org/Vol-1044/paper-01.pdf
+* http://ceur-ws.org/Vol-1044/paper-02.pdf
+* http://ceur-ws.org/Vol-1044/paper-03.pdf
+* http://ceur-ws.org/Vol-1044/paper-04.pdf
+* http://ceur-ws.org/Vol-1044/paper-05.pdf
+* http://ceur-ws.org/Vol-1044/paper-06.pdf
+* http://ceur-ws.org/Vol-1044/paper-07.pdf
+
+**Vol-958**
+* http://ceur-ws.org/Vol-958/paper1.pdf
+* http://ceur-ws.org/Vol-958/paper2.pdf
+* http://ceur-ws.org/Vol-958/paper3.pdf
+* http://ceur-ws.org/Vol-958/paper4.pdf
+* http://ceur-ws.org/Vol-958/paper5.pdf
+* http://ceur-ws.org/Vol-958/paper6.pdf
+* http://ceur-ws.org/Vol-958/paper7.pdf
+* http://ceur-ws.org/Vol-958/paper8.pdf
+* http://ceur-ws.org/Vol-958/paper9.pdf
+
+**Vol-903**
+* http://ceur-ws.org/Vol-903/paper-01.pdf
+* http://ceur-ws.org/Vol-903/paper-02.pdf
+* http://ceur-ws.org/Vol-903/paper-03.pdf
+* http://ceur-ws.org/Vol-903/paper-04.pdf
+* http://ceur-ws.org/Vol-903/paper-05.pdf
+* http://ceur-ws.org/Vol-903/paper-06.pdf
+* http://ceur-ws.org/Vol-903/paper-07.pdf
+* http://ceur-ws.org/Vol-903/paper-08.pdf
+
+**Vol-856**
+* http://ceur-ws.org/Vol-856/paper_3.pdf
+* http://ceur-ws.org/Vol-856/paper_4.pdf
+* http://ceur-ws.org/Vol-856/paper_5.pdf
+* http://ceur-ws.org/Vol-856/paper_6.pdf
+* http://ceur-ws.org/Vol-856/paper_7.pdf
+* http://ceur-ws.org/Vol-856/paper_8.pdf
+
+**Vol-778**
+* http://ceur-ws.org/Vol-778/paper1.pdf
+* http://ceur-ws.org/Vol-778/paper2.pdf
+* http://ceur-ws.org/Vol-778/paper3.pdf
+* http://ceur-ws.org/Vol-778/paper4.pdf
+* http://ceur-ws.org/Vol-778/paper5.pdf
+* http://ceur-ws.org/Vol-778/paper6.pdf
+* http://ceur-ws.org/Vol-778/paper7.pdf
+* http://ceur-ws.org/Vol-778/paper8.pdf
+* http://ceur-ws.org/Vol-778/pospaper1.pdf
+* http://ceur-ws.org/Vol-778/pospaper2.pdf
+* http://ceur-ws.org/Vol-778/pospaper3.pdf
+
+**Vol-665**
+* http://ceur-ws.org/Vol-665/LiuEtAl_COLD2010.pdf
+* http://ceur-ws.org/Vol-665/NikolovEtAl_COLD2010.pdf
+* http://ceur-ws.org/Vol-665/NortonEtAl_COLD2010.pdf
+* http://ceur-ws.org/Vol-665/MillardEtAl_COLD2010.pdf
+* http://ceur-ws.org/Vol-665/UmbrichEtAl_COLD2010.pdf
+* http://ceur-ws.org/Vol-665/TroncyEtAl_COLD2010.pdf
+* http://ceur-ws.org/Vol-665/CorrendoEtAl_COLD2010.pdf
+* http://ceur-ws.org/Vol-665/IseleEtAl_COLD2010.pdf
+* http://ceur-ws.org/Vol-665/BizerEtAl_COLD2010.pdf
+* http://ceur-ws.org/Vol-665/MulwadEtAl_COLD2010.pdf
+
+
+One-time download:
+
+    http://ceur-ws.org/Vol-1301/ontocomodise2014_1.pdf
+    http://ceur-ws.org/Vol-1301/ontocomodise2014_2.pdf
+    http://ceur-ws.org/Vol-1301/ontocomodise2014_3.pdf
+    http://ceur-ws.org/Vol-1301/ontocomodise2014_4.pdf
+    http://ceur-ws.org/Vol-1301/ontocomodise2014_5.pdf
+    http://ceur-ws.org/Vol-1301/ontocomodise2014_6.pdf
+    http://ceur-ws.org/Vol-1301/ontocomodise2014_7.pdf
+    http://ceur-ws.org/Vol-1301/ontocomodise2014_8.pdf
+    http://ceur-ws.org/Vol-1301/ontocomodise2014_9.pdf
+    http://ceur-ws.org/Vol-1301/ontocomodise2014_10.pdf
+    http://ceur-ws.org/Vol-1184/ldow2014_paper_01.pdf
+    http://ceur-ws.org/Vol-1184/ldow2014_paper_02.pdf
+    http://ceur-ws.org/Vol-1184/ldow2014_paper_03.pdf
+    http://ceur-ws.org/Vol-1184/ldow2014_paper_04.pdf
+    http://ceur-ws.org/Vol-1184/ldow2014_paper_05.pdf
+    http://ceur-ws.org/Vol-1184/ldow2014_paper_06.pdf
+    http://ceur-ws.org/Vol-1184/ldow2014_paper_07.pdf
+    http://ceur-ws.org/Vol-1184/ldow2014_paper_08.pdf
+    http://ceur-ws.org/Vol-1184/ldow2014_paper_09.pdf
+    http://ceur-ws.org/Vol-1184/ldow2014_paper_10.pdf
+    http://ceur-ws.org/Vol-1184/ldow2014_paper_11.pdf
+    http://ceur-ws.org/Vol-1184/ldow2014_paper_12.pdf
+    http://ceur-ws.org/Vol-1184/ldow2014_paper_13.pdf
+    http://ceur-ws.org/Vol-1116/paper1.pdf
+    http://ceur-ws.org/Vol-1116/paper2.pdf
+    http://ceur-ws.org/Vol-1116/paper3.pdf
+    http://ceur-ws.org/Vol-1116/paper4.pdf
+    http://ceur-ws.org/Vol-1116/paper5.pdf
+    http://ceur-ws.org/Vol-1116/paper6.pdf
+    http://ceur-ws.org/Vol-1116/paper7.pdf
+    http://ceur-ws.org/Vol-1116/paper8.pdf
+    http://ceur-ws.org/Vol-1044/paper-01.pdf
+    http://ceur-ws.org/Vol-1044/paper-02.pdf
+    http://ceur-ws.org/Vol-1044/paper-03.pdf
+    http://ceur-ws.org/Vol-1044/paper-04.pdf
+    http://ceur-ws.org/Vol-1044/paper-05.pdf
+    http://ceur-ws.org/Vol-1044/paper-06.pdf
+    http://ceur-ws.org/Vol-1044/paper-07.pdf
+    http://ceur-ws.org/Vol-958/paper1.pdf
+    http://ceur-ws.org/Vol-958/paper2.pdf
+    http://ceur-ws.org/Vol-958/paper3.pdf
+    http://ceur-ws.org/Vol-958/paper4.pdf
+    http://ceur-ws.org/Vol-958/paper5.pdf
+    http://ceur-ws.org/Vol-958/paper6.pdf
+    http://ceur-ws.org/Vol-958/paper7.pdf
+    http://ceur-ws.org/Vol-958/paper8.pdf
+    http://ceur-ws.org/Vol-958/paper9.pdf
+    http://ceur-ws.org/Vol-903/paper-01.pdf
+    http://ceur-ws.org/Vol-903/paper-02.pdf
+    http://ceur-ws.org/Vol-903/paper-03.pdf
+    http://ceur-ws.org/Vol-903/paper-04.pdf
+    http://ceur-ws.org/Vol-903/paper-05.pdf
+    http://ceur-ws.org/Vol-903/paper-06.pdf
+    http://ceur-ws.org/Vol-903/paper-07.pdf
+    http://ceur-ws.org/Vol-903/paper-08.pdf
+    http://ceur-ws.org/Vol-856/paper_3.pdf
+    http://ceur-ws.org/Vol-856/paper_4.pdf
+    http://ceur-ws.org/Vol-856/paper_5.pdf
+    http://ceur-ws.org/Vol-856/paper_6.pdf
+    http://ceur-ws.org/Vol-856/paper_7.pdf
+    http://ceur-ws.org/Vol-856/paper_8.pdf
+    http://ceur-ws.org/Vol-778/paper1.pdf
+    http://ceur-ws.org/Vol-778/paper2.pdf
+    http://ceur-ws.org/Vol-778/paper3.pdf
+    http://ceur-ws.org/Vol-778/paper4.pdf
+    http://ceur-ws.org/Vol-778/paper5.pdf
+    http://ceur-ws.org/Vol-778/paper6.pdf
+    http://ceur-ws.org/Vol-778/paper7.pdf
+    http://ceur-ws.org/Vol-778/paper8.pdf
+    http://ceur-ws.org/Vol-778/pospaper1.pdf
+    http://ceur-ws.org/Vol-778/pospaper2.pdf
+    http://ceur-ws.org/Vol-778/pospaper3.pdf
+    http://ceur-ws.org/Vol-665/LiuEtAl_COLD2010.pdf
+    http://ceur-ws.org/Vol-665/NikolovEtAl_COLD2010.pdf
+    http://ceur-ws.org/Vol-665/NortonEtAl_COLD2010.pdf
+    http://ceur-ws.org/Vol-665/MillardEtAl_COLD2010.pdf
+    http://ceur-ws.org/Vol-665/UmbrichEtAl_COLD2010.pdf
+    http://ceur-ws.org/Vol-665/TroncyEtAl_COLD2010.pdf
+    http://ceur-ws.org/Vol-665/CorrendoEtAl_COLD2010.pdf
+    http://ceur-ws.org/Vol-665/IseleEtAl_COLD2010.pdf
+    http://ceur-ws.org/Vol-665/BizerEtAl_COLD2010.pdf
+    http://ceur-ws.org/Vol-665/MulwadEtAl_COLD2010.pdf
 
 
 ## Queries
