@@ -96,8 +96,8 @@ We invite the potential participants to subscribe to our mailing list at https:/
 * **April, 5, 23:59 (Hawaii time)**: Paper Submission (**EXTENDED**)
 * April 12, 2015, 23:59 (Hawaii time): Notification and invitation to submit task results
 * April 24, 2015: Full paper camera-ready
-* April 27, 2015: Publication of the evaluation dataset
-* **April 30, 2015, 23:59 (Hawaii time)**: Results submission
+* **May 11, 2015**: Publication of the evaluation dataset   (**EXTENDED**)
+* **May 14, 2015, 23:59 (Hawaii time)**: Results submission   (**EXTENDED**)
 * **June 2–4, 2015**: Challenge days
 
 
