@@ -245,11 +245,68 @@ List of URLs for one-time download:
     http://ceur-ws.org/Vol-5/
     http://ceur-ws.org/Vol-1/
 
-### Evalation dataset ED1
+### Evaluation dataset ED1
 
-Same as the training dataset TD1, plus … (to be announced)
+ED1 is same as the training dataset TD1, plus additional volumes to be considered. 
 
-List of URLs for one-time download (only those in addition to TD1; please also download the TD1 list above): …
+List of URLs for one-time download (only those in addition to TD1; please also download the TD1 list above):
+
+http://ceur-ws.org/
+http://ceur-ws.org/Vol-1353/
+http://ceur-ws.org/Vol-1346/
+http://ceur-ws.org/Vol-1343/
+http://ceur-ws.org/Vol-1342/
+http://ceur-ws.org/Vol-1139/
+http://ceur-ws.org/Vol-1333/
+http://ceur-ws.org/Vol-1331/
+http://ceur-ws.org/Vol-1321/
+http://ceur-ws.org/Vol-1317/
+http://ceur-ws.org/Vol-1309/
+http://ceur-ws.org/Vol-1302/
+http://ceur-ws.org/Vol-1290/
+http://ceur-ws.org/Vol-1286/
+http://ceur-ws.org/Vol-1285/
+http://ceur-ws.org/Vol-1281/
+http://ceur-ws.org/Vol-1277/
+http://ceur-ws.org/Vol-1270/
+http://ceur-ws.org/Vol-1258/
+http://ceur-ws.org/Vol-1255/
+http://ceur-ws.org/Vol-1254/
+http://ceur-ws.org/Vol-1250/
+http://ceur-ws.org/Vol-1249/
+http://ceur-ws.org/Vol-1242/
+http://ceur-ws.org/Vol-1239/
+http://ceur-ws.org/Vol-1237/
+http://ceur-ws.org/Vol-1236/
+http://ceur-ws.org/Vol-1235/
+http://ceur-ws.org/Vol-1193/
+http://ceur-ws.org/Vol-1191/
+http://ceur-ws.org/Vol-1188/
+http://ceur-ws.org/Vol-1186/
+http://ceur-ws.org/Vol-1184/
+http://ceur-ws.org/Vol-1155/
+http://ceur-ws.org/Vol-1151/
+http://ceur-ws.org/Vol-1141/
+http://ceur-ws.org/Vol-1089/
+http://ceur-ws.org/Vol-1073/
+http://ceur-ws.org/Vol-1034/
+http://ceur-ws.org/Vol-1010/
+http://ceur-ws.org/Vol-971/
+http://ceur-ws.org/Vol-891/
+http://ceur-ws.org/Vol-837/
+http://ceur-ws.org/Vol-754/
+http://ceur-ws.org/Vol-654/
+http://ceur-ws.org/Vol-516/
+http://ceur-ws.org/Vol-424/
+http://ceur-ws.org/Vol-389/
+http://ceur-ws.org/Vol-188/
+http://ceur-ws.org/Vol-173/
+http://ceur-ws.org/Vol-129/
+
+###Notes
+SSN (2013 edition: http://ceur-ws.org/Vol-1063/) also took place at ISWC 2014 (evidence: conference program) but has not been published so far.  If it gets published between the publication of the evaluation dataset and the submission of your data, we will take this into account.
+
+As far as multi-workshop volumes are concerned, the “number of papers” in Query 16 is determined by individual workshop, not by the overall volume.
 
 ## Queries
 
