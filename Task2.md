@@ -273,4 +273,4 @@ Participants are required to produce a dataset for answering the following queri
 * **Q2.9 (Related ontologies)**: Identify the ontologies mentioned in the abstract of the paper X.
 * **Q2.10 (New ontologies)**:  Identify the ontologies introduced in the paper X (according to the abstract).
 
-These queries have to be translated in SPARQL according to the [[challenge's general rules|ChallengeStructure]] and have to produce an output according to the [[detailed rules|QueriesTask2]].
+These queries have to be translated in SPARQL according to the [[challenge's general rules|GeneralRules]] and have to produce an output according to the [[detailed rules|QueriesTask2]].
