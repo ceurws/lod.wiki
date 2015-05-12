@@ -306,7 +306,7 @@ List of URLs for one-time download (only those in addition to TD1; please also d
 ###Notes
 SSN (2013 edition: http://ceur-ws.org/Vol-1063/) also took place at ISWC 2014 (evidence: conference program) but has not been published so far.  If it gets published between the publication of the evaluation dataset and the submission of your data, we will take this into account.
 
-As far as multi-workshop volumes are concerned, the “number of papers” in Query 16 is determined by individual workshop, not by the overall volume.
+As far as multi-workshop volumes are concerned, the “number of papers” in [[Query Q1.16|QueriesTask1#query-q116-growth-of-a-workshop]] is determined by individual workshop, not by the overall volume.
 
 ## Queries
 
