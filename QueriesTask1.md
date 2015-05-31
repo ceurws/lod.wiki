@@ -529,7 +529,7 @@ Use this value in the query:
 
 **Expected output format (CSV):**
 
-    workshop-title,volume-iri,editor-name
+    workshop-title,volume-iri,paper-iri
     rdfs:Literal,<IRI>,rdfs:Literal
     [...]
 
