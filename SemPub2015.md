@@ -5,6 +5,26 @@
 … sponsored by: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.mendeley.com"><img src="https://www.mendeley.com/assets/weblet-homepage/images/mendeley-logo-red.png" width="120px" title="Sponsored by Mendeley" alt="Sponsored by Mendeley" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.springer.com/"><img src="http://www.springer.com/spcom/sites/sgw/images/logo.png" width="200px" title="Sponsored by Springer" alt="Sponsored by Springer"/></a>
 
 
+## Winners ##
+
+The challenge is over and we are happy to announce the winners:
+
+**Task 1: Extraction and assessment of workshop proceedings information**
+
+_Best-performing approach & most innovative approach_
+- Information Extraction from Web Sources based on Multi-aspect Content Analysis by Martin Milicka, Radek Burget (Brno University of Technology)
+
+
+**Task 1: Extraction of contextual information from PDF papers**
+
+_Best-performing approach_
+- Extracting contextual information from scientific literature using CERMINE system by Dominika Tkaczyk, Lukasz Bolikowski (ICM, University of Warsaw)
+
+_Most innovative approach_
+- Automatic Construction of a Semantic Knowledge Base from CEUR Workshop Proceedings by Bahar Sateli, René Witte (Concordia University)
+
+
+
 ## News ##
 
 **Paper submissions deadline EXTENDED until April, 5th.**
