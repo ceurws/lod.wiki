@@ -15,7 +15,7 @@ _Best-performing approach & most innovative approach_
 - Information Extraction from Web Sources based on Multi-aspect Content Analysis by Martin Milicka, Radek Burget (Brno University of Technology)
 
 
-**Task 1: Extraction of contextual information from PDF papers**
+**Task 2: Extraction of contextual information from PDF papers**
 
 _Best-performing approach_
 - Extracting contextual information from scientific literature using CERMINE system by Dominika Tkaczyk, Lukasz Bolikowski (ICM, University of Warsaw)
