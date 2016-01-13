@@ -35,7 +35,7 @@ The input datasets consist of:
 
 For technical reasons, the HTML is restricted to the US-ASCII character set.  All other characters are encoded as HTML entities, e.g. `&amp;eacute;` for é.  The latter, i.e. the native Unicode form, should be used in the extracted RDF.
 
-To support the evolution of extraction tools, the 2015 training dataset is largely the same as the union of the 2014 training dataset plus evaluation dataset, with a few additions.  PDF full texts are no longer part of the dataset for Task 1, as now [[Task 2|Task2]] deals exclusively with information extraction from PDFs.
+To support the evolution of extraction tools, the 2015 training dataset is largely the same as the union of the 2014 training dataset plus evaluation dataset, with a few additions.  PDF full texts are no longer part of the dataset for Task 1, as now [[Task 2|SemPub15_Task2]] deals exclusively with information extraction from PDFs.
 
 Datasets can be downloaded here:
 
@@ -333,4 +333,4 @@ Participants are required to produce a dataset for answering the following queri
 * Q1.19: Identify the affiliations and countries of all editors of the proceedings of workshop *W*. Use DBpedia resources for the countries.
 * Q1.20: Identify the full names of those authors of papers in the workshop series titled *T* that have so far been a (co-)author of a paper in every edition of the workshop that was published with CEUR-WS.org
 
-These queries have to be translated in SPARQL according to the [[challenge's general rules|GeneralRules]] and have to produce an output according to the [[detailed rules|QueriesTask1]].
+These queries have to be translated in SPARQL according to the [[challenge's general rules|SemPub15_GeneralRules]] and have to produce an output according to the [[detailed rules|SemPub15_QueriesTask1]].
