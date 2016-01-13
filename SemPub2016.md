@@ -69,7 +69,7 @@ linking), or as an entity interlinking task, or as a combination of methods.
 ### Evaluation (in progress and final)
 Participants will be requested to submit the LOD that their tool produces from the evaluation dataset, as well as a paper that describes their approach. They will also be given a set of queries in natural language form and will be asked to translate those queries into a SPARQL form that works on their LOD.
 
-*This year there are two important changes*:
+**This year there are two important changes**:
 * participants will be provided a tool for evaluating their queries during the training phase. They will also be given a set of CSV that the queries are expected to produce on the training dataset. 
 * a few days before the deadline we will publish the set of query used for the final evaluation. Participants will be asked then to run these queries on their dataset and to submit the produced output in CSV
 
