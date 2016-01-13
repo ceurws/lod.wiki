@@ -1,0 +1,142 @@
+# Semantic Publishing Challenge 2016
+
+## News ##
+
+**The Challenge is open! Please subscribe to [the mailing list](#mailing-list) to be kept up to date.**
+
+
+### Motivation and objectives
+
+This is the next iteration of the successful Semantic Publishing Challenge of ESWC 2014 and
+2015. We continue pursuing the objective of assessing the quality of scientific output, evolving
+the dataset bootstrapped in 2014 and 2015 to take into account the wider ecosystem of
+publications.
+To achieve that, this year’s challenge focuses on refining and enriching an existing linked open
+dataset about workshops, their publications and their authors.
+Aspects of “refining and enriching” include extracting deeper information from the HTML and
+PDF sources of the workshop proceedings volumes and enriching this information with
+knowledge from existing datasets.
+Thus, a combination of broadly investigated technologies in the Semantic Web field, such as
+Information Extraction (IE), Natural Language Processing (NLP), Named Entity Recognition
+(NER), link discovery, etc., is required to deal with the challenge’s tasks.
+
+### Target Audience
+The Challenge is open to everyone from industry and academia.
+
+### Tasks
+We ask challengers to automatically annotate a set of multi-format input documents and to produce a LOD that fully describes these documents, their context, and relevant parts of their content. The evaluation will consist of evaluating a set of queries against the produced dataset to assess its correctness and completeness.
+
+The primary input dataset is the LOD that has been extracted from the CEURWS.org workshop
+proceedings using the winning extraction tools of the 2014 and 2015 challenges, plus its full
+original HTML and PDF source documents. In addition, the challenge uses (as linking targets)
+existing LOD on scholarly publications.
+
+The input dataset will be split in two parts: a **training dataset** and an **evaluation dataset**, which will disclosed a few days before the submission deadline. Participants will be asked to run their tool on the evaluation dataset and to produce the final Linked Dataset and the output of the queries on that dataset.
+
+Further details about the organization are provided [[in the general rules page|GeneralRules]].
+
+The Challenge will include three tasks:
+
+**[[Task 1: Extraction and assessment of workshop proceedings information|Task1]]**
+
+Participants are required to extract information from a set of HTML tables of contents and PDF
+papers published in CEURWS.org workshop proceedings. The extracted information is
+expected to answer queries about the quality of these workshops, for instance by measuring
+growth, longevity, etc. The task is an extension of the Task 1 of the 2014 and 2015 Challenges:
+we will reuse the most challenging quality indicators from last year’s challenge, others will be
+defined more precisely, others will be completely new.
+
+**[[Task 2: Extracting information from the PDF full text of the papers|Task2]]**
+
+Participants are required to extract information from the textual content of the paper. That
+information should provide a deeper understanding of the content of the paper and the context in which it was written.
+In particular, the extracted information is expected to answer queries about the internal organization of the paper (sections, tables, figures, captions), authors’ affiliations
+and research institutions, and undings. The task mainly requires PDF mining techniques and some NLP processing.
+
+**[[Task 3: Interlinking|Task3]]**
+
+Participants are required to interlink the CEURWS.org linked dataset with relevant datasets
+already existing at the Linked Open Data cloud. In particular, they are expected to interlink
+persons, papers, events, organizations and publications. All these entities should be identified,
+disambiguated and interlinked to their correspondences at other LOD datasets. Task 3 can be
+accomplished either as a named entity recognition and disambiguation task (NLP based entity
+linking), or as an entity interlinking task, or as a combination of methods.
+
+
+### Evaluation
+Participants will be requested to submit the LOD that their tool produces from the evaluation dataset, as well as a paper that describes their approach. They will also be given a set of queries in natural language form and will be asked to translate those queries into a SPARQL form that works on their LOD.
+
+They will also be asked to submit the output of the queries on the evaluation dataset (in CSV) format.
+
+The results of these queries will be compared with the expected output, and precision and recall will be measured to identify the best performing approach. 
+
+Separately, the most original approach will be assigned by the Program Committee.
+
+For details, see our [[general rules|GeneralRules]].
+
+### Feedback and discussion
+[A discussion group is open](#mailing-list) for participants to ask questions and to receive updates about the challenge.
+
+Participants are invited to subscribe to this group as soon as possible and to communicate their intention to participate. They are also invited to use this channel to discuss problems in the input dataset and to suggest changes.
+
+### Judging and prizes
+After a first round of review, the Program Committee and the chairs will select a number of submissions conforming to the challenge requirements that will be invited to present their work. Submissions accepted for presentation will receive constructive reviews from the Program Committee, they will be included in the Springer LNCS post-proceedings of ESWC. 
+
+We are also planning to allow winners to present their work in a special slot of the main program and to invite them to submit an extended version of their paper to an international journal.
+
+Six winners will be selected. For each task we will select:
+* best performing tool, given to the paper which will get the highest score in the evaluation
+* most original approach, selected by the Challenge Committee with the reviewing process
+
+
+### How to participate
+Participants are required to submit:
+* Abstract: no more than 200 words.
+* Description: It should explain the details of the automated annotation system, including why the system is innovative, how it uses Semantic Web technology, what features or functions the system provides, what design choices were made and what lessons were learned. The description should also summarize how participants have addressed the evaluation tasks. An outlook towards how the data could be consumed is appreciated but not strictly required. Papers must be submitted in PDF format, following the style of the [Springer's Lecture Notes in Computer Science (LNCS) series](http://www.springer.com/computer/lncs/lncs+authors), and not exceeding 12 pages in length. Submissions in RASH format (http://cs.unibo.it/save-sd/rash/documentation/index.html) and Linked Research (https://github.com/csarven/linked-research) are also accepted as long as the final camera-ready version conforms to Springer's requirements.
+* The Linked Dataset produced by their tool on the evaluation dataset (as a file or as a URL, in Turtle or RDF/XML). 
+* A set of SPARQL queries that work on that LOD and correspond to the natural language queries provided as input
+* The output of these SPARQL queries on the evaluation dataset (in CSV format)
+
+All submissions should be provided via the submission system. Available soon.
+
+### Mailing List
+We invite the potential participants to subscribe to our mailing list at
+https://groups.google.com/forum/#!forum/sempub2016 in order to be kept up to date with the
+latest news related to the challenge.
+
+### Important dates
+* January 15, 2016: Publication of the full description of tasks, rules and queries; publication of
+the training dataset
+* January 29, 2016: Deadline for making remarks to the training dataset
+* January 31, 2016: Publication of the final training dataset
+* March 11, 2016: Paper submission
+* April 8, 2016: Notification and invitation to submit task results; publication of the evaluation tool
+* April 13, 2016: Publication of the evaluation dataset details
+* April 15, 2016: Results submission
+* April 24, 2016: Full paper camera-ready
+* May 29 June 2: Challenge days
+
+
+### Challenge Chairs
+* **Angelo Di Iorio**, Department of Computer Science and Engineering, University of Bologna, IT
+* **Anastasia Dimou**, Ghent University, BE
+* **Christoph Lange**, Enterprise Information Systems, University of Bonn / Fraunhofer IAIS, DE
+* **Sahar Vahdati**, University of Bonn, DE
+
+### Program Committee
+* **Aliaksandr Birukou**, Springer Verlag, Heidelberg, Germany
+* **Lukasz Bolikowski**, University of Warsaw, Poland
+* **Kai Eckert**, University of Mannheim, Germany
+* **Maxim Kolchin**, ITMO University, SaintPetersburg, Russia
+* **Phillip Lord**, Newcastle University, UK
+* **Philipp Mayr**, GESIS, Germany
+* **Jodi Schneider**, University of Pittsburgh, USA
+* **Selver Softic**, Graz University of Technology, Austria
+* **Ruben Verborgh**, Ghent university – iMinds
+* **Michael Wagner**, Schloss Dagstuhl, LeibnizZentrum für Informatik, German
+
+We are inviting further members.
+
+### ESWC Challenge Coordinators
+* Stefan Dietze (L3S Research Institute, Hannover, DE)
+* Anna Tordai (Elsevier, NL)
