@@ -15,7 +15,7 @@ The task requires techniques for extracting data from PDF, sided by techniques f
 ## Data Source
 
 The input datasets consists of a set of PDF papers, taken from some of the workshops analysed in [[Task 1|SemPub15_Task1]].
-The papers use different formats (ACM, LNCS) and different rules for bibliographic references, headers, affiliations and acknowledgements.
+The papers use different formats and different rules for bibliographic references, headers, affiliations and acknowledgements.
 
 Datasets can be downloaded here:
 
