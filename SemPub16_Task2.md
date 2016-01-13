@@ -8,7 +8,7 @@ Several information about papers published in CEUR-WS.org is hidden within PDFs.
 
 That information should describe the organization of the content of the paper and should provide a deeper understanding of the context in which it was written. In particular, the extracted information is expected to answer queries about the internal organization of sections, tables, figures and about the authors’ affiliations and research institutions, and fundings source. 
 
-The queries participants are required to answer approximate some of these indicators and are shown below.
+The queries participants are required to answer are shown below.
 
 The task requires techniques for extracting data from PDF, sided by techniques for Named-entity Recognition and Natural Language Processing.
 
