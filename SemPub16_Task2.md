@@ -39,7 +39,7 @@ The dataset ED2 will be releases a few days before the deadline.
 Participants are required to produce a dataset for answering the following queries.
 
 * **Q2.1 (Affiliations in a paper)**: Identify the affiliations of the authors of the paper X.
-* **Q2.2 (Affiliation countries)**: Identify the countries of the affiliations of the authors in the paper X.
+* **Q2.2 (Countries in affiliations)**: Identify the countries of the affiliations of the authors in the paper X.
 * **Q2.3 (Supplementary material)**: Identify the supplementary material(s) for the paper X.
 * **Q2.4 (Sections)**: Identify the titles of the first-level sections of the paper X.
 * **Q2.5 (Tables)**: Identify the captions of the tables in the paper X
