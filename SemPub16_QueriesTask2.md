@@ -43,7 +43,7 @@ During the evaluation process, these values will be normalized in lowercase and 
 
 **Expected output format (CSV):**
 <pre>
-resource-iri, affiliation-fullname, author-iri, author-fullname
+affiliation-iri, affiliation-fullname, author-iri, author-fullname
 &lt;IRI&gt;,rdfs:Literal,&lt;IRI&gt;,rdfs:Literal
 &lt;IRI&gt;,rdfs:Literal,&lt;IRI&gt;,rdfs:Literal
 [...]
@@ -53,42 +53,15 @@ resource-iri, affiliation-fullname, author-iri, author-fullname
 
 ### Example in TD
 
-
-**Query:** _Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1215/paper-01.pdf_
-
-_CSV output:_
-<pre>
-resource-iri, affiliation-fullname, author-iri, author-fullname
-&lt;http://ceur-ws.org/affiliation/hasso-plattner-institute&gt;,"Hasso Plattner Institute, University of Potsdam",&lt;http://ceur-ws.org/people/magnus-knuth&gt;,"Magnus Knuth"
-&lt;http://ceur-ws.org/affiliation/aksw-university-leipzig;,"AKSW, University of Leipzig",&lt;http://ceur-ws.org/people/dimitris-kontokostas&gt;,"Dimitris Kontokostas"
-&lt;http://ceur-ws.org/affiliation/hasso-plattner-institute&gt;,"Hasso Plattner Institute, University of Potsdam",&lt;http://ceur-ws.org/people/harald-sack&gt;,"Harald Sack"
-</pre>
+-- TODO --
 
 
 In case of multiple affiliations for the same author, the query must return one line for each affiliation.
-
-**Query:** _Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1302/invited.pdf_
-
-_CSV output:_
-<pre>
-resource-iri, affiliation-fullname, author-iri, author-fullname
-&lt;http://ceur-ws.org/affiliation/semantic-technology-laboratory&gt;,"Semantic Technology Laboratory of the National Research Council (CNR)",&lt;http://ceur-ws.org/people/valentina-presutti&gt;,"Valentina Presutti"
-&lt;http://ceur-ws.org/affiliation/university-paris-13&gt;,"University Paris 13 - CNRS",&lt;http://ceur-ws.org/people/valentina-presutti&gt;,"Valentina Presutti"
-</pre>
 
 
 
 In case of multiple authors with the same affiliation, the query must return one line for each author.
 
-**Query:** _Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1302/paper2.pdf_
-
-_CSV output:_
-<pre>
-resource-iri, affiliation-fullname, author-iri, author-fullname
-&lt;http://ceur-ws.org/affiliation/irisa-umr6074-universite&gt;,"Université de Bretagne-Sud",&lt;http://ceur-ws.org/people/sami-ghadfi&gt;,"Sami Ghadfi"
-&lt;http://ceur-ws.org/affiliation/irisa-umr6074-universite&gt;,"Université de Bretagne-Sud",&lt;http://ceur-ws.org/people/nicolas-bechet&gt;,"Nicolas Béchet"
-&lt;http://ceur-ws.org/affiliation/irisa-umr6074-universite&gt;,"Université de Bretagne-Sud",&lt;http://ceur-ws.org/people/giuseppe-berio&gt;,"Giuseppe Berio"
-</pre>
 
 
 
@@ -102,7 +75,7 @@ The analysis is restricted to countries explicitly mentioned in the affiliation.
 
 **Expected output format (CSV):**
 <pre>
-paper-iri, title
+country-iri, country-fullname
 &lt;IRI&gt;,rdfs:Literal
 &lt;IRI&gt;,rdfs:Literal
 [...]
@@ -115,19 +88,17 @@ paper-iri, title
 
 
 
-## Query Q2.3: Cited Works
-**Query:** _Identify all works cited by the paper X_
+## Query Q2.3: Supplementary material
+**Query:** _Identify the supplementary material(s) for the paper X_
 
-Participants are required to extract the title and, if available, the DOI of each work cited by the input paper. 
-
-For the sake of simplicity, participants are not required to distinguish papers, technical reports, recommendations, standards, books, websites, etc. All bibliographic references must be extracted. 
+-- TODO --
 
 
 **Expected output format (CSV):**
 <pre>
-resource-iri, doi, title
-&lt;IRI&gt;,rdfs:Literal,rdfs:Literal
-&lt;IRI&gt;,rdfs:Literal,rdfs:Literal
+material-url
+&lt;IRI&gt;
+&lt;IRI&gt;
 [...]
 </pre>
 
@@ -136,14 +107,14 @@ resource-iri, doi, title
 -- TODO --
 
 
-## Query Q2.4: Recent Cited Works
-**Query:** _Identify all works cited by the paper X and published after the year Y._
+## Query Q2.4: Sections
+**Query:** _Identify the titles of the first-level sections of the paper X._
 
 **Expected output format (CSV):**
 <pre>
-resource-iri, doi, title, publication-year
-&lt;IRI&gt;,rdfs:Literal,rdfs:Literal,rdfs:Literal
-&lt;IRI&gt;,rdfs:Literal,rdfs:Literal,rdfs:Literal
+section-iri, section-number, section-title
+&lt;IRI&gt;,xsd:integer, rdfs:Literal
+&lt;IRI&gt;,xsd:integer,rdfs:Literal
 [...]
 </pre>
 
@@ -153,16 +124,16 @@ resource-iri, doi, title, publication-year
 -- TODO --
 
 
-## Query Q2.5: Cited Journal Papers 
-**Query:** _Identify all journal papers cited by the paper X_
+## Query Q2.5: Tables
+**Query:** _Identify the captions of the tables in the paper X_
 
-Participants are required to extract the title and, if available, the DOI of each journal paper cited by the input one. The title of the journal is required as well. 
+-- TODO -- 
 
 **Expected output format (CSV):**
 <pre>
-resource-iri, doi, paper-title, journal-title
-&lt;IRI&gt;,rdfs:Literal,rdfs:Literal,rdfs:Literal
-&lt;IRI&gt;,rdfs:Literal,rdfs:Literal,rdfs:Literal
+table-iri, table-number, table-caption
+&lt;IRI&gt;,xsd:integer,rdfs:Literal
+&lt;IRI&gt;,xsd:integer,rdfs:Literal
 [...]
 </pre>
 
@@ -171,30 +142,23 @@ resource-iri, doi, paper-title, journal-title
 -- TODO --
 
 
-## Query Q2.6: Research grants
 
-**Query:** _Identify the grants that supported the research presented in the paper X (or part of it)._
+## Query Q2.6: Figures
+**Query:** _Identify the captions of the figures in the paper X_
 
-The analysis is restricted to grants whose number or identifier is explicitly mentioned in the paper. During the evaluation process, queries that do not meet this requirement will not be used.
-
-Grants must be represented as resources in the produced dataset identified by the <tt>resource-iri</tt> value.
-
-The identifier and, if available, the name of the grant must be copied directly from the paper, without looking for other information in external data sources. Punctuation, spaces, prepositions and articles in these values will be normalized during the evaluation process.
- 
+-- TODO -- 
 
 **Expected output format (CSV):**
 <pre>
-resource-iri, grant-identifier, grant-name 
-&lt;IRI&gt;,rdfs:Literal,rdfs:Literal
-&lt;IRI&gt;,rdfs:Literal,rdfs:Literal
-[...] 
+figure-iri, figure-number, figure-caption
+&lt;IRI&gt;,xsd:integer,rdfs:Literal
+&lt;IRI&gt;,xsd:integer,rdfs:Literal
+[...]
 </pre>
-
 
 ### Example in TD
 
 -- TODO --
-
 
 
 ## Query Q2.7: Funding agencies
@@ -212,38 +176,16 @@ Note: in case of papers whose research is supported by a EU project, it is not r
 
 **Expected output format (CSV):**
 <pre>
-funding-agency-iri, funding-agency-name 
-&lt;IRI&gt;,rdfs:Literal
-&lt;IRI&gt;,rdfs:Literal
+funding-agency-iri, funding-agency-name, funding-agency-acronym  
+&lt;IRI&gt;,rdfs:Literal,rdfs:Literal
+&lt;IRI&gt;,rdfs:Literal,rdfs:Literal
 [...] 
 </pre>
 
 
 ### Examples in TD
 
-**Query:** _Identify the funding agencies that funded the research presented in the paper http://ceur-ws.org/Vol-1123/paper5.pdf (or part of it)._
-
-_CSV output:_
-<pre>
-funding-agency-iri, funding-agency-name 
-&lt;http://ceur-ws.org/agency/royal-netherlands-academy-of-arts&gt;,"Royal Netherlands Academy of Arts and Sciences"
-</pre>
-
-
-**Query:** _Identify the funding agencies that funded the research presented in the paper http://ceur-ws.org/Vol-1155/paper-04.pdf (or part of it)._
-
-_CSV output:_
-<pre>
-funding-agency-iri, funding-agency-name 
-&lt;http://ceur-ws.org/agency/royal-netherlands-academy-of-arts&gt;,"Federal Ministry of Education and Research, Germany (BMBF)"
-</pre>
-
-The following output would be considered correct as well:
-_CSV output:_
-<pre>
-funding-agency-iri, funding-agency-name 
-&lt;http://ceur-ws.org/agency/federal-ministry-of-education-and-research&gt;,"Federal Ministry of Education and Research"
-</pre>
+-- TODO --
 
 
 
