@@ -26,6 +26,10 @@ Papers have fragment IDs like <code>paper3</code> in the most recently published
 
 We do not provide further explanations for queries whose output looks clear. If they are not or there is any other issue, please feel free to ask on the mailing list.
 
+# Queries output on TD
+
+-- TODO --
+
 # Queries
 
 ## Query Q2.1: Affiliations in a paper
@@ -88,8 +92,8 @@ resource-iri, affiliation-fullname, author-iri, author-fullname
 
 
 
-## Query Q2.2: Papers from a country
-**Query:** _Identify the papers presented at the workshop X and written by researchers affiliated to an organization located in the country Y_
+## Query Q2.2: Countries in affiliations
+**Query:** _Identify the countries of the affiliations of the authors in the paper X_
 
 Participants are required to extract data about affiliations and to identify the country where each research institution is located.
 
@@ -107,15 +111,7 @@ paper-iri, title
 
 ### Example in TD
 
-**Query:** _Identify the papers presented at the workshop http://ceur-ws.org/Vol-315/ and written by researchers affiliated to an organization located in Germany_
-
-_CSV output:_
-<pre>
-paper-iri, title
-&lt;http://ceur-ws.org/Vol-315/#paper8&gt;,"Knowledge Representation for the Distributed, Social Semantic Web Named Graphs, Graph Roles and Views in NRL"
-&lt;http://ceur-ws.org/Vol-315/#paper5&gt;,"Modules in Transition Conservativity Composition, and Colimits"
-</pre>
-
+-- TODO --
 
 
 
@@ -137,18 +133,7 @@ resource-iri, doi, title
 
 ### Example in TD
 
-**Query:** _Identify all works cited by the paper http://ceur-ws.org/Vol-1302/paper7.pdf_
-
-_CSV output:_
-<pre>
-resource-iri, doi, title
-&lt;http://ceur-ws.org/cited-work/need-for-an-embodied&gt;,,"Need for an embodied energy measurement protocol for buildings: A review paper."
-&lt;http://ceur-ws.org/cited-work/identification-of-parameters-for&gt;,,"Identification of parameters for embodied energy measurement: A literature review."
-&lt;http://ceur-ws.org/cited-work/a-geo-ontology-design-pattern&gt;,,"A geo-ontology design pattern for semantic trajectories."
-&lt;http://ceur-ws.org/cited-work/thoughts-on-the-complex-relation&gt;,,"Thoughts on the complex relation between linked data, semantic annotations, and ontologies."
-&lt;http://ceur-ws.org/cited-work/cheap-boolean-role&gt;,,"Cheap boolean role constructors for description logics."
-</pre>
-
+-- TODO --
 
 
 ## Query Q2.4: Recent Cited Works
@@ -165,17 +150,7 @@ resource-iri, doi, title, publication-year
 
 ### Example in TD
 
-**Query:** _Identify all papers cited by the paper http://ceur-ws.org/Vol-1302/paper7.pdf and published after the year 2012_
-
-_CSV output:_
-<pre>
-resource-iri, doi, title, publication-year
-&lt;http://ceur-ws.org/cited-work/a-geo-ontology-design-pattern&gt;,,"A geo-ontology design pattern for semantic trajectories.","2013"^^xsd:integer
-&lt;http://ceur-ws.org/cited-work/thoughts-on-the-complex-relation&gt;,,"Thoughts on the complex relation between linked data, semantic annotations, and ontologies.","2013"^^xsd:integer
-</pre>
-
-Note that the papers published in the year 2012 (given as input) are not included.
-
+-- TODO --
 
 
 ## Query Q2.5: Cited Journal Papers 
@@ -191,18 +166,9 @@ resource-iri, doi, paper-title, journal-title
 [...]
 </pre>
 
-
 ### Example in TD
 
-**Query:** _Identify all journal papers cited by the paper http://ceur-ws.org/Vol-1302/paper7.pdf_
-
-_CSV output:_
-<pre>
-resource-iri, doi, paper-title, journal-title
-&lt;http://ceur-ws.org/cited-work/need-for-an-embodied&gt;,,"Need for an embodied energy measurement protocol for buildings: A review paper.","Renewable and Sustainable Energy Reviews"
-&lt;http://ceur-ws.org/cited-work/identification-of-parameters-for&gt;,,"Identification of parameters for embodied energy measurement: A literature review.","Energy and Buildings"
-&lt;http://ceur-ws.org/cited-work/a-geo-ontology-design-pattern&gt;,,"A geo-ontology design pattern for semantic trajectories.","Spatial Information Theory"
-</pre>
+-- TODO --
 
 
 ## Query Q2.6: Research grants
@@ -227,24 +193,7 @@ resource-iri, grant-identifier, grant-name
 
 ### Example in TD
 
-**Query:** _Identify the grants that supported the research presented in the paper http://ceur-ws.org/Vol-315/paper1.pdf (or part of it)_
-
-_CSV output:_
-<pre>
-resource-iri, grant-identifier, grant-name
-&lt;http://ceur-ws.org/grant/N00014-7-1-0150&gt;,"N00014-7-1-0150",
-</pre>
-
-
-**Query:** _Identify the grants that supported the research presented in the paper http://ceur-ws.org/Vol-1302/paper5.pdf (or part of it)_
-
-_CSV output:_
-<pre>
-resource-iri, grant-identifier, grant-name
-&lt;http://ceur-ws.org/grant/1017225&gt;,"1017225","III: Small: TROn - Tractable Reasoning with Ontologies."
-</pre>
-
-
+-- TODO --
 
 
 
@@ -318,134 +267,7 @@ project-iri, project-name
 </pre>
 
 
-### Examples in TD
+### Example in TD
 
-**Query:** _Identify the EU project(s) that supported the research presented in the paper http://ceur-ws.org/Vol-1123/paper4.pdf (or part of it)._
+-- TODO --
 
-_CSV output:_
-<pre>
-project-iri, project-name 
-&lt;http://ceur-ws.org/project/smartagrifood&gt;,"SmartAgriFood"
-&lt;http://ceur-ws.org/project/fispace&gt;,"FISpace"
-</pre>
-
-
-
-**Query:** _Identify the EU projects that supported the research presented in the paper http://ceur-ws.org/Vol-1123/paper5.pdf (or part of it)._
-
-_CSV output:_
-<pre>
-project-iri, project-name 
-&lt;http://ceur-ws.org/project/newsreader&gt;,"NewsReader"
-</pre>
-
-The following output would will be considered correct as well:
-
-_CSV output:_
-<pre>
-project-iri, project-name 
-&lt;http://ceur-ws.org/project/newsreader&gt;,"NewsReader (316404)"
-</pre>
-
-
-
-
-## Query Q2.9: Related ontologies
-
-**Query:** _Identify the ontologies mentioned in the abstract of the paper X._
-
-The analysis is restricted to ontologies explicitly mentioned in the abstract of the paper. During the evaluation process, queries that do not meet this requirement will not be used.
-
-Ontologies must be represented as resources in the produced dataset identified by the <tt>resource-iri</tt> value.
-
-The name of the ontology must be copied directly from the abstract, without looking for other information in external data sources. Punctuation, spaces, prepositions and articles in these values will be normalized during the evaluation process.
-
-**Expected output format (CSV):**
-<pre>
-ontology-iri, ontology-name 
-&lt;IRI&gt;,rdfs:Literal
-&lt;IRI&gt;,rdfs:Literal
-[...] 
-</pre>
-
-
-### Examples in TD
-
-**Query:** _Identify the ontologies mentioned in the abstract of the paper http://ceur-ws.org/Vol-571/paper4.pdf_
-
-_CSV output:_
-<pre>
-resource-iri, ontology-name
-&lt;http://ceur-ws.org/ontology/hydrontology&gt;,"hydrOntology"
-</pre>
-
-
-
-**Query:** _Identify the ontologies mentioned in the abstract of the paper http://ceur-ws.org/Vol-315/paper6.pdf_
-
-_CSV output:_
-<pre>
-resource-iri, ontology-name
-&lt;http://ceur-ws.org/ontology/snomed-ct&gt;,"SNOMED-CT"
-&lt;http://ceur-ws.org/ontology/nci&gt;,"NCI"
-&lt;http://ceur-ws.org/ontology/sweet-jpl&gt;,"SWEET-JPL"
-&lt;http://ceur-ws.org/ontology/galen &gt;,"GALEN"
-</pre>
-
-Note also that finding the URIs of the ontologies (for instance, http://purl.bioontology.org/ontology/SNOMEDCT) is not required for this task. Interlinking and alignment issues are covered by Task 3.
-
-
-
-
-## Query Q2.10: New ontologies
-
-**Query:** _Identify the ontologies introduced in the paper X (according to the abstract)_
-
-The analysis is restricted to the abstract of the paper. During the evaluation process, queries that do not meet this requirement will not be used.
-
-The queries must not return those ontologies that are mentioned in the abstract but not presented in the paper. 
-
-Ontologies must be represented as resources in the produced dataset identified by the <tt>resource-iri</tt> value.
-
-The name of the ontology must be copied directly from the abstract, without looking for other information in external data sources. Punctuation, spaces, prepositions and articles in these values will be normalized during the evaluation process.
-
-**Expected output format (CSV):**
-<pre>
-ontology-iri, ontology-name 
-&lt;IRI&gt;,rdfs:Literal
-&lt;IRI&gt;,rdfs:Literal
-[...] 
-</pre>
-
-
-### Examples in TD
-
-**Query:** _Identify the ontologies introduced in the paper http://ceur-ws.org/Vol-1302/paper1.pdf (according to the abstract)_
-
-_CSV output:_
-<pre>
-resource-iri, ontology-name
-&lt;http://ceur-ws.org/ontology/pwo&gt;,"Publishing Workflow Ontology"
-</pre>
-
-The following output would will be considered correct as well:
-
-_CSV output:_
-<pre>
-resource-iri, ontology-name
-&lt;http://ceur-ws.org/ontology/two&gt;,"Publishing Workflow Ontology (PWO)"
-</pre>
-
-
-**Query:** _Identify the ontologies introduced in the paper http://ceur-ws.org/Vol-315/paper6.pdf_
-
-In this case the query must return an empty list, since the abstract mentions some existing ontologies only.
- 
-_CSV output:_
-<pre>
-resource-iri, ontology-name
-</pre>
-
-The same output is expected for the following query, since in the abstract no new ontology is claimed to be presented (but a library of ontologies).
-
-**Query:** _Identify the ontologies introduced in the paper http://ceur-ws.org/Vol-523/Noy.pdf (according to the abstract)_
