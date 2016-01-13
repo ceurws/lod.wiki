@@ -66,12 +66,14 @@ accomplished either as a named entity recognition and disambiguation task (NLP b
 linking), or as an entity interlinking task, or as a combination of methods.
 
 
-### Evaluation
+### Evaluation (in progress and final)
 Participants will be requested to submit the LOD that their tool produces from the evaluation dataset, as well as a paper that describes their approach. They will also be given a set of queries in natural language form and will be asked to translate those queries into a SPARQL form that works on their LOD.
 
-They will also be asked to submit the output of the queries on the evaluation dataset (in CSV) format.
+*This year there are two important changes*:
+* participants will be provided a tool for evaluating their queries during the training phase. They will also be given a set of CSV that the queries are expected to produce on the training dataset. 
+* a few days before the deadline we will publish the set of query used for the final evaluation. Participants will be asked then to run these queries on their dataset and to submit the produced output in CSV
 
-The results of these queries will be compared with the expected output, and precision and recall will be measured to identify the best performing approach. 
+The results of these queries will be compared with the expected output, and precision and recall will be measured to identify the best performing approach. We will use the same evaluation tool made available during the training phase.
 
 Separately, the most original approach will be assigned by the Program Committee.
 
