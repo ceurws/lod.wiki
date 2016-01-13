@@ -39,11 +39,11 @@ The dataset ED2 will be releases a few days before the deadline.
 Participants are required to produce a dataset for answering the following queries.
 
 * **Q2.1 (Affiliations in a paper)**: Identify the affiliations of the authors of the paper X.
-* **Q2.2 (Affiliation countries)**: Identify the countries of the affiliations of the authors of the paper X.
-* **Q2.3 (Supplementary material)**: Identify the supplementary material(s) for the paper X
-* **Q2.4 (First-level sections)**: Identify all works cited by the paper X and published after the year Y.
-* **Q2.5 (Tables)**: Identify all journal papers cited by the paper X
-* **Q2.6 (Figures)**: Identify the grant(s) that supported the research presented in the paper X (or part of it).
+* **Q2.2 (Affiliation countries)**: Identify the countries of the affiliations of the authors in the paper X.
+* **Q2.3 (Supplementary material)**: Identify the supplementary material(s) for the paper X.
+* **Q2.4 (Sections)**: Identify the titles of the first-level sections of the paper X.
+* **Q2.5 (Tables)**: Identify the captions of the tables in the paper X
+* **Q2.6 (Figures)**: Identify the captions of the figures in the paper X.
 * **Q2.7 (Funding agencies)**: Identify the funding agencies that funded the research presented in the paper X (or part of it).
 * **Q2.8 (EU projects)**: Identify the EU project(s) that supported the research presented in the paper X (or part of it).
 
