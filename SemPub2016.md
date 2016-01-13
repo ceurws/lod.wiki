@@ -35,11 +35,11 @@ existing LOD on scholarly publications.
 
 The input dataset will be split in two parts: a **training dataset** and an **evaluation dataset**, which will disclosed a few days before the submission deadline. Participants will be asked to run their tool on the evaluation dataset and to produce the final Linked Dataset and the output of the queries on that dataset.
 
-Further details about the organization are provided [[in the general rules page|GeneralRules]].
+Further details about the organization are provided [[in the general rules page|SemPub16_GeneralRules]].
 
 The Challenge will include three tasks:
 
-**[[Task 1: Extraction and assessment of workshop proceedings information|Task1]]**
+**[[Task 1: Extraction and assessment of workshop proceedings information|SemPub16_Task1]]**
 
 Participants are required to extract information from a set of HTML tables of contents and PDF
 papers published in CEURWS.org workshop proceedings. The extracted information is
@@ -48,7 +48,7 @@ growth, longevity, etc. The task is an extension of the Task 1 of the 2014 and 2
 we will reuse the most challenging quality indicators from last year’s challenge, others will be
 defined more precisely, others will be completely new.
 
-**[[Task 2: Extracting information from the PDF full text of the papers|Task2]]**
+**[[Task 2: Extracting information from the PDF full text of the papers|SemPub16_Task2]]**
 
 Participants are required to extract information from the textual content of the papers (in PDF). That
 information should describe the organization of the paper and should provide a deeper understanding of the context in which it was written.
@@ -56,7 +56,7 @@ In particular, the extracted information is expected to answer queries about the
 and research institutions, and fundings source. 
 The task mainly requires PDF mining techniques and some NLP processing.
 
-**[[Task 3: Interlinking|Task3]]**
+**[[Task 3: Interlinking|SemPub16_Task3]]**
 
 Participants are required to interlink the CEURWS.org linked dataset with relevant datasets
 already existing at the Linked Open Data cloud. In particular, they are expected to interlink
@@ -77,7 +77,7 @@ The results of these queries will be compared with the expected output, and prec
 
 Separately, the most original approach will be assigned by the Program Committee.
 
-For details, see our [[general rules|GeneralRules]].
+For details, see our [[general rules|SemPub16_GeneralRules]].
 
 ### Feedback and discussion
 [A discussion group is open](#mailing-list) for participants to ask questions and to receive updates about the challenge.
