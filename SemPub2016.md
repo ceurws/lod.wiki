@@ -50,10 +50,11 @@ defined more precisely, others will be completely new.
 
 **[[Task 2: Extracting information from the PDF full text of the papers|Task2]]**
 
-Participants are required to extract information from the textual content of the paper. That
-information should provide a deeper understanding of the content of the paper and the context in which it was written.
-In particular, the extracted information is expected to answer queries about the internal organization of the paper (sections, tables, figures, captions), authors’ affiliations
-and research institutions, and undings. The task mainly requires PDF mining techniques and some NLP processing.
+Participants are required to extract information from the textual content of the papers (in PDF). That
+information should describe the organization of the paper and should provide a deeper understanding of the context in which it was written.
+In particular, the extracted information is expected to answer queries about the internal organization of sections, tables, figures and about the authors’ affiliations
+and research institutions, and fundings source. 
+The task mainly requires PDF mining techniques and some NLP processing.
 
 **[[Task 3: Interlinking|Task3]]**
 
