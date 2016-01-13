@@ -56,16 +56,16 @@ Further details about the organization will be provided [in the Challenge wiki](
 
 The Challenge will include three tasks:
 
-**[[Task 1: Extraction and assessment of workshop proceedings information|Task1]]**
+**[[Task 1: Extraction and assessment of workshop proceedings information|SemPub15_Task1]]**
 
 Participants are required to extract information from a set of HTML tables of contents published in the [CEUR-WS.org workshop proceedings](http://ceur-ws.org). The extracted information is expected to answer queries about the quality of these workshops, for instance by measuring growth, longevity, etc. The task is an extension of the Task 1 of the 2014 Challenge: we will reuse the most challenging quality indicators from last year’s challenge, others will be defined more precisely, others will be completely new.
 
-**[[Task 2: Extracting contextual information from the PDF full text of the papers|Task2]]**
+**[[Task 2: Extracting contextual information from the PDF full text of the papers|SemPub15_Task2]]**
 
 Participants are required to extract information from the textual content of the papers (in PDF). That information should provide a deeper understanding of the context in which it was written. 
 In particular, the extracted information is expected to answer queries about authors’ affiliations and research institutions, research grants and funding bodies, and related works (papers presented in the same venue, addressing similar issues, etc.). The task mainly requires NLP and Entity Recognition techniques.
 
-**[[Task 3: Interlinking|Task3]]**
+**[[Task 3: Interlinking|SemPub15_Task3]]**
 
 Participants are required to interlink the CEUR-WS.org linked dataset with relevant datasets already existing in the [Linked Open Data cloud](http://lod-cloud.net). In particular, they are expected to interlink persons, papers, events, organizations and publications. All these entities should be identified, disambiguated and interlinked to their correspondences at other LOD datasets. Task 3 can be accomplished either as a named entity recognition and disambiguation task (NLP based entity linking), or as an entity interlinking task, or as a combination of methods.
 
@@ -74,7 +74,7 @@ Participants are required to interlink the CEUR-WS.org linked dataset with relev
 Participants will be requested to submit the LOD that their tool produces from the evaluation dataset, as well as a paper that describes their approach. They will also be given a set of queries in natural language form and will be asked to translate those queries into a SPARQL form that works on their LOD.
 The results of the queries on the produced LOD will be compared with the expected output, and precision and recall will be measured to identify the best performing approach. Separately, the most original approach will be assigned by the Program Committee.
 
-For details, see our [[general rules|GeneralRules]].
+For details, see our [[general rules|SemPub15_GeneralRules]].
 
 ### Feedback and discussion
 [A discussion group is open](#mailing-list) for participants to ask questions and to receive updates about the challenge.
