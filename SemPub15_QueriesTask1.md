@@ -1,4 +1,4 @@
-# Queries for [[Task 1|Task1]] of the [[Semantic Publishing Challenge|SemPub2015]]
+# Queries for [[Task 1|SemPub15_Task1]] of the [[Semantic Publishing Challenge|SemPub2015]]
 
 More details and explanations will be gradually added to this page. Participants are invited to use [[the mailing list|SemPub2015#mailing-list]] to comment, to ask questions, and to and get in touch with chairs and other participants.
 
@@ -431,7 +431,7 @@ Use these values for *W* in the query; run the query for all values at once usin
 * http://ceur-ws.org/Vol-1085/ has not had an invited paper.
 * Some workshops dedicate one session to invited papers, which is, if microformat markup is used in the table of contents, marked up as *CEURSESSION*.
 * Invited papers may also be listed as “invited *talks*” (e.g. in Vol-875 and Vol-1) or “keynotes”.
-* We do not require author name disambiguation here (but do so in [[Task 3|Task3]]).  As you can see for http://ceur-ws.org/Vol-1/ above, if authors are not listed with their full names but only with their initials, that's what this query should return.
+* We do not require author name disambiguation here (but do so in [[Task 3|SemPub15_Task3]]).  As you can see for http://ceur-ws.org/Vol-1/ above, if authors are not listed with their full names but only with their initials, that's what this query should return.
 
 ## Changes
 
@@ -674,7 +674,7 @@ Use these values for *T* in the query; run the query for all values at once usin
 # Query Q1.19: Institutional Diversity and Internationality of a Workshop's Chairs
 **Query:** Identify the affiliations and countries of all editors of the proceedings of workshop *W*.  Use DBpedia resources for the countries.
 
-This extends [[Query 1|QueriesTask1#query-q11-editors-of-a-proceedings-volume]].
+This extends [[Query 1|SemPub15_QueriesTask1#query-q11-editors-of-a-proceedings-volume]].
 
 **Expected output format (CSV):**
 
@@ -727,7 +727,7 @@ Use these values for *W* in the query; run the query for all values at once usin
 
 **Query:** Identify the full names of those *authors* of papers in the workshop series titled *T* that have so far been a (co-)author of a paper in every edition of the workshop that was published with CEUR-WS.org.
 
-This is a variant of [[Query 7|QueriesTask1#query-q17-chairs-over-the-history-of-a-workshop]].
+This is a variant of [[Query 7|SemPub15_QueriesTask1#query-q17-chairs-over-the-history-of-a-workshop]].
 
 **Expected output format (CSV):**
 
