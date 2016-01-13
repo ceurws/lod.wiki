@@ -11,11 +11,13 @@ This is the next iteration of the successful Semantic Publishing Challenge of ES
 2015. We continue pursuing the objective of assessing the quality of scientific output, evolving
 the dataset bootstrapped in 2014 and 2015 to take into account the wider ecosystem of
 publications.
+
 To achieve that, this year’s challenge focuses on refining and enriching an existing linked open
 dataset about workshops, their publications and their authors.
 Aspects of “refining and enriching” include extracting deeper information from the HTML and
 PDF sources of the workshop proceedings volumes and enriching this information with
 knowledge from existing datasets.
+
 Thus, a combination of broadly investigated technologies in the Semantic Web field, such as
 Information Extraction (IE), Natural Language Processing (NLP), Named Entity Recognition
 (NER), link discovery, etc., is required to deal with the challenge’s tasks.
