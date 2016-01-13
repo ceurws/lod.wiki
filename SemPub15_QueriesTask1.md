@@ -602,7 +602,7 @@ Use this value in the query:
 
 * The two candidate workshops for WWW 2012 are “Making Sense of Microposts” (grown from 10 to 14 papers) and “Linked Data on the Web” (shrunk from 18 to 13 papers).
 * For answering this query you may assume that the “see also” links in the [main index](http://ceur-ws.org) always point to previous editions of a workshop.  In reality, they sometimes point to closely related but different workshops, and in your LOD they should be represented in a way that also allows for the latter situation.
-* “Number of papers” is defined as in [[#Query_Q1.2:_Numbers_of_Papers_in_a_Workshop|Q1.2]].
+* “Number of papers” is defined as in [[Q1.2 | #Query_Q1.2:_Numbers_of_Papers_in_a_Workshop]].
 
 # Query Q1.17: Change of Conference Affiliation
 **Query:** Return the acronyms of those workshops of conference *C* in year *Y* whose previous edition was co-located with a different conference series.  (Only take into account editions published with CEUR-WS.org; return the acronym in its year *Y* version.)
