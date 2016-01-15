@@ -14,3 +14,41 @@ All those entities should be identified and interlinked.
 This way, the knowledge regarding CEUR-WS proceedings is extended beyond the dataset's boundaries.
 Participants are required to identify the entities that appear in CEUR-WS dataset in other datasets too and interlink the CEUR-WS.org linked dataset with relevant datasets already existing at the Linked Open Data cloud. 
 Moreover, as triples are generated from different sources and due to different activities, tracking provenance information becomes increasingly important.
+
+## Training Datasets
+
+The input datasets consists of a set of datasets, taken from the Linked Open Data cloud and interlinked with the CEUR-WS dataset.
+
+#### CEUR-WS
+
+Metadata about CEUR-WS.org Workshop Proceedings
+
+homepage: http://ceur-ws.org/ 
+
+data dump: 
+
+Triple Pattern Fragments: http://data.linkeddatafragments.org/ceur-ws
+
+#### COLINDA
+
+Metadata about events announced at Eventseer and WikiCfP
+
+homepage: http://www.colinda.org/
+
+data dump: https://github.com/ceurws/lod/blob/master/data/colinda.nt
+
+endpoint: http://data.colinda.org/endpoint.html
+
+Triple Pattern Fragments: http://data.linkeddatafragments.org/colinda
+
+#### DBLP
+
+Metadata about Computer Science publications in the DBLP collection
+
+homepage: http://dblp.l3s.de/dblp++.php
+
+data dump: http://dblp.l3s.de/dblp.rdf.gz
+
+endpoint: http://dblp.l3s.de/d2r/sparql 
+
+Triple Pattern Fragments: http://data.linkeddatafragments.org/dblp 
