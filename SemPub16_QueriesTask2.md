@@ -28,9 +28,22 @@ Papers have fragment IDs like <code>paper3</code> in the most recently published
 
 We do not provide further explanations for queries whose output looks clear. If they are not or there is any other issue, please feel free to ask on the mailing list.
 
-# Queries output on TD
+# Expected output on Training Dataset
 
--- TODO --
+--TODO--
+		
+The attached ZIP file contains the expected output of all eight queries on all papers in the training dataset. 
+
+The archive contains the full list of queries (in `QUERIES-LIST.csv`) and the output of each of them in a separate .csv file.
+
+For each query there is an entry in `QUERIES-LIST.csv` indicating the identifier of the query and the natural language description. The output of that query is contained in the corresponding .csv file. 
+
+An example follows:
+
+| QueryID | Natural language description                                                                 | CSV output file|
+|---------|----------------------------------------------------------------------------------------------|----------|
+| Q1.1    | Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1518/paper1.pdf | Q1.1.csv |
+
 
 # Queries
 
@@ -39,10 +52,17 @@ We do not provide further explanations for queries whose output looks clear. If 
 
 The correct identification of the affiliations is tricky and would require to model complex organizations, sub-organizations and units. A simplified approach is adopted for this task: participants are required to extract one single string for each affiliation _as it appears in the header of the paper_ excluding data about the location (address, city, state).
 
-Participants are also asked to extract the fullname of each author, without any further processing: author names must be extracted as they appear in the header. 
+		
+Participants are also asked to extract the fullname of each author, without any further processing: author names must be extracted as they appear in the header. No normalizion on middlenames and initials is required.
 
 During the evaluation process, these values will be normalized in lowercase and spaces and punctuations will be stripped.
 
+Further notes:
+* If the affiliation is composed of multiple parts (for instance, it indicates a Department of a University) ALL these parts must be included in the same affiliation. 
+* If the affiliation is described in multiple lines, all these lines must be included apart from data about the location (according to the general rule above). Multiple lines can be collapsed in a single one, since newlines and punctuations will be stripped during the evaluation.	
+* In case of multiple affiliations for the same author, the query must return one line for each affiliation.
+* In case of multiple authors with the same affiliation, the query must return one line for each author.
+		
 **Expected output format (CSV):**
 <pre>
 affiliation-iri, affiliation-fullname, author-iri, author-fullname
@@ -52,21 +72,14 @@ affiliation-iri, affiliation-fullname, author-iri, author-fullname
 </pre>
 
 
+### Examples in TD
 
-### Example in TD
+Some examples of output are shown below, others can be found in the training dataset file.
+<pre>
+affiliation-iri, affiliation-fullname, author-iri, author-fullname
+&lt;http://ceur-ws.org/affiliation/escuela-superior-politecnica-del-litoral&gt;, &quot;Escuela Superior Polit&eacute;cnica del Litoral&quot;, &lt;http://ceur-ws.org/author/xavier-ochoa&gt;, &quot;Xavier Ochoa&quot;
 
--- TODO --
-
-
-In case of multiple affiliations for the same author, the query must return one line for each affiliation.
-
-
-
-In case of multiple authors with the same affiliation, the query must return one line for each author.
-
-
-
-
+</pre>
 ## Query Q2.2: Countries in affiliations
 **Query:** _Identify the countries of the affiliations of the authors in the paper X_
 
@@ -214,3 +227,4 @@ project-iri, project-name
 ### Example in TD
 
 -- TODO --
+
