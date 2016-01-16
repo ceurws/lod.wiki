@@ -76,10 +76,11 @@ affiliation-iri, affiliation-fullname, author-iri, author-fullname
 
 Some examples of output are shown below, others can be found in the training dataset file.
 
-	**Query Q1.1:** _Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1518/paper1.pdf_
-	
-	<pre>
-	affiliation-iri, affiliation-fullname, author-iri, author-fullname
+
+**Query Q1.1:** _Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1518/paper1.pdf_
+
+<pre>
+affiliation-iri, affiliation-fullname, author-iri, author-fullname
 &lt;http://ceur-ws.org/affiliation/escuela-superior-politecnica-del-litoral&gt;, &quot;Escuela Superior Polit&eacute;cnica del Litoral&quot;, &lt;http://ceur-ws.org/author/xavier-ochoa&gt;, &quot;Xavier Ochoa&quot;
 </pre>
 
@@ -231,4 +232,3 @@ project-iri, project-name
 ### Example in TD
 
 -- TODO --
-
