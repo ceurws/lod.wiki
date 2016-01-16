@@ -1,3 +1,4 @@
+
 # Queries for [[Task 2|SemPub15_Task2]] of the [[Semantic Publishing Challenge|SemPub2015]]
 
 More details and explanations will be gradually added to this page. Participants are invited to use the mailing list (https://groups.google.com/forum/#!forum/sempub2015) to comment, to ask questions, and to get in touch with chairs and other participants.
@@ -33,7 +34,7 @@ We do not provide further explanations for queries whose output looks clear. If 
 
 The correct identification of the affiliations is tricky and would require to model complex organizations, sub-organizations and units. A simplified approach is adopted for this task: participants are required to extract one single string for each affiliation _as it appears in the header of the paper_ excluding data about the location (address, city, state).
 
-Participants are also asked to extract the fullname of each author, without any further processing: author names must be extracted as they appear in the header. 
+Participants are also asked to extract the fullname of each author, without any further processing: author names must be extracted as they appear in the header.
 
 During the evaluation process, these values will be normalized in lowercase and spaces and punctuations will be stripped.
 
@@ -55,9 +56,9 @@ resource-iri, affiliation-fullname, author-iri, author-fullname
 _CSV output:_
 <pre>
 resource-iri, affiliation-fullname, author-iri, author-fullname
-&lt;http://ceur-ws.org/affiliation/hasso-plattner-institute&gt;,"Hasso Plattner Institute, University of Potsdam",&lt;http://ceur-ws.org/people/magnus-knuth&gt;,"Magnus Knuth"
-&lt;http://ceur-ws.org/affiliation/aksw-university-leipzig;,"AKSW, University of Leipzig",&lt;http://ceur-ws.org/people/dimitris-kontokostas&gt;,"Dimitris Kontokostas"
-&lt;http://ceur-ws.org/affiliation/hasso-plattner-institute&gt;,"Hasso Plattner Institute, University of Potsdam",&lt;http://ceur-ws.org/people/harald-sack&gt;,"Harald Sack"
+&lt;http://ceur-ws.org/affiliation/hasso-plattner-institute&gt;,Hasso Plattner Institute, University of Potsdam,&lt;http://ceur-ws.org/people/magnus-knuth&gt;,Magnus Knuth
+&lt;http://ceur-ws.org/affiliation/aksw-university-leipzig;,AKSW, University of Leipzig,&lt;http://ceur-ws.org/people/dimitris-kontokostas&gt;,Dimitris Kontokostas
+&lt;http://ceur-ws.org/affiliation/hasso-plattner-institute&gt;,Hasso Plattner Institute, University of Potsdam,&lt;http://ceur-ws.org/people/harald-sack&gt;,Harald Sack
 </pre>
 
 
@@ -68,8 +69,8 @@ In case of multiple affiliations for the same author, the query must return one 
 _CSV output:_
 <pre>
 resource-iri, affiliation-fullname, author-iri, author-fullname
-&lt;http://ceur-ws.org/affiliation/semantic-technology-laboratory&gt;,"Semantic Technology Laboratory of the National Research Council (CNR)",&lt;http://ceur-ws.org/people/valentina-presutti&gt;,"Valentina Presutti"
-&lt;http://ceur-ws.org/affiliation/university-paris-13&gt;,"University Paris 13 - CNRS",&lt;http://ceur-ws.org/people/valentina-presutti&gt;,"Valentina Presutti"
+&lt;http://ceur-ws.org/affiliation/semantic-technology-laboratory&gt;,Semantic Technology Laboratory of the National Research Council (CNR),&lt;http://ceur-ws.org/people/valentina-presutti&gt;,Valentina Presutti
+&lt;http://ceur-ws.org/affiliation/university-paris-13&gt;,University Paris 13 - CNRS,&lt;http://ceur-ws.org/people/valentina-presutti&gt;,Valentina Presutti
 </pre>
 
 
@@ -81,9 +82,9 @@ In case of multiple authors with the same affiliation, the query must return one
 _CSV output:_
 <pre>
 resource-iri, affiliation-fullname, author-iri, author-fullname
-&lt;http://ceur-ws.org/affiliation/irisa-umr6074-universite&gt;,"Université de Bretagne-Sud",&lt;http://ceur-ws.org/people/sami-ghadfi&gt;,"Sami Ghadfi"
-&lt;http://ceur-ws.org/affiliation/irisa-umr6074-universite&gt;,"Université de Bretagne-Sud",&lt;http://ceur-ws.org/people/nicolas-bechet&gt;,"Nicolas Béchet"
-&lt;http://ceur-ws.org/affiliation/irisa-umr6074-universite&gt;,"Université de Bretagne-Sud",&lt;http://ceur-ws.org/people/giuseppe-berio&gt;,"Giuseppe Berio"
+&lt;http://ceur-ws.org/affiliation/irisa-umr6074-universite&gt;,Université de Bretagne-Sud,&lt;http://ceur-ws.org/people/sami-ghadfi&gt;,Sami Ghadfi
+&lt;http://ceur-ws.org/affiliation/irisa-umr6074-universite&gt;,Université de Bretagne-Sud,&lt;http://ceur-ws.org/people/nicolas-bechet&gt;,Nicolas Béchet
+&lt;http://ceur-ws.org/affiliation/irisa-umr6074-universite&gt;,Université de Bretagne-Sud,&lt;http://ceur-ws.org/people/giuseppe-berio&gt;,Giuseppe Berio
 </pre>
 
 
@@ -112,8 +113,8 @@ paper-iri, title
 _CSV output:_
 <pre>
 paper-iri, title
-&lt;http://ceur-ws.org/Vol-315/#paper8&gt;,"Knowledge Representation for the Distributed, Social Semantic Web Named Graphs, Graph Roles and Views in NRL"
-&lt;http://ceur-ws.org/Vol-315/#paper5&gt;,"Modules in Transition Conservativity Composition, and Colimits"
+&lt;http://ceur-ws.org/Vol-315/#paper8&gt;,Knowledge Representation for the Distributed, Social Semantic Web Named Graphs, Graph Roles and Views in NRL
+&lt;http://ceur-ws.org/Vol-315/#paper5&gt;,Modules in Transition Conservativity Composition, and Colimits
 </pre>
 
 
@@ -122,9 +123,9 @@ paper-iri, title
 ## Query Q2.3: Cited Works
 **Query:** _Identify all works cited by the paper X_
 
-Participants are required to extract the title and, if available, the DOI of each work cited by the input paper. 
+Participants are required to extract the title and, if available, the DOI of each work cited by the input paper.
 
-For the sake of simplicity, participants are not required to distinguish papers, technical reports, recommendations, standards, books, websites, etc. All bibliographic references must be extracted. 
+For the sake of simplicity, participants are not required to distinguish papers, technical reports, recommendations, standards, books, websites, etc. All bibliographic references must be extracted.
 
 
 **Expected output format (CSV):**
@@ -142,11 +143,11 @@ resource-iri, doi, title
 _CSV output:_
 <pre>
 resource-iri, doi, title
-&lt;http://ceur-ws.org/cited-work/need-for-an-embodied&gt;,,"Need for an embodied energy measurement protocol for buildings: A review paper."
-&lt;http://ceur-ws.org/cited-work/identification-of-parameters-for&gt;,,"Identification of parameters for embodied energy measurement: A literature review."
-&lt;http://ceur-ws.org/cited-work/a-geo-ontology-design-pattern&gt;,,"A geo-ontology design pattern for semantic trajectories."
-&lt;http://ceur-ws.org/cited-work/thoughts-on-the-complex-relation&gt;,,"Thoughts on the complex relation between linked data, semantic annotations, and ontologies."
-&lt;http://ceur-ws.org/cited-work/cheap-boolean-role&gt;,,"Cheap boolean role constructors for description logics."
+&lt;http://ceur-ws.org/cited-work/need-for-an-embodied&gt;,,Need for an embodied energy measurement protocol for buildings: A review paper.
+&lt;http://ceur-ws.org/cited-work/identification-of-parameters-for&gt;,,Identification of parameters for embodied energy measurement: A literature review.
+&lt;http://ceur-ws.org/cited-work/a-geo-ontology-design-pattern&gt;,,A geo-ontology design pattern for semantic trajectories.
+&lt;http://ceur-ws.org/cited-work/thoughts-on-the-complex-relation&gt;,,Thoughts on the complex relation between linked data, semantic annotations, and ontologies.
+&lt;http://ceur-ws.org/cited-work/cheap-boolean-role&gt;,,Cheap boolean role constructors for description logics.
 </pre>
 
 
@@ -170,18 +171,18 @@ resource-iri, doi, title, publication-year
 _CSV output:_
 <pre>
 resource-iri, doi, title, publication-year
-&lt;http://ceur-ws.org/cited-work/a-geo-ontology-design-pattern&gt;,,"A geo-ontology design pattern for semantic trajectories.","2013"^^xsd:integer
-&lt;http://ceur-ws.org/cited-work/thoughts-on-the-complex-relation&gt;,,"Thoughts on the complex relation between linked data, semantic annotations, and ontologies.","2013"^^xsd:integer
+&lt;http://ceur-ws.org/cited-work/a-geo-ontology-design-pattern&gt;,,A geo-ontology design pattern for semantic trajectories.,2013^^xsd:integer
+&lt;http://ceur-ws.org/cited-work/thoughts-on-the-complex-relation&gt;,,Thoughts on the complex relation between linked data, semantic annotations, and ontologies.,2013^^xsd:integer
 </pre>
 
 Note that the papers published in the year 2012 (given as input) are not included.
 
 
 
-## Query Q2.5: Cited Journal Papers 
+## Query Q2.5: Cited Journal Papers
 **Query:** _Identify all journal papers cited by the paper X_
 
-Participants are required to extract the title and, if available, the DOI of each journal paper cited by the input one. The title of the journal is required as well. 
+Participants are required to extract the title and, if available, the DOI of each journal paper cited by the input one. The title of the journal is required as well.
 
 **Expected output format (CSV):**
 <pre>
@@ -199,9 +200,9 @@ resource-iri, doi, paper-title, journal-title
 _CSV output:_
 <pre>
 resource-iri, doi, paper-title, journal-title
-&lt;http://ceur-ws.org/cited-work/need-for-an-embodied&gt;,,"Need for an embodied energy measurement protocol for buildings: A review paper.","Renewable and Sustainable Energy Reviews"
-&lt;http://ceur-ws.org/cited-work/identification-of-parameters-for&gt;,,"Identification of parameters for embodied energy measurement: A literature review.","Energy and Buildings"
-&lt;http://ceur-ws.org/cited-work/a-geo-ontology-design-pattern&gt;,,"A geo-ontology design pattern for semantic trajectories.","Spatial Information Theory"
+&lt;http://ceur-ws.org/cited-work/need-for-an-embodied&gt;,,Need for an embodied energy measurement protocol for buildings: A review paper.,Renewable and Sustainable Energy Reviews
+&lt;http://ceur-ws.org/cited-work/identification-of-parameters-for&gt;,,Identification of parameters for embodied energy measurement: A literature review.,Energy and Buildings
+&lt;http://ceur-ws.org/cited-work/a-geo-ontology-design-pattern&gt;,,A geo-ontology design pattern for semantic trajectories.,Spatial Information Theory
 </pre>
 
 
@@ -214,14 +215,14 @@ The analysis is restricted to grants whose number or identifier is explicitly me
 Grants must be represented as resources in the produced dataset identified by the <tt>resource-iri</tt> value.
 
 The identifier and, if available, the name of the grant must be copied directly from the paper, without looking for other information in external data sources. Punctuation, spaces, prepositions and articles in these values will be normalized during the evaluation process.
- 
+
 
 **Expected output format (CSV):**
 <pre>
-resource-iri, grant-identifier, grant-name 
+resource-iri, grant-identifier, grant-name
 &lt;IRI&gt;,rdfs:Literal,rdfs:Literal
 &lt;IRI&gt;,rdfs:Literal,rdfs:Literal
-[...] 
+[...]
 </pre>
 
 
@@ -232,7 +233,7 @@ resource-iri, grant-identifier, grant-name
 _CSV output:_
 <pre>
 resource-iri, grant-identifier, grant-name
-&lt;http://ceur-ws.org/grant/N00014-7-1-0150&gt;,"N00014-7-1-0150",
+&lt;http://ceur-ws.org/grant/N00014-7-1-0150&gt;,N00014-7-1-0150,
 </pre>
 
 
@@ -241,7 +242,7 @@ resource-iri, grant-identifier, grant-name
 _CSV output:_
 <pre>
 resource-iri, grant-identifier, grant-name
-&lt;http://ceur-ws.org/grant/1017225&gt;,"1017225","III: Small: TROn - Tractable Reasoning with Ontologies."
+&lt;http://ceur-ws.org/grant/1017225&gt;,1017225,III: Small: TROn - Tractable Reasoning with Ontologies.
 </pre>
 
 
@@ -263,10 +264,10 @@ Note: in case of papers whose research is supported by a EU project, it is not r
 
 **Expected output format (CSV):**
 <pre>
-funding-agency-iri, funding-agency-name 
+funding-agency-iri, funding-agency-name
 &lt;IRI&gt;,rdfs:Literal
 &lt;IRI&gt;,rdfs:Literal
-[...] 
+[...]
 </pre>
 
 
@@ -276,8 +277,8 @@ funding-agency-iri, funding-agency-name
 
 _CSV output:_
 <pre>
-funding-agency-iri, funding-agency-name 
-&lt;http://ceur-ws.org/agency/royal-netherlands-academy-of-arts&gt;,"Royal Netherlands Academy of Arts and Sciences"
+funding-agency-iri, funding-agency-name
+&lt;http://ceur-ws.org/agency/royal-netherlands-academy-of-arts&gt;,Royal Netherlands Academy of Arts and Sciences
 </pre>
 
 
@@ -285,15 +286,15 @@ funding-agency-iri, funding-agency-name
 
 _CSV output:_
 <pre>
-funding-agency-iri, funding-agency-name 
-&lt;http://ceur-ws.org/agency/royal-netherlands-academy-of-arts&gt;,"Federal Ministry of Education and Research, Germany (BMBF)"
+funding-agency-iri, funding-agency-name
+&lt;http://ceur-ws.org/agency/royal-netherlands-academy-of-arts&gt;,Federal Ministry of Education and Research, Germany (BMBF)
 </pre>
 
 The following output would be considered correct as well:
 _CSV output:_
 <pre>
-funding-agency-iri, funding-agency-name 
-&lt;http://ceur-ws.org/agency/federal-ministry-of-education-and-research&gt;,"Federal Ministry of Education and Research"
+funding-agency-iri, funding-agency-name
+&lt;http://ceur-ws.org/agency/federal-ministry-of-education-and-research&gt;,Federal Ministry of Education and Research
 </pre>
 
 
@@ -311,10 +312,10 @@ The name of the projects must be copied directly from the paper, without looking
 
 **Expected output format (CSV):**
 <pre>
-project-iri, project-name 
+project-iri, project-name
 &lt;IRI&gt;,rdfs:Literal
 &lt;IRI&gt;,rdfs:Literal
-[...] 
+[...]
 </pre>
 
 
@@ -324,9 +325,9 @@ project-iri, project-name
 
 _CSV output:_
 <pre>
-project-iri, project-name 
-&lt;http://ceur-ws.org/project/smartagrifood&gt;,"SmartAgriFood"
-&lt;http://ceur-ws.org/project/fispace&gt;,"FISpace"
+project-iri, project-name
+&lt;http://ceur-ws.org/project/smartagrifood&gt;,SmartAgriFood
+&lt;http://ceur-ws.org/project/fispace&gt;,FISpace
 </pre>
 
 
@@ -335,16 +336,16 @@ project-iri, project-name
 
 _CSV output:_
 <pre>
-project-iri, project-name 
-&lt;http://ceur-ws.org/project/newsreader&gt;,"NewsReader"
+project-iri, project-name
+&lt;http://ceur-ws.org/project/newsreader&gt;,NewsReader
 </pre>
 
 The following output would will be considered correct as well:
 
 _CSV output:_
 <pre>
-project-iri, project-name 
-&lt;http://ceur-ws.org/project/newsreader&gt;,"NewsReader (316404)"
+project-iri, project-name
+&lt;http://ceur-ws.org/project/newsreader&gt;,NewsReader (316404)
 </pre>
 
 
@@ -362,10 +363,10 @@ The name of the ontology must be copied directly from the abstract, without look
 
 **Expected output format (CSV):**
 <pre>
-ontology-iri, ontology-name 
+ontology-iri, ontology-name
 &lt;IRI&gt;,rdfs:Literal
 &lt;IRI&gt;,rdfs:Literal
-[...] 
+[...]
 </pre>
 
 
@@ -376,7 +377,7 @@ ontology-iri, ontology-name
 _CSV output:_
 <pre>
 resource-iri, ontology-name
-&lt;http://ceur-ws.org/ontology/hydrontology&gt;,"hydrOntology"
+&lt;http://ceur-ws.org/ontology/hydrontology&gt;,hydrOntology
 </pre>
 
 
@@ -386,10 +387,10 @@ resource-iri, ontology-name
 _CSV output:_
 <pre>
 resource-iri, ontology-name
-&lt;http://ceur-ws.org/ontology/snomed-ct&gt;,"SNOMED-CT"
-&lt;http://ceur-ws.org/ontology/nci&gt;,"NCI"
-&lt;http://ceur-ws.org/ontology/sweet-jpl&gt;,"SWEET-JPL"
-&lt;http://ceur-ws.org/ontology/galen &gt;,"GALEN"
+&lt;http://ceur-ws.org/ontology/snomed-ct&gt;,SNOMED-CT
+&lt;http://ceur-ws.org/ontology/nci&gt;,NCI
+&lt;http://ceur-ws.org/ontology/sweet-jpl&gt;,SWEET-JPL
+&lt;http://ceur-ws.org/ontology/galen &gt;,GALEN
 </pre>
 
 Note also that finding the URIs of the ontologies (for instance, http://purl.bioontology.org/ontology/SNOMEDCT) is not required for this task. Interlinking and alignment issues are covered by Task 3.
@@ -403,7 +404,7 @@ Note also that finding the URIs of the ontologies (for instance, http://purl.bio
 
 The analysis is restricted to the abstract of the paper. During the evaluation process, queries that do not meet this requirement will not be used.
 
-The queries must not return those ontologies that are mentioned in the abstract but not presented in the paper. 
+The queries must not return those ontologies that are mentioned in the abstract but not presented in the paper.
 
 Ontologies must be represented as resources in the produced dataset identified by the <tt>resource-iri</tt> value.
 
@@ -411,10 +412,10 @@ The name of the ontology must be copied directly from the abstract, without look
 
 **Expected output format (CSV):**
 <pre>
-ontology-iri, ontology-name 
+ontology-iri, ontology-name
 &lt;IRI&gt;,rdfs:Literal
 &lt;IRI&gt;,rdfs:Literal
-[...] 
+[...]
 </pre>
 
 
@@ -425,7 +426,7 @@ ontology-iri, ontology-name
 _CSV output:_
 <pre>
 resource-iri, ontology-name
-&lt;http://ceur-ws.org/ontology/pwo&gt;,"Publishing Workflow Ontology"
+&lt;http://ceur-ws.org/ontology/pwo&gt;,Publishing Workflow Ontology
 </pre>
 
 The following output would will be considered correct as well:
@@ -433,14 +434,14 @@ The following output would will be considered correct as well:
 _CSV output:_
 <pre>
 resource-iri, ontology-name
-&lt;http://ceur-ws.org/ontology/two&gt;,"Publishing Workflow Ontology (PWO)"
+&lt;http://ceur-ws.org/ontology/two&gt;,Publishing Workflow Ontology (PWO)
 </pre>
 
 
 **Query:** _Identify the ontologies introduced in the paper http://ceur-ws.org/Vol-315/paper6.pdf_
 
 In this case the query must return an empty list, since the abstract mentions some existing ontologies only.
- 
+
 _CSV output:_
 <pre>
 resource-iri, ontology-name
