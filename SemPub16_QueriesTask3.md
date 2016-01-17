@@ -30,7 +30,7 @@ CEUR-iri
 
 ### Example
 
-Same URIs for Ruben Verborgh within CEUR-WS dataset of Task 1
+Find all URIs assigned to _Ruben Verborgh_ within CEUR-WS dataset of Task 1
 
 <pre>
 CEUR-iri
@@ -89,6 +89,29 @@ CEUR-iri
 &lt;IRI&gt;
 &lt;IRI&gt;
 [...]
+</pre>
+
+### Example
+Find all URIs assigned to the paper _Linked Data - The story so far_ when being cited by other papers.
+
+<pre>
+http://ceur-ws.org/citation/Vol-665-NikolovEtAl_COLD2010_0
+http://ceur-ws.org/citation/Vol-665-BizerEtAl_COLD2010_1
+http://ceur-ws.org/citation/Vol-665-IseleEtAl_COLD2010_2
+http://ceur-ws.org/citation/Vol-665-UmbrichEtAl_COLD2010_7
+http://ceur-ws.org/citation/Vol-778-pospaper3_0
+http://ceur-ws.org/citation/Vol-813-ldow2011-paper01_1
+http://ceur-ws.org/citation/Vol-813-ldow2011-paper05_2
+http://ceur-ws.org/citation/Vol-813-ldow2011-paper07_2
+http://ceur-ws.org/citation/Vol-813-ldow2011-paper09_2
+http://ceur-ws.org/citation/Vol-813-ldow2011-paper11_4
+http://ceur-ws.org/citation/Vol-903-paper-03_3
+http://ceur-ws.org/citation/Vol-1116-paper7_1
+http://ceur-ws.org/citation/Vol-1184-ldow2014_paper_02_1
+http://ceur-ws.org/citation/Vol-1184-ldow2014_paper_04_1
+http://ceur-ws.org/citation/Vol-1184-ldow2014_paper_11_3
+http://ceur-ws.org/citation/Vol-1184-ldow2014_paper_12_1
+http://ceur-ws.org/citation/Vol-1215-paper-06_1
 </pre>
 
 ## Query Q3.4: Same people - Different URIs in CEUR-WS subsets
