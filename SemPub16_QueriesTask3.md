@@ -237,21 +237,7 @@ CEUR-iri,DBLP-iri
 [...]
 </pre>
 
-## Query Q3.9: Same conferences in the CEUR-WS and Springer datasets
-**Query:** 
-_Identify and interlink same entities 
-that represent the same conference
-but appear with different URIs within the CEUR dataset of Task 1 and Springer dataset_
-
-**Expected output format (CSV):**
-<pre>
-CEUR-iri,Springer-iri
-&lt;IRI&gt;,&lt;IRI&gt;
-&lt;IRI&gt;,&lt;IRI&gt;
-[...]
-</pre>
-
-## Query Q3.10: Cited papers in CEUR dataset presented at conferences of Springer dataset
+## Query Q3.9: Cited papers in CEUR dataset presented at conferences of Springer dataset
 **Query:** 
 _Identify and interlink same entities 
 that represent the same conference
@@ -263,4 +249,13 @@ CEUR-iri,Springer-iri
 &lt;IRI&gt;,&lt;IRI&gt;
 &lt;IRI&gt;,&lt;IRI&gt;
 [...]
+</pre>
+
+### Example
+Interlink papers cited by _http://ceur-ws.org/Vol-813/#ldow2011-paper05_ and the URI of the conference it was published and whose proceedings are published by Springer.
+
+<pre>
+&lt;http://ceur-ws.org/citation/Vol-813-ldow2011-paper05_3&gt;,&lt;http://lod.springer.com/data/conference/edbt1994&gt;
+&lt;http://ceur-ws.org/citation/Vol-813-ldow2011-paper05_11&gt;,&lt;http://lod.springer.com/data/conference/semweb2009&gt;
+&lt;http://ceur-ws.org/citation/Vol-813-ldow2011-paper05_15&gt;,&lt;http://lod.springer.com/data/conference/semweb2010&gt;
 </pre>
