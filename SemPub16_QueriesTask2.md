@@ -186,11 +186,12 @@ material-url
 ## Query Q2.4: Sections
 **Query:** _Identify the titles of the first-level sections of the paper X._
 
-This year we would like to go deeper into the content of the papers. As first approximation, participants are required to extract the titles of the first-level sections of each paper. Though nested levels would be equally interesting, we limit the analysis to the main level only.
+This year we would like to go deeper into the content of the papers. As first step, participants are required to extract the titles of the first-level sections of each paper. Though nested levels would be equally interesting, we limit the analysis to the main level only.
 
 Sections must be represented as resources in the produced dataset identified by the <tt>section-iri</tt> value.
 		
 Section titles can be in lowercase or uppercase (they will be normalized during the evaluation).		
+For the sake of simplicity, subscript or superscript text is treated as normal text.
 		
 Participants are also required to identify the number of each section, **even if the sections are not numbered in the original PDF source**. 
 		
@@ -266,16 +267,15 @@ section-iri, section-number, section-title
 	
 Participants are also required to extract information about other structural components of the papers, among which tables.
 
-In particular, they are asked to extract the captions of the tables. These captions can be in lowercase or uppercase (they will be normalized during the evaluation). 
-		
-	For the sake of simplicity, subscript or superscript text is treated as normal text.
+As first step, they are asked to extract the captions of the tables. These captions can be in lowercase or uppercase (they will be normalized during the evaluation). 
+For the sake of simplicity, subscript or superscript text is treated as normal text.
 		
 		
 Tables must be represented as resources in the produced dataset identified by the <tt>table-iri</tt> value.
 			
 Participants are also required to identify the number of each table.
 
-**Important.** Caption labels, such as 'Fig.', 'Figure', 'Image' and so on, must not be included.
+**Important.** Caption labels, such as 'Fig.', 'Figure', 'Image' and so on, must not be included in the number (which is an integer value).
 		 
 The numbering has to start from 1. The representation has to use arabic numerals, even if the original paper used roman numerals or letters.
 		
@@ -294,6 +294,39 @@ table-iri, table-number, table-caption
 ### Examples in TD
 
 Some examples of output are shown below, others can be found in the training dataset files.
+
+
+**Query Q5.2:** _Identify the captions of the tables in the paper http://ceur-ws.org/Vol-1518/paper2.pdf_
+
+<pre>
+table-iri, table-number, table-caption
+&lt;http://ceur-ws.org/table/vol-1518-paper2_tab1&gt;, &quot;1&quot;^^xsd:integer, &quot;Top 10 candidate summary sentences for Example 1&quot;
+&lt;http://ceur-ws.org/table/vol-1518-paper2_tab2&gt;, &quot;2&quot;^^xsd:integer, &quot;Top 10 candidate summary sentences for Example 2&quot;
+</pre>
+
+
+**Query :** __
+
+Warning: file_get_contents(../csv/.csv): failed to open stream: No such file or directory in /Users/Angelo/Documents/Conferences & Workshops/ESWC16 SemPubChallenge/scripts/go-wiki.php on line 14
+
+<pre>
+</pre>
+
+
+**Query :** __
+
+Warning: file_get_contents(../csv/.csv): failed to open stream: No such file or directory in /Users/Angelo/Documents/Conferences & Workshops/ESWC16 SemPubChallenge/scripts/go-wiki.php on line 14
+
+<pre>
+</pre>
+
+
+**Query :** __
+
+Warning: file_get_contents(../csv/.csv): failed to open stream: No such file or directory in /Users/Angelo/Documents/Conferences & Workshops/ESWC16 SemPubChallenge/scripts/go-wiki.php on line 14
+
+<pre>
+</pre>
 
 
 		
