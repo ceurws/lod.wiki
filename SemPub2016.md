@@ -116,7 +116,6 @@ latest news related to the challenge.
 * **March 11, 2016**: Paper submission						
 * **April 8, 2016**: Notification and invitation to submit task results;    
 * **April 24, 2016**: Conference camera-ready (see note below)
-* **registration (April 26, 2016​) - some time for extension
 * **May 12, 2016**: Publication of the evaluation dataset details
 * **May 13, 2016**: Results submission
 * **May 29 June 2**: Challenge days
