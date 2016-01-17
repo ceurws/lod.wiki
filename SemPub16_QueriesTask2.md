@@ -188,7 +188,7 @@ material-url
 ## Query Q2.4: Sections
 **Query:** _Identify the titles of the first-level sections of the paper X._
 
-This year we would like to go deeper into the content of the papers. As first approximation, participants are required to extract the titles of the first-level sections of each paper. Though nested levels would be equally interesting, we limit the analisys to the main level only.
+This year we would like to go deeper into the content of the papers. As first approximation, participants are required to extract the titles of the first-level sections of each paper. Though nested levels would be equally interesting, we limit the analysis to the main level only.
 		
 Section titles can be in lowercase or uppercase (they will be normalized during the evaluation).
 		
@@ -197,11 +197,11 @@ Participants are also required to identify the number of each section, **even if
 The numbering has to start from 1. The representation has to use arabic numerals, even if the original paper used roman numerals or letters.
 		
 **Important.** The following rules apply to special sections:
-* Abstracts must NOT be included in the output, unless the paper is abstract-only; in that case, the output has to indicate one section titles 'Abstract' and numbered '1'
+* Abstracts must NOT be included in the output, unless the paper is abstract-only; in that case, the output has to indicate one section titled 'Abstract' and numbered '1'
 * The Reference section must be included in the output. For uniformity, it must be numbered even if it was not numbered in the original PDF source
 * Acknowledgements sections must be identified as separate sections
    * for uniformity, these must be numbered even if they were not numbered in the original PDF source
-   * acknowledgements must be considered as separate sections even if the acknowledgement are just formatted as special paragraphs at the end of the paper; instead, if acknowledgments are in a footnote or in the main text of the paper they are not relevant for the purposes of this task.
+   * acknowledgements must be considered as separate sections even if they are just formatted as special paragraphs at the end of the paper; instead, if the acknowledgments are in a footnote or in the main text of the paper they are not relevant for the purposes of this task.
 
 	
 During the evaluation process, section titles will be normalized in lowercase and spaces and punctuations will be stripped.
