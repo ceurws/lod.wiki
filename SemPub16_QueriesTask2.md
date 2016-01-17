@@ -36,9 +36,7 @@ The attached ZIP file contains the expected output of all eight queries on all p
 
 The archive contains the full list of queries (in `QUERIES-LIST.csv`) and the output of each of them in a separate .csv file.
 
-For each query there is an entry in `QUERIES-LIST.csv` indicating the identifier of the query and the natural language description. The output of that query is contained in the corresponding .csv file. 
-
-An example follows:
+For each query there is an entry in `QUERIES-LIST.csv` indicating the identifier of the query and the natural language description. The output of that query is contained in the corresponding .csv file, as shown below:
 
 | QueryID | Natural language description                                                                 | CSV output file|
 |---------|----------------------------------------------------------------------------------------------|----------|
@@ -266,10 +264,13 @@ section-iri, section-number, section-title
 ## Query Q2.5: Tables
 **Query:** _Identify the captions of the tables in the paper X_
 	
-Participants are also required to extract information about other structural components, among which tables.
+Participants are also required to extract information about other structural components of the papers, among which tables.
 
-In particular, they are asked to extract the captions of the tables in each paper. These captions can be in lowercase or uppercase (they will be normalized during the evaluation).
-
+In particular, they are asked to extract the captions of the tables. These captions can be in lowercase or uppercase (they will be normalized during the evaluation). 
+		
+	For the sake of simplicity, subscript or superscript text is treated as normal text.
+		
+		
 Tables must be represented as resources in the produced dataset identified by the <tt>table-iri</tt> value.
 			
 Participants are also required to identify the number of each table.
