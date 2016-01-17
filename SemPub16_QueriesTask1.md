@@ -1,6 +1,6 @@
-# Queries for [[Task 1|SemPub15_Task1]] of the [[Semantic Publishing Challenge|SemPub2015]]
+# Queries for [[Task 1|SemPub16_Task1]] of the [[Semantic Publishing Challenge|SemPub2016]]
 
-More details and explanations will be gradually added to this page. Participants are invited to use [[the mailing list|SemPub2015#mailing-list]] to comment, to ask questions, and to and get in touch with chairs and other participants.
+More details and explanations will be gradually added to this page. Participants are invited to use [[the mailing list|SemPub2016#mailing-list]] to comment, to ask questions, and to and get in touch with chairs and other participants.
 
 ## General information and rules
 
