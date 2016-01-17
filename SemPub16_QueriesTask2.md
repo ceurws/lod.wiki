@@ -326,13 +326,13 @@ Participants are also required to extract information about figures included in 
 As first step, they are asked to extract the captions of the figures. These captions can be in lowercase or uppercase (they will be normalized during the evaluation). 
 For the sake of simplicity, subscript or superscript text in the caption has to be treated as normal text.
 		
-
+**Important.** In-line figures with no caption must not be taken into account. For the sake of simplicity, a figure composed of subfigures - with only one caption - has to be considered as one single figure (the caption describes all subfigures).
 		
 Figures must be represented as resources in the produced dataset identified by the <tt>figure-iri</tt> value.
 			
-Participants are also required to identify the number of each figure.
-
-**Important.** Caption labels, such as 'Figure', 'Fig.', etc., must not be included in the number (which is an integer value).
+Participants are also required to identify the number of each figure. 
+		
+**Important.** Caption labels, such as 'Figure', 'Fig.', etc., must not be included in the number (which is an integer value). The number of each image has to match its position in the paper.
 		 
 The numbering has to start from 1. The representation has to use arabic numerals, even if the original paper used roman numerals or letters.
 		
@@ -352,6 +352,37 @@ figure-iri, figure-number, figure-caption
 ### Examples in TD
 
 Some examples of output are shown below, others can be found in the training dataset files.
+
+
+**Query Q6.8:** _Identify the captions of the figures in the paper http://ceur-ws.org/Vol-1518/paper8.pdf_
+
+<pre>
+figure-iri, figure-number, figure-caption
+&lt;http://ceur-ws.org/figure/vol-1518-paper8_fig1&gt;, &quot;1&quot;^^xsd:integer, &quot;LAK Explorer components&quot;
+&lt;http://ceur-ws.org/figure/vol-1518-paper8_fig2&gt;, &quot;2&quot;^^xsd:integer, &quot;LAK Explorer home page&quot;
+&lt;http://ceur-ws.org/figure/vol-1518-paper8_fig3&gt;, &quot;3&quot;^^xsd:integer, &quot;Using autocomplete&quot;
+&lt;http://ceur-ws.org/figure/vol-1518-paper8_fig4&gt;, &quot;4&quot;^^xsd:integer, &quot;The search results page&quot;
+&lt;http://ceur-ws.org/figure/vol-1518-paper8_fig5&gt;, &quot;5&quot;^^xsd:integer, &quot;The search results page&quot;
+&lt;http://ceur-ws.org/figure/vol-1518-paper8_fig6&gt;, &quot;6&quot;^^xsd:integer, &quot;Browsing similar papers&quot;
+&lt;http://ceur-ws.org/figure/vol-1518-paper8_fig7&gt;, &quot;7&quot;^^xsd:integer, &quot;Visually representing similar papers&quot;
+</pre>
+
+
+**Query Q6.9:** _Identify the captions of the figures in the paper http://ceur-ws.org/Vol-1518/paper9.pdf_
+
+<pre>
+figure-iri, figure-number, figure-caption
+&lt;http://ceur-ws.org/figure/vol-1518-paper9_fig1&gt;, &quot;1&quot;^^xsd:integer, &quot;Diagrammatic view of the methodological steps followed in this study.&quot;
+&lt;http://ceur-ws.org/figure/vol-1518-paper9_fig2&gt;, &quot;2&quot;^^xsd:integer, &quot;Four co-occurrence matrices constructed from the term-by-document matrix.&quot;
+&lt;http://ceur-ws.org/figure/vol-1518-paper9_fig3&gt;, &quot;3&quot;^^xsd:integer, &quot;Sampling of the output from the analysis&quot;
+</pre>
+
+
+**Query Q6.23:** _Identify the captions of the figures in the paper http://ceur-ws.org/Vol-1317/om2014_Tpaper1.pdf_
+
+<pre>
+figure-iri, figure-number, figure-caption
+</pre>
 
 
 
