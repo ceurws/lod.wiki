@@ -52,3 +52,15 @@ data dump: http://dblp.l3s.de/dblp.rdf.gz
 endpoint: http://dblp.l3s.de/d2r/sparql 
 
 Triple Pattern Fragments: http://data.linkeddatafragments.org/dblp 
+
+#### Springer LD
+
+Metadata about conference proceedings published at Springer
+
+homepage: http://lod.springer.com
+
+data dump: https://github.com/ceurws/lod/blob/master/data/springer.nt
+
+endpoint: http://lod.springer.com/sparql
+
+Triple Pattern Fragments: http://data.linkeddatafragments.org/springer
