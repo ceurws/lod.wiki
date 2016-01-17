@@ -312,6 +312,7 @@ As first step, they are asked to extract the captions of the figures. These capt
 For the sake of simplicity, subscript or superscript text in the caption has to be treated as normal text.
 		
 **Important.** In-line figures with no caption must not be taken into account. For the sake of simplicity, a figure composed of subfigures - with only one caption - has to be considered as one single figure (the caption describes all subfigures).
+Listings, pseudocode and algorithms are not relevant for the purpose of this task.
 		
 Figures must be represented as resources in the produced dataset identified by the <tt>figure-iri</tt> value.
 			
