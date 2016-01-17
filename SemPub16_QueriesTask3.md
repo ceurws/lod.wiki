@@ -171,21 +171,7 @@ Interlink Workshop on Consuming Linked Data 2010 URI with the one from Colinda d
 &lt;http://ceur-ws.org/Vol-665/&gt;,&lt;http://colinda.org/resource/conference/COLD/2010&gt;
 </pre>
 
-## Query Q3.6: Same conferences in the CEUR-WS and Colinda datasets
-**Query:** 
-_Identify and interlink same entities 
-that represent the same conference
-but appear with different URIs within the CEUR dataset of Task 1 and Colinda dataset_
-
-**Expected output format (CSV):**
-<pre>
-CEUR-iri,COLINDA-iri
-&lt;IRI&gt;,&lt;IRI&gt;
-&lt;IRI&gt;,&lt;IRI&gt;
-[...]
-</pre>
-
-## Query Q3.7: Same workshops in the CEUR-WS and DBLP datasets
+## Query Q3.6: Same workshops in the CEUR-WS and DBLP datasets
 **Query:** 
 _Identify and interlink same entities 
 that represent the same workshop
@@ -206,7 +192,7 @@ Interlink Workshop on Consuming Linked Data 2010 URI with the one from DbLP data
 &lt;http://ceur-ws.org/Vol-665/&gt;,&lt;http://dblp.l3s.de/d2r/resource/publications/conf/semweb/2010cold&gt;
 </pre>
 
-## Query Q3.8: Same people in the CEUR-WS and DBLP datasets
+## Query Q3.7: Same people in the CEUR-WS and DBLP datasets
 **Query:** 
 _Identify and interlink same entities 
 that represent the same person
@@ -237,7 +223,7 @@ CEUR-iri,DBLP-iri
 [...]
 </pre>
 
-## Query Q3.9: Cited papers in CEUR dataset presented at conferences of Springer dataset
+## Query Q3.8: Cited papers in CEUR dataset presented at conferences of Springer dataset
 **Query:** 
 _Identify and interlink same entities 
 that represent the same conference
