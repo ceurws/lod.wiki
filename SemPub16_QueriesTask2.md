@@ -28,21 +28,6 @@ Papers have fragment IDs like <code>paper3</code> in the most recently published
 
 We do not provide further explanations for queries whose output looks clear. If they are not or there is any other issue, please feel free to ask on the mailing list.
 
-# Expected output on Training Dataset
-
---TODO--
-		
-The attached ZIP file contains the expected output of all eight queries on all papers in the training dataset. 
-
-The archive contains the full list of queries (in `QUERIES-LIST.csv`) and the output of each of them in a separate .csv file.
-
-For each query there is an entry in `QUERIES-LIST.csv` indicating the identifier of the query and the natural language description. The output of that query is contained in the corresponding .csv file, as shown below:
-
-| QueryID | Natural language description                                                                 | CSV output file|
-|---------|----------------------------------------------------------------------------------------------|----------|
-| Q1.1    | Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1518/paper1.pdf | Q1.1.csv |
-
-
 # Queries
 
 ## Query Q2.1: Affiliations in a paper
@@ -394,8 +379,6 @@ figure-iri, figure-number, figure-caption
 Participants are required to extract the funding agencies explicitly mentioned in the paper. The analysis is restricted to these agencies only.
 		 
 Each agency is identified by a name or an acronym, or both these values. All data in the paper must be extracted. Data must be copied directly from the paper, without looking at external data sources.
-
-		
 		
 Funding agencies must be represented as resources in the produced dataset identified by the <tt>funding-agency-iri</tt> value.
 
@@ -405,7 +388,7 @@ Punctuation, spaces, prepositions and articles in the agency name will be normal
 
 Further notes:
 * for the sake of simplicity, if the paper mentions a  project without any information about its funding agency, this must not be included
-* for the sake of simplificy, the hierarchical organization of agencies is not taken into account; if a funding agency is listed as body of another funding agency (for instance, 'National Center For Advancing Translational Sciences of the National Institutes of Health') the full name has to be considered
+* for the same reason, the hierarchical organization of agencies is not taken into account; if a funding agency is listed as body of another funding agency (for instance, 'National Center For Advancing Translational Sciences of the National Institutes of Health') the full name has to be considered
 * the article 'the' in the funding agency name is not relevant
 
 		
@@ -444,12 +427,17 @@ funding-agency-iri, funding-agency-name, funding-agency-acronym
 
 **Query:** _Identify the EU project(s) that supported the research presented in the paper X (or part of it)._
 
-The analysis is restricted to projects explicitly mentioned in the paper. During the evaluation process, queries that do not meet this requirement will not be used.
+The analysis is restricted to projects explicitly mentioned in the paper. The name of the projects must be copied directly from the paper, without looking at external data sources. 
+		
+Projects must be represented as resources in the produced dataset identified by the <tt>project-iri</tt> value.
 
-Projects must be represented as resources in the produced dataset identified by the <tt>resource-iri</tt> value.
-
-The name of the projects must be copied directly from the paper, without looking for other information in external data sources. Punctuation, spaces, prepositions and articles in these values will be normalized during the evaluation process.
-
+Punctuation, spaces, prepositions and articles in these values will be normalized during the evaluation process.
+						
+Further notes: 
+* projects are identified by their name. If the paper mentions both the name and the EU agreement number, it is enough to include the name. 
+* if the paper only mentions the number of the project, with no information about the name, the number must be included
+* the name of the project must be included without the string 'project'	
+		
 **Expected output format (CSV):**
 <pre>
 project-iri, project-name 
@@ -469,4 +457,29 @@ Some examples of output are shown below, others can be found in the training dat
 <pre>
 project-iri, project-name
 &lt;http://ceur-ws.org/project/open-discovery-space&gt;, &quot;Open Discovery Space&quot;
+</pre>
+
+
+**Query Q8.42:** _Identify the EU project(s) that supported the research presented in the paper http://ceur-ws.org/Vol-1320/paper_7.pdf (or part of it)_
+
+<pre>
+project-iri, project-name
+&lt;http://ceur-ws.org/project/linked2safety&gt;, &quot;Linked2Safety&quot;
+&lt;http://ceur-ws.org/project/geoknow&gt;, &quot;GeoKnow&quot;
+</pre>
+
+
+**Query Q8.45:** _Identify the EU project(s) that supported the research presented in the paper http://ceur-ws.org/Vol-1320/paper_31.pdf (or part of it)_
+
+<pre>
+project-iri, project-name
+&lt;http://ceur-ws.org/project/optique&gt;, &quot;OPTIQUE&quot;
+</pre>
+
+
+**Query Q8.37:** _Identify the EU project(s) that supported the research presented in the paper http://ceur-ws.org/Vol-1309/paper2.pdf_
+
+<pre>
+project-iri, project-name
+&lt;http://ceur-ws.org/project/246016&gt;, &quot;246016&quot;
 </pre>
