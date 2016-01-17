@@ -803,3 +803,25 @@ Use these values for *T* in the query; run the query for all values at once usin
 ## Changes
 
 * 2015-03-07: added clarification about multi-workshop volumes
+
+
+# Query Q1.21: Local chairs
+
+**Query:** Identify the full names of those *chairs* of workshop *W* that are affiliated in the same country that the workshop took place among published workshops with CEUR-WS.org.
+
+**Expected output format (CSV):**
+
+    workshop-uri,chair-name, country
+    rdfs:Literal,rdfs:Literal,rdfs:Literal
+    [...]
+
+## Example in TD
+
+Use these values for *T* in the query; run the query for all values at once using *OR*:
+* <http://ceur-ws.org/Vol-1081/>
+
+
+**CSV output:**
+
+    workshop-uri,chair-name,country
+    <http://ceur-ws.org/Vol-1081/>,"David Pearce",<http://dbpedia.org/page/Spain>
