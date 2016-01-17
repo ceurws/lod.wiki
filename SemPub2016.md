@@ -106,16 +106,16 @@ All submissions should be provided via the submission system. Available soon.
 
 ### Mailing List
 We invite the potential participants to subscribe to our mailing list at
-https://groups.google.com/forum/#!forum/sempub2016 in order to be kept up to date with the
+https://groups.google.com/forum/#!forum/sempub-challenge in order to be kept up to date with the
 latest news related to the challenge.
 
 ### Important dates
-* January 15, 2016: Publication of the full description of tasks, rules and queries; publication of
+* January 15, 2016: Publication of the full description of tasks, rules and queries; publication of
 the training dataset
 * January 29, 2016: Deadline for making remarks to the training dataset
 * January 31, 2016: Publication of the final training dataset
 * March 11, 2016: Paper submission
-* April 8, 2016: Notification and invitation to submit task results; publication of the evaluation tool
+* April 8, 2016: Notification and invitation to submit task results; publication of the evaluation tool
 * April 13, 2016: Publication of the evaluation dataset details
 * April 15, 2016: Results submission
 * April 24, 2016: Full paper camera-ready
@@ -138,7 +138,7 @@ the training dataset
 * **Jodi Schneider**, University of Pittsburgh, USA
 * **Selver Softic**, Graz University of Technology, Austria
 * **Ruben Verborgh**, Ghent university – iMinds
-* **Michael Wagner**, Schloss Dagstuhl, LeibnizZentrum für Informatik, German
+* **Michael Wagner**, Schloss Dagstuhl, LeibnizZentrum für Informatik, German
 
 We are inviting further members.
 
