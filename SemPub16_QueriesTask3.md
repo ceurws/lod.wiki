@@ -199,6 +199,13 @@ CEUR-iri,DBLP-iri
 [...]
 </pre>
 
+### Example
+Interlink Workshop on Consuming Linked Data 2010 URI with the one from DbLP dataset
+
+<pre>
+&lt;http://ceur-ws.org/Vol-665/&gt;,&lt;http://dblp.l3s.de/d2r/resource/publications/conf/semweb/2010cold&gt;
+</pre>
+
 ## Query Q3.8: Same people in the CEUR-WS and DBLP datasets
 **Query:** 
 _Identify and interlink same entities 
