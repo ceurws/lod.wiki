@@ -58,9 +58,20 @@ _Identify and interlink same entities
 that represent the same workshop
 but appear with different URIs within the CEUR dataset of Task 1 and DBLP dataset_
 
-## Query Q3.8: Same workshops in the CEUR-WS Task 1 and Colinda datasets
+## Query Q3.8: Same people in the CEUR-WS Task 1 and DBLP datasets
 **Query:** 
 _Identify and interlink same entities 
 that represent the same person
 but appear with different URIs within the CEUR dataset of Task 1 and DBLP dataset_
 
+## Query Q3.9: Same conferences in the CEUR-WS Task 1 and Springer datasets
+**Query:** 
+_Identify and interlink same entities 
+that represent the same conference
+but appear with different URIs within the CEUR dataset of Task 1 and Springer dataset_
+
+## Query Q3.10: Associate citations of papers of the CEUR dataset of Task 2 with conferences of the Springer dataset
+**Query:** 
+_Identify and interlink same entities 
+that represent the same conference
+but appear with different URIs within the CEUR dataset of Task 2 and Springer dataset_
