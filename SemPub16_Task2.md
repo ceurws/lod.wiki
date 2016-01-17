@@ -29,7 +29,7 @@ List of URLs for one-time download:
 
 -- TODO --
    
-### Expected output on Training Dataset
+### Expected output on TD2
 
 	
 The --TODO-- ZIP file contains the expected output of all queries on all papers in the training dataset. 
