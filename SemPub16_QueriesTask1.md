@@ -241,7 +241,28 @@ Use these values for *W* in the query; run the query for all values at once usin
 * http://ceur-ws.org/Vol-994/ has some links to “auxiliary” papers that don't count as proper papers.
 * Also be prepared to process tables of contents that don't use RDFa or microformats.  They obviously use different markup for the authors.
 
-# Query Q1.4: Length of Papers
+# Query Q1.4: Local chairs
+
+**Query:** Identify the full names of those *chairs* of workshop *W* that are affiliated in the same country that the workshop took place among published workshops with CEUR-WS.org.
+
+**Expected output format (CSV):**
+
+    workshop-iri,chair-name,country
+    <IRI>,rdfs:Literal,<IRI>
+    [...]
+
+## Example in TD
+
+Use these values for *T* in the query; run the query for all values at once using *OR*:
+* <http://ceur-ws.org/Vol-1081/>
+
+
+**CSV output:**
+
+    volume-iri,chair-name,country-dbpedia
+    <http://ceur-ws.org/Vol-1081/>,"David Pearce",<http://dbpedia.org/page/Spain>
+
+# Query Q1.5: Length of Papers
 **Query:** Compute the average length (in numbers of pages) of a paper in workshop *W*
 
 **Expected output format (CSV):**
@@ -277,7 +298,7 @@ Use these values for *W* in the query; run the query for all values at once usin
 
 * 2015-03-07: fixed datatype in “expected output format” to *xsd:decimal*
 
-# Query Q1.5: Publication Turnaround
+# Query Q1.6: Publication Turnaround
 **Query:** Find out whether the proceedings of workshop *W* were published on CEUR-WS.org before the workshop took place.
 
 **Expected output format (CSV):**
@@ -308,7 +329,7 @@ Use these values for *W* in the query; run the query for all values at once usin
 
 Old proceedings volumes do not have a separate “published” date, but only a “submitted” date.  For them, the “published” information is only available from the [main index](http://ceur-ws.org/).
 
-# Query Q1.6: Previous Editions of a Workshop
+# Query Q1.7: Previous Editions of a Workshop
 **Query:** Identify all editions that the workshop series titled *T* has published with CEUR-WS.org
 
 **Expected output format (CSV):**
@@ -355,7 +376,7 @@ Use these values for *T* in the query; run the query for all values at once usin
 
 Implement the query by looking for workshop title strings that *start* with the value given for *T*.
 
-# Query Q1.7: Chairs over the History of a Workshop
+# Query Q1.8: Chairs over the History of a Workshop
 **Query:** Identify the full names of those chairs of the workshop series titled *T* that have so far been a chair in every edition of the workshop that was published with CEUR-WS.org
 
 **Expected output format (CSV):**
@@ -391,7 +412,7 @@ Implement the query by looking for workshop title strings that *start* with the 
 
 * 2015-03-07: fixed title of third example workshop: using full title “Uncertainty Reasoning for the Semantic Web” instead of abbreviation “URSW”.
 
-# Query Q1.8: All Workshops of a Conference
+# Query Q1.9: All Workshops of a Conference
 **Query:** Identify all CEUR-WS.org proceedings volumes in which papers of workshops of conference *C* in year *Y* were published
 
 **Expected output format (CSV):**
@@ -427,7 +448,7 @@ Use these values in the query; run the query for all values at once using *OR*:
 
 Conferences may be abbreviated in different ways, e.g. "CCCCYYYY", "CCCC YYYY" or "CCCC'YY".
 
-# Query Q1.9: Papers Co-Authored by Chairs
+# Query Q1.10: Papers Co-Authored by Chairs
 **Query:** Identify those papers of workshop *W* that were (co-)authored by at least one chair of the workshop
 
 **Expected output format (CSV):**
@@ -469,7 +490,7 @@ http://ceur-ws.org/Vol-1507/
 * http://ceur-ws.org/Vol-1008/ does not have a paper that was co-authored by a chair.
 * http://ceur-ws.org/Vol-1/ lists the full names of chairs but only initials for authors.  For answering this query you may assume that, if a proceedings volume's table of contents mentions a person “R. D. Fuller” and only one fully named person “R* D* Fuller” (e.g. “Ronald David Fuller”), these two are the same.
 
-# Query Q1.10: Invited Authors
+# Query Q1.11: Invited Authors
 **Query:** List the full names of all authors of invited papers in workshop *W*
 
 **Expected output format (CSV):**
@@ -522,7 +543,7 @@ Use these values for *W* in the query; run the query for all values at once usin
 
 * 2015-03-07: added explanatory note on author names with initials
 
-# Query Q1.11: Number of Editions of a Workshop
+# Query Q1.12: Number of Editions of a Workshop
 **Query:** Determine the overall number of editions that the workshop series titled *T* has had, regardless of whether published with CEUR-WS.org
 
 **Expected output format (CSV):**
@@ -554,7 +575,7 @@ If information such as a full title “n-th workshop on …” is available, mak
 
 * 2015-02-23: updated counts w.r.t. 2014 editions
 
-# Query Q1.12: Change of Workshop Title
+# Query Q1.13: Change of Workshop Title
 **Query:** Determine the title (without year) that workshop *W* had in its first edition
 
 **Expected output format (CSV):**
@@ -582,7 +603,7 @@ Use these values for *W* in the query; run the query for all values at once usin
 
 For answering this query you may assume that the “see also” links in the [main index](http://ceur-ws.org) always point to previous editions of a workshop.  In reality, they sometimes point to closely related but different workshops, and in your LOD they should be represented in a way that also allows for the latter situation.
 
-# Query Q1.13: Workshops that have Died
+# Query Q1.14: Workshops that have Died
 **Query:** Of the workshops of conference *C* in year *Y*, identify those that had taken place at least once before and did not publish with CEUR-WS.org in the following year (and that therefore probably no longer took place)
 
 **Expected output format (CSV):**
@@ -613,7 +634,7 @@ Use this value in the query:
 * 2015-03-07: updated list of workshops; we now know for sure what workshops of ISWC 2013 published with CEUR-WS.org.
 * 2015-03-07: added clarifying note about “posters and demonstrations”
 
-# Query Q1.14: Papers of a Workshop Published Jointly with Others
+# Query Q1.15: Papers of a Workshop Published Jointly with Others
 **Query:** Identify the papers of the workshop titled *T* (which was published in a joint volume *V* with other workshops)
 
 **Expected output format (CSV):**
@@ -655,7 +676,7 @@ Use this value in the query:
 
 There is not currently a uniform markup for multi-workshop proceedings volumes.  The titles of the workshops in such a volume have to be extracted from the overall volume title, and the markup that groups the papers by workshop is no different from the markup used for multiple sessions in a single-workshop proceedings volume.
 
-# Query Q1.15: Editors of one Workshop Published Jointly with Others
+# Query Q1.16: Editors of one Workshop Published Jointly with Others
 **Query:** List the full names of all editors of the proceedings of the workshop titled *T* (which was published in a joint volume *V* with other workshops)
 
 **Expected output format (CSV):**
@@ -682,7 +703,7 @@ Use this value in the query:
     "BeRSys",<http://ceur-ws.org/Vol-981/>,"Ioan Toma"
 
 
-# Query Q1.16: Growth of a Workshop
+# Query Q1.17: Growth of a Workshop
 **Query:** Of the workshops that had editions at conference *C* both in year *Y* and *Y+1*, identify the workshop(s) with the biggest percentage of growth in their number of papers.  Return the respective proceedings volume of year *Y+1*.
 
 **Expected output format (CSV):**
@@ -708,7 +729,7 @@ Use this value in the query:
 * For answering this query you may assume that the “see also” links in the [main index](http://ceur-ws.org) always point to previous editions of a workshop.  In reality, they sometimes point to closely related but different workshops, and in your LOD they should be represented in a way that also allows for the latter situation.
 * “Number of papers” is defined as in [[Q1.2 |  SemPub15_QueriesTask1#Query_Q1.2:_Numbers_of_Papers_in_a_Workshop]].
 
-# Query Q1.17: Change of Conference Affiliation
+# Query Q1.18: Change of Conference Affiliation
 **Query:** Return the acronyms of those workshops of conference *C* in year *Y* whose previous edition was co-located with a different conference series.  (Only take into account editions published with CEUR-WS.org; return the acronym in its year *Y* version.)
 
 **Expected output format (CSV):**
@@ -747,7 +768,7 @@ Use these values in the query; run the query for all values at once using *OR*:
 * 2015-04-08: removed SBPM 2012 from expected results, as it took place at ESWC 2012 and at ESWC 2010.  It also took place, in its 6th edition, at ESWC 2011, but this edition was not published with CEUR-WS.org.
 * 2015-04-08: added IWEST 2012 to expected results, and justified.
 
-# Query Q1.18: Change of Workshop Date
+# Query Q1.19: Change of Workshop Date
 **Query:** Of the workshop series titled *T*, identify those editions that took place more than two months later/earlier than the previous edition that was published with CEUR-WS.org.  Return the years before and after the change.  For simplicity, count months, not exact days, e.g. “December – October = 2”.
 
 **Expected output format (CSV):**
@@ -788,7 +809,7 @@ Use these values for *T* in the query; run the query for all values at once usin
 * We are not taking into account those editions of the “Workshop on Modular Ontologies” that took place between 2007 and 2012, as they were not published with CEUR-WS.org.
 * While the third workshop was titled “Scalable and High-Performance Semantic Web Systems” in 2012, it was titled “High-Performance Computing for the Semantic Web” in 2011, but the links in the main index connect both editions.
 
-# Query Q1.19: Institutional Diversity and Internationality of a Workshop's Chairs
+# Query Q1.20: Institutional Diversity and Internationality of a Workshop's Chairs
 **Query:** Identify the affiliations and countries of all editors of the proceedings of workshop *W*.  Use DBpedia resources for the countries.
 
 This extends [[Query 1|SemPub15_QueriesTask1#query-q11-editors-of-a-proceedings-volume]].
@@ -840,7 +861,7 @@ Use these values for *W* in the query; run the query for all values at once usin
 * Finally, be ignorant of changes of names and borders of countries (by which few papers in CEUR-WS.org's history from 1994 to 2014 are affected anyway); use today's DBpedia resource, which represents the country with today's name and today's borders.
 * The markup for the chairs' affiliations in the proceedings tables of contents is not quite uniform, as you can see from comparing the volumes linked above.
 
-# Query Q1.20: Continuity of Authors
+# Query Q1.21: Continuity of Authors
 
 **Query:** Identify the full names of those *authors* of papers in the workshop series titled *T* that have so far been a (co-)author of a paper in every edition of the workshop that was published with CEUR-WS.org.
 
@@ -872,25 +893,3 @@ Use these values for *T* in the query; run the query for all values at once usin
 ## Changes
 
 * 2015-03-07: added clarification about multi-workshop volumes
-
-
-# Query Q1.21: Local chairs
-
-**Query:** Identify the full names of those *chairs* of workshop *W* that are affiliated in the same country that the workshop took place among published workshops with CEUR-WS.org.
-
-**Expected output format (CSV):**
-
-    workshop-iri,chair-name,country
-    <IRI>,rdfs:Literal,<IRI>
-    [...]
-
-## Example in TD
-
-Use these values for *T* in the query; run the query for all values at once using *OR*:
-* <http://ceur-ws.org/Vol-1081/>
-
-
-**CSV output:**
-
-    volume-iri,chair-name,country-dbpedia
-    <http://ceur-ws.org/Vol-1081/>,"David Pearce",<http://dbpedia.org/page/Spain>
