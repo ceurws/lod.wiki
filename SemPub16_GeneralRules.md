@@ -1,4 +1,3 @@
-__NOTOC__
 
 === Challenge general rules ===
 
@@ -61,3 +60,4 @@ Finally, we reserve the right to run the extraction tool ourselves, and to inspe
 After a first round of review, the Program Committee and the chairs will select a number of submissions that will be invited to demo their work at ESWC.
 
 For each task, one winner for the ''most original approach'' will be selected.
+
