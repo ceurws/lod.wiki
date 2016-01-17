@@ -17,5 +17,11 @@ The evaluation will be performed automatically by comparing this output (on the 
 ## Query Q3.1: Same people in the dataset of CEUR-WS Task 1
 **Query:** 
 _Identify and interlink same entities 
-that represent the same editor or author
-but appear with different URIs within the CEUR dataset_
+that represent the same editor and/or author
+but appear with different URIs within the CEUR dataset of Task 1_
+
+## Query Q3.2: Same conferences in the dataset of CEUR-WS Task 1
+**Query:** 
+_Identify and interlink same entities 
+that represent the same conference
+but appear with different URIs within the CEUR dataset of Task 1_
