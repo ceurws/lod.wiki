@@ -59,7 +59,7 @@ Metadata about conference proceedings published at Springer
 
 homepage: http://lod.springer.com
 
-data dump: https://github.com/ceurws/lod/blob/master/data/springer.nt
+data dump: http://lod.springer.com/data/dump/lodspringerdump-20160110080003093.zip
 
 endpoint: http://lod.springer.com/sparql
 
