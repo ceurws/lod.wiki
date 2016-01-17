@@ -243,7 +243,7 @@ Use these values for *W* in the query; run the query for all values at once usin
 
 # Query Q1.4: Local chairs
 
-**Query:** Identify the full names of those *chairs* of workshop *W* that are affiliated in the same country that the workshop took place among published workshops with CEUR-WS.org.
+**Query:** Identify the full names of those *chairs* of workshop *W* that are affiliated in the same country that the workshop took place among published workshops with CEUR-WS.org. Use DBpedia resources for the countries.
 
 **Expected output format (CSV):**
 
@@ -537,7 +537,7 @@ Use these values for *W* in the query; run the query for all values at once usin
 * http://ceur-ws.org/Vol-1085/ has not had an invited paper.
 * Some workshops dedicate one session to invited papers, which is, if microformat markup is used in the table of contents, marked up as *CEURSESSION*.
 * Invited papers may also be listed as “invited *talks*” (e.g. in Vol-875 and Vol-1) or “keynotes”.
-* We do not require author name disambiguation here (but do so in [[Task 3|SemPub15_Task3]]).  As you can see for http://ceur-ws.org/Vol-1/ above, if authors are not listed with their full names but only with their initials, that's what this query should return.
+* We do not require author name disambiguation here (but do so in [[Task 3|SemPub16_Task3]]).  As you can see for http://ceur-ws.org/Vol-1/ above, if authors are not listed with their full names but only with their initials, that's what this query should return.
 
 ## Changes
 
@@ -727,7 +727,7 @@ Use this value in the query:
 
 * The two candidate workshops for WWW 2012 are “Making Sense of Microposts” (grown from 10 to 14 papers) and “Linked Data on the Web” (shrunk from 18 to 13 papers).
 * For answering this query you may assume that the “see also” links in the [main index](http://ceur-ws.org) always point to previous editions of a workshop.  In reality, they sometimes point to closely related but different workshops, and in your LOD they should be represented in a way that also allows for the latter situation.
-* “Number of papers” is defined as in [[Q1.2 |  SemPub15_QueriesTask1#Query_Q1.2:_Numbers_of_Papers_in_a_Workshop]].
+* “Number of papers” is defined as in [[Q1.2 |  SemPub16_QueriesTask1#Query_Q1.2:_Numbers_of_Papers_in_a_Workshop]].
 
 # Query Q1.18: Change of Conference Affiliation
 **Query:** Return the acronyms of those workshops of conference *C* in year *Y* whose previous edition was co-located with a different conference series.  (Only take into account editions published with CEUR-WS.org; return the acronym in its year *Y* version.)
@@ -812,7 +812,7 @@ Use these values for *T* in the query; run the query for all values at once usin
 # Query Q1.20: Institutional Diversity and Internationality of a Workshop's Chairs
 **Query:** Identify the affiliations and countries of all editors of the proceedings of workshop *W*.  Use DBpedia resources for the countries.
 
-This extends [[Query 1|SemPub15_QueriesTask1#query-q11-editors-of-a-proceedings-volume]].
+This extends [[Query 1|SemPub16_QueriesTask1#query-q11-editors-of-a-proceedings-volume]].
 
 **Expected output format (CSV):**
 
@@ -828,10 +828,13 @@ Use these values for *W* in the query; run the query for all values at once usin
 * http://ceur-ws.org/Vol-1008/
 * http://ceur-ws.org/Vol-540/
 * http://ceur-ws.org/Vol-1/
+* http://ceur-ws.org/Vol-1499/
+* http://ceur-ws.org/Vol-1515/
+
 
 **CSV output:**
 
-    workshop-iri,editor-name
+    workshop-iri,editor-name,affiliation,country
     <http://ceur-ws.org/Vol-1085/>,"Marc Aiguier","Laboratoire MAS",<http://dbpedia.org/resource/France>
     <http://ceur-ws.org/Vol-1085/>,"Frédéric Boulanger","Supélec - E3S",<http://dbpedia.org/resource/France>
     <http://ceur-ws.org/Vol-1085/>,"Daniel Krob","École Polytechnique - LIX",<http://dbpedia.org/resource/France>
@@ -851,6 +854,12 @@ Use these values for *W* in the query; run the query for all values at once usin
     <http://ceur-ws.org/Vol-1/>,"Martin Buchheit","DFKI GmbH",<http://dbpedia.org/resource/Germany>
     <http://ceur-ws.org/Vol-1/>,"Manfred A. Jeusfeld","RWTH Aachen, Informatik",<http://dbpedia.org/resource/Germany>
     <http://ceur-ws.org/Vol-1/>,"Werner Nutt","DFKI GmbH",<http://dbpedia.org/resource/Germany>
+    <http://ceur-ws.org/Vol-1499/>,"Martin Gogolla","University of Bremen",<http://dbpedia.org/page/Germany>
+    <http://ceur-ws.org/Vol-1499/>,"Henry Muccini","Università degli Studi dell'Aquila",<http://dbpedia.org/page/Italy>
+    <http://ceur-ws.org/Vol-1499/>,"Dániel Varró","Università degli Studi dell'Aquila",<http://dbpedia.org/page/Hungary>
+    <http://ceur-ws.org/Vol-1515/>,"Francisco M. Couto","Universidade de Lisboa",<http://dbpedia.org/page/Portugal>
+    <http://ceur-ws.org/Vol-1515/>,"Janna Hastings"," European Bioinformatics Institute",<http://dbpedia.org/page/United_Kingdom>  
+
 
 ## Notes
 
@@ -865,7 +874,7 @@ Use these values for *W* in the query; run the query for all values at once usin
 
 **Query:** Identify the full names of those *authors* of papers in the workshop series titled *T* that have so far been a (co-)author of a paper in every edition of the workshop that was published with CEUR-WS.org.
 
-This is a variant of [[Query 7|SemPub15_QueriesTask1#query-q17-chairs-over-the-history-of-a-workshop]].
+This is a variant of [[Query 8|SemPub16_QueriesTask1#query-q17-chairs-over-the-history-of-a-workshop]].
 
 **Expected output format (CSV):**
 
@@ -881,7 +890,7 @@ Use these values for *T* in the query; run the query for all values at once usin
 
 **CSV output:**
 
-    workshop-title,chair-name
+    workshop-title,author-name
     "Mathematical User Interface","Andrea Kohlhase"
     "Ontology Matching","Jérôme Euzenat"
 
