@@ -142,7 +142,7 @@ country-iri, country-fullname
 ## Query Q2.3: Supplementary material
 **Query:** _Identify the supplementary material(s) for the paper X_
 
-Some scientific papers are equipped with supplementary material, that integrates the content of the paper. This material is linked in the fulltext (or in footnotes or in appendices) and might include: experimental datadets, report on evaluation, documentation, prototypes source code, etc..
+Some scientific papers are equipped with supplementary material, that integrates the content of the paper. This material is linked in the fulltext (or in footnotes or in appendices) and might include: evaluation datasets, detailed report on evaluation, documentation, video, prototypes source code, etc..
 		
 Participants are required to identify these links in the paper and to extract the URL to access the supplementary material.
 		
@@ -151,7 +151,7 @@ Participants are required to identify these links in the paper and to extract th
 * external datasets which are mentioned in a paper but exist independenly from that paper. Datasets should be only considered if they are explicitly mentioned as supplementary material
 * existing software, libraries, APIs and technologies used to develop a system
 		
-To avoid confusion, the web site of the system (or model, ontology, prototype, etc.) presented in a paper is considered as supplementary material for the purposes of this task.
+To avoid confusion, the web site of the system (or model, ontology, prototype, etc.) is instead considered as supplementary material for the purposes of this task.
 		
 
 **Expected output format (CSV):**
@@ -165,13 +165,6 @@ material-url
 ### Examples in TD
 
 Some examples of output are shown below, others can be found in the training dataset file.
-
-
-**Query Q3.14:** _Identify the supplementary material(s) for the paper http://ceur-ws.org/Vol-1521/paper5.pdf_
-
-<pre>
-material-url
-</pre>
 
 
 **Query Q3.15:** _Identify the supplementary material(s) for the paper http://ceur-ws.org/Vol-1521/paper6.pdf_
