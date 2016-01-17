@@ -274,7 +274,7 @@ Tables must be represented as resources in the produced dataset identified by th
 			
 Participants are also required to identify the number of each table.
 
-**Important.** Caption labels, such as 'Table', 'Tab.', etc., must not be included in the number (which is an integer value).
+**Important.** Caption labels, such as 'Table', 'Tab.', etc., must not be part of the number (which is an integer value).
 		 
 The numbering has to start from 1. The representation has to use arabic numerals, even if the original paper used roman numerals or letters.
 		
@@ -332,7 +332,7 @@ Figures must be represented as resources in the produced dataset identified by t
 			
 Participants are also required to identify the number of each figure. 
 		
-**Important.** Caption labels, such as 'Figure', 'Fig.', etc., must not be included in the number (which is an integer value). The number of each image has to match its position in the paper.
+**Important.** Caption labels, such as 'Figure', 'Fig.', etc., must not be part of the number (which is an integer value). The number of each image has to match its position in the paper.
 		 
 The numbering has to start from 1. The representation has to use arabic numerals, even if the original paper used roman numerals or letters.
 		
@@ -391,15 +391,24 @@ figure-iri, figure-number, figure-caption
 
 **Query:** _Identify the funding agencies that funded the research presented in the paper X (or part of it)._
 
-The analysis is restricted to agencies explicitly mentioned in the paper. During the evaluation process, queries that do not meet this requirement will not be used.
+Participants are required to extract the funding agencies explicitly mentioned in the paper. The analysis is restricted to these agencies only.
+		 
+Each agency is identified by a name or an acronym, or both these values. All data in the paper must be extracted. Data must be copied directly from the paper, without looking at external data sources.
 
-Funding agencies must be represented as resources in the produced dataset identified by the <tt>resource-iri</tt> value.
+		
+		
+Funding agencies must be represented as resources in the produced dataset identified by the <tt>funding-agency-iri</tt> value.
 
-The name of the agency must be copied directly from the paper, without looking for other information in external data sources. Punctuation, spaces, prepositions and articles in these values will be normalized during the evaluation process.
+Note: in case of papers whose research is supported by a EU project, EU Commission must not be included among the funding agencies. That is covered by query Q2.8.
 
-Note: in case of papers whose research is supported by a EU project, it is not required to include the EU Commission among the funding agencies. That is covered by query Q2.8.
+Punctuation, spaces, prepositions and articles in the agency name will be normalized during the evaluation process.
 
+Further notes:
+* for the sake of simplicity, if the paper mentions a  project without any information about its funding agency, this must not be included
+* for the sake of simplificy, the hierarchical organization of agencies is not taken into account; if a funding agency is listed as body of another funding agency (for instance, 'National Center For Advancing Translational Sciences of the National Institutes of Health') the full name has to be considered
+* the article 'the' in the funding agency name is not relevant
 
+		
 **Expected output format (CSV):**
 <pre>
 funding-agency-iri, funding-agency-name, funding-agency-acronym  
@@ -412,6 +421,22 @@ funding-agency-iri, funding-agency-name, funding-agency-acronym
 ### Examples in TD
 
 Some examples of output are shown below, others can be found in the training dataset files.
+
+
+**Query Q7.33:** _Identify the funding agencies that supported the research presented in the paper http://ceur-ws.org/Vol-1006/paper5.pdf (or part of it)_
+
+<pre>
+funding-agency-iri, funding-agency-name, funding-agency-acronym
+&lt;http://ceur-ws.org/funding-agency/center-for-service-innovation&gt;, &quot;Center for Service Innovation&quot;, &quot;CSI&quot;
+</pre>
+
+
+**Query Q7.17:** _Identify the funding agencies that supported the research presented in the paper http://ceur-ws.org/Vol-1500/paper1.pdf (or part of it)_
+
+<pre>
+funding-agency-iri, funding-agency-name, funding-agency-acronym
+&lt;http://ceur-ws.org/funding-agency/nserc&gt;, , &quot;NSERC&quot;
+</pre>
 
 
 		
@@ -437,3 +462,11 @@ project-iri, project-name
 ### Examples in TD
 
 Some examples of output are shown below, others can be found in the training dataset files.
+
+
+**Query Q8.3:** _Identify the EU project(s) that supported the research presented in the paper http://ceur-ws.org/Vol-1518/paper3.pdf (or part of it)_
+
+<pre>
+project-iri, project-name
+&lt;http://ceur-ws.org/project/open-discovery-space&gt;, &quot;Open Discovery Space&quot;
+</pre>
