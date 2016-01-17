@@ -8,6 +8,6 @@
 
 [[Task 1 Queries|SemPub16_QueriesTask1]]
 
-[[Task 2 Queries|SemPub16_QueriesTask1]]
+[[Task 2 Queries|SemPub16_QueriesTask2]]
 
-[[Task 3 Queries|SemPub16_QueriesTask1]]
+[[Task 3 Queries|SemPub16_QueriesTask3]]
