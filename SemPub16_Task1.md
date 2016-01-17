@@ -166,6 +166,26 @@ CEUR-WS.org index page and several proceedings volumes.  Individual description 
 List of URLs for one-time download:
 
     http://ceur-ws.org/
+    http://ceur-ws.org/Vol-1541/ 
+    http://ceur-ws.org/Vol-1540/ 
+    http://ceur-ws.org/Vol-1534/
+    http://ceur-ws.org/Vol-1533/
+    http://ceur-ws.org/Vol-1521/
+    http://ceur-ws.org/Vol-1515/
+    http://ceur-ws.org/Vol-1512/
+    http://ceur-ws.org/Vol-1511/
+    http://ceur-ws.org/Vol-1510/
+    http://ceur-ws.org/Vol-1507/
+    http://ceur-ws.org/Vol-1503/
+    http://ceur-ws.org/Vol-1501/
+    http://ceur-ws.org/Vol-1500/ 
+    http://ceur-ws.org/Vol-1499/
+    http://ceur-ws.org/Vol-1489/
+    http://ceur-ws.org/Vol-1481/
+    http://ceur-ws.org/Vol-1409/
+    http://ceur-ws.org/Vol-1407/
+    http://ceur-ws.org/Vol-1400/
+    http://ceur-ws.org/Vol-1395/
     http://ceur-ws.org/Vol-1317/
     http://ceur-ws.org/Vol-1186/
     http://ceur-ws.org/Vol-1128/
