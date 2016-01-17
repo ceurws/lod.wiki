@@ -190,25 +190,22 @@ material-url
 
 This year we would like to go deeper into the content of the papers. As first approximation, participants are required to extract the titles of the first-level sections of each paper. Though nested levels would be equally interesting, we limit the analisys to the main level only.
 		
-Titles can be in lowercase or uppercase (they will be normalized during the evaluation).
+Section titles can be in lowercase or uppercase (they will be normalized during the evaluation).
 		
 Participants are also required to identify the number of each section, **even if the sections are not numbered in the original PDF source**. 
 		
-The numbering has to start from 1. The representation has to use arabic numerals, even if the original paper used roman numerlas or letters.
+The numbering has to start from 1. The representation has to use arabic numerals, even if the original paper used roman numerals or letters.
 		
 **Important.** The following rules apply to special sections:
-* Abstracts must NOT be included in the output, unless the paper is abstract-only.
-* The Reference sections must be included in the output. For uniformity, they must be numbered even if they were not numbered in the original PDF source
+* Abstracts must NOT be included in the output, unless the paper is abstract-only; in that case, the output has to indicate one section titles 'Abstract' and numbered '1'
+* The Reference section must be included in the output. For uniformity, it must be numbered even if it was not numbered in the original PDF source
 * Acknowledgements sections must be identified as separate sections
-** for uniformity, these must be numbered even if they were not numbered in the original PDF source
-** acknowledgements must be considered as separate sections even if they are just formatted as special paragraphs at the end of the paper; instead, if acknowledgments are in a footnote or in the main text of the paper they are not relevant for the purposes of this task.
+   * for uniformity, these must be numbered even if they were not numbered in the original PDF source
+   * acknowledgements must be considered as separate sections even if the acknowledgement are just formatted as special paragraphs at the end of the paper; instead, if acknowledgments are in a footnote or in the main text of the paper they are not relevant for the purposes of this task.
 
 	
 During the evaluation process, section titles will be normalized in lowercase and spaces and punctuations will be stripped.
 
-Further notes:
-* 
-				
 		
 **Expected output format (CSV):**
 <pre>
@@ -243,6 +240,23 @@ section-iri, section-number, section-title
 <pre>
 section-iri, section-number, section-title
 &lt;http://ceur-ws.org/section/vol-1521-paper1_sec1&gt;, &quot;1&quot;^^xsd:integer, &quot;Abstract&quot;
+</pre>
+
+
+**Query Q4.44:** _Identify the first-level sections of the paper http://ceur-ws.org/Vol-1320/paper_22.pdf_
+
+<pre>
+section-iri, section-number, section-title
+&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec1&gt;, &quot;1&quot;^^xsd:integer, &quot;Introduction&quot;
+&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec2&gt;, &quot;2&quot;^^xsd:integer, &quot;Backgrounds&quot;
+&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec3&gt;, &quot;3&quot;^^xsd:integer, &quot;Material and Methods&quot;
+&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec4&gt;, &quot;4&quot;^^xsd:integer, &quot;Results&quot;
+&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec5&gt;, &quot;5&quot;^^xsd:integer, &quot;Discussion&quot;
+&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec6&gt;, &quot;6&quot;^^xsd:integer, &quot;Conclusion&quot;
+&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec7&gt;, &quot;7&quot;^^xsd:integer, &quot;Authors&rsquo; contributions&quot;
+&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec8&gt;, &quot;8&quot;^^xsd:integer, &quot;Acknowledgements&quot;
+&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec9&gt;, &quot;9&quot;^^xsd:integer, &quot;Conflict of Interest&quot;
+&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec10&gt;, &quot;10&quot;^^xsd:integer, &quot;References&quot;
 </pre>
 
 
