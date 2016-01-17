@@ -28,6 +28,41 @@ CEUR-iri
 [...]
 </pre>
 
+### Example
+
+Same URIs for Ruben Verborgh within CEUR-WS dataset of Task 1
+
+<pre>
+CEUR-iri
+&lt;http://ceur-ws.org/Vol-1488/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-1486/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-1481/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-1472/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-1359/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-1435/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-1362/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-1361/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-1282/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-1280/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-1279/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-1272/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-1268/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-1184/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-1165/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-1056/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-1045/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-1035/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-1034/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-997/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-996/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-914/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-904/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-779/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-700/#RubeniVerborgh&gt;
+&lt;http://ceur-ws.org/Vol-667/#RubeniVerborgh&gt;
+
+</pre>
+
 ## Query Q3.2: Same conference - Multiple URIs
 **Query:** 
 _Identify and interlink same entities 
