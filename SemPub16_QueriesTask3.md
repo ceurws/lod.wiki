@@ -11,3 +11,11 @@ The query result output must conform with the rules described on this page.
 The evaluation will be performed automatically by comparing this output (on the evaluation dataset) with the expected results.
 
 * **The order of output records does not matter**.
+
+# Queries
+
+## Query Q3.1: Same people in the dataset of CEUR-WS Task 1
+**Query:** 
+_Identify and interlink same entities 
+that represent the same editor or author
+but appear with different URIs within the CEUR dataset_
