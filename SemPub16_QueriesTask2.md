@@ -2,7 +2,7 @@
 		
 # Queries for [[Task 2|SemPub16_Task2]] of the [[Semantic Publishing Challenge|SemPub2016]]
 
-More details and explanations will be gradually added to this page. Participants are invited to use the mailing list (https://groups.google.com/forum/#!forum/sempub-challenge) to comment, to ask questions, and to get in touch with chairs and other participants.
+More details and explanations will be gradually added to this page. Participants are invited to use the mailing list (https://groups.google.com/forum/#!forum/sempub2016) to comment, to ask questions, and to get in touch with chairs and other participants.
 
 # General information and rules
 
@@ -58,7 +58,7 @@ Participants are also asked to extract the fullname of each author, without any 
 During the evaluation process, these values will be normalized in lowercase and spaces and punctuations will be stripped.
 
 Further notes:
-* If the affiliation is composed of multiple parts (for instance, it indicates a Department of a University) ALL these parts must be included in the same affiliation. 
+* If the affiliation is composed of multiple parts (for instance, it indicates a Department of a University) all these parts must be included in the same affiliation. 
 * If the affiliation is described in multiple lines, all these lines must be included apart from data about the location (according to the general rule above). Multiple lines can be collapsed in a single one, since newlines and punctuations will be stripped during the evaluation.	
 * In case of multiple affiliations for the same author, the query must return one line for each affiliation.
 * In case of multiple authors with the same affiliation, the query must return one line for each author.
@@ -75,18 +75,28 @@ affiliation-iri, affiliation-fullname, author-iri, author-fullname
 ### Examples in TD
 
 Some examples of output are shown below, others can be found in the training dataset file.
+
+
+**Query Q1.1:** _Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1518/paper1.pdf_
+
 <pre>
 affiliation-iri, affiliation-fullname, author-iri, author-fullname
 &lt;http://ceur-ws.org/affiliation/escuela-superior-politecnica-del-litoral&gt;, &quot;Escuela Superior Polit&eacute;cnica del Litoral&quot;, &lt;http://ceur-ws.org/author/xavier-ochoa&gt;, &quot;Xavier Ochoa&quot;
-
 </pre>
+
+
 ## Query Q2.2: Countries in affiliations
 **Query:** _Identify the countries of the affiliations of the authors in the paper X_
 
 Participants are required to extract data about affiliations and to identify the country where each research institution is located.
 
-The analysis is restricted to countries explicitly mentioned in the affiliation. During the evaluation process, queries that do not meet this requirement will not be used.
-
+During the evaluation process, the name of the countries will be normalized in lowercase. 
+		
+Further notes:
+* the country names must be in English
+* if the country is not explicitely mentioned in the affiliation, it should be derived from external sources
+* the article 'the' in the country name is not relevant (for instance, 'The Netherlands' is considered equal to 'Netherlands')
+* some acronyms are normalized: for instance 'UK', 'U.K.' and 'United Kingdom' are considered equivalent; 'USA', 'U.S.A.' are equivalent to 'United Stated of America'	
 
 **Expected output format (CSV):**
 <pre>
@@ -97,17 +107,52 @@ country-iri, country-fullname
 </pre>
 
 
-### Example in TD
+### Examples in TD
 
--- TODO --
+Some examples of output are shown below, others can be found in the training dataset file.
+
+
+**Query Q2.3:** _Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1518/paper3.pdf_
+
+<pre>
+country-iri, country-fullname
+&lt;http://ceur-ws.org/country/germany&gt;, &quot;Germany&quot;
+&lt;http://ceur-ws.org/country/the-netherlands&gt;, &quot;The Netherlands&quot;
+</pre>
+
+
+**Query Q2.17:** _Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1500/paper1.pdf_
+
+<pre>
+country-iri, country-fullname
+&lt;http://ceur-ws.org/country/canada&gt;, &quot;Canada&quot;
+</pre>
+
+
+**Query Q2.20:** _Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1500/paper4.pdf_
+
+<pre>
+country-iri, country-fullname
+&lt;http://ceur-ws.org/country/canada&gt;, &quot;Canada&quot;
+&lt;http://ceur-ws.org/country/united-kingdom&gt;, &quot;United Kingdom&quot;
+</pre>
 
 
 
 ## Query Q2.3: Supplementary material
 **Query:** _Identify the supplementary material(s) for the paper X_
 
--- TODO --
-
+Some scientific papers are equipped with supplementary material, that integrates the content of the paper. This material is linked in the fulltext of the paper (or in footnotes or in appendices) and includes: experimental data, more detailed report on evaluation, experimental datasets, further documentation and prototypes source code.
+		
+Participants are required to identify these links in the paper and to extract the URL to access the supplementary material.
+		
+The following data are not required to be extracted and included in the output:
+* technical reports and extended versions of the papers
+* external datasets which are mentioned in a paper but exist independenly from that paper. Datasets should be only considered if they are explicitly mentioned as supplementary material
+* existing software, libraries, APIs and technologies used to develop a system
+		
+For the sake of simplicify, the web site of the system (or model, ontology, prototype, etc.) presented in a paper is considered as supplementary material for the purposes of this task.
+		
 
 **Expected output format (CSV):**
 <pre>
@@ -117,11 +162,36 @@ material-url
 [...]
 </pre>
 
-### Example in TD
+### Examples in TD
 
--- TODO --
+Some examples of output are shown below, others can be found in the training dataset file.
 
 
+**Query 3.14:** _Identify the supplementary material(s) for the paper http://ceur-ws.org/Vol-1521/paper5.pdf_
+
+Warning: file_get_contents(../csv/3.14.csv): failed to open stream: No such file or directory in /Users/Angelo/Documents/Conferences & Workshops/ESWC16 SemPubChallenge/scripts/go-wiki.php on line 14
+
+<pre>
+</pre>
+
+
+**Query 3.15:** _Identify the supplementary material(s) for the paper http://ceur-ws.org/Vol-1521/paper6.pdf_
+
+Warning: file_get_contents(../csv/3.15.csv): failed to open stream: No such file or directory in /Users/Angelo/Documents/Conferences & Workshops/ESWC16 SemPubChallenge/scripts/go-wiki.php on line 14
+
+<pre>
+</pre>
+
+
+**Query 3.26:** _Identify the supplementary material(s) for the paper https://trac.cs.upb.de/mechatronicuml/wiki/PaperModevva2015_
+
+Warning: file_get_contents(../csv/3.26.csv): failed to open stream: No such file or directory in /Users/Angelo/Documents/Conferences & Workshops/ESWC16 SemPubChallenge/scripts/go-wiki.php on line 14
+
+<pre>
+</pre>
+
+
+		
 ## Query Q2.4: Sections
 **Query:** _Identify the titles of the first-level sections of the paper X._
 
@@ -227,4 +297,3 @@ project-iri, project-name
 ### Example in TD
 
 -- TODO --
-
