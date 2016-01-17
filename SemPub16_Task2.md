@@ -23,16 +23,105 @@ Datasets can be downloaded here:
 
 PDF papers available in CEUR-WS.org.  Individual description given here; list of URLs for convenient one-time download below.
 
--- TODO --
+* http://ceur-ws.org/Vol-1518/paper1.pdf
+* http://ceur-ws.org/Vol-1518/paper2.pdf
+* http://ceur-ws.org/Vol-1518/paper3.pdf
+* http://ceur-ws.org/Vol-1518/paper4.pdf
+* http://ceur-ws.org/Vol-1518/paper5.pdf
+* http://ceur-ws.org/Vol-1518/paper6.pdf
+* http://ceur-ws.org/Vol-1518/paper7.pdf
+* http://ceur-ws.org/Vol-1518/paper8.pdf
+* http://ceur-ws.org/Vol-1518/paper9.pdf
+* http://ceur-ws.org/Vol-1521/paper1.pdf
+* http://ceur-ws.org/Vol-1521/paper2.pdf
+* http://ceur-ws.org/Vol-1521/paper3.pdf
+* http://ceur-ws.org/Vol-1521/paper4.pdf
+* http://ceur-ws.org/Vol-1521/paper5.pdf
+* http://ceur-ws.org/Vol-1521/paper6.pdf
+* http://ceur-ws.org/Vol-1521/paper7.pdf
+* http://ceur-ws.org/Vol-1500/paper1.pdf
+* http://ceur-ws.org/Vol-1500/paper2.pdf
+* http://ceur-ws.org/Vol-1500/paper3.pdf
+* http://ceur-ws.org/Vol-1500/paper4.pdf
+* http://ceur-ws.org/Vol-1500/paper6.pdf
+* http://ceur-ws.org/Vol-1319/morse14_paper_07.pdf
+* http://ceur-ws.org/Vol-1317/om2014_Tpaper1.pdf
+* http://ceur-ws.org/Vol-1514/paper1.pdf
+* http://ceur-ws.org/Vol-1514/paper2.pdf
+* http://ceur-ws.org/Vol-1514/paper3.pdf
+* http://ceur-ws.org/Vol-1514/paper4.pdf
+* http://ceur-ws.org/Vol-1514/paper5.pdf
+* http://ceur-ws.org/Vol-1514/paper6.pdf
+* http://ceur-ws.org/Vol-1405/paper06.pdf
+* http://ceur-ws.org/Vol-1303/paper_3.pdf
+* http://ceur-ws.org/Vol-1001/paper2.pdf
+* http://ceur-ws.org/Vol-1006/paper5.pdf
+* http://ceur-ws.org/Vol-1504/uai2015aci_paper3.pdf
+* http://ceur-ws.org/Vol-1504/uai2015aci_abstract1.pdf
+* http://ceur-ws.org/Vol-1531/paper1.pdf
+* http://ceur-ws.org/Vol-1309/paper2.pdf
+* http://ceur-ws.org/Vol-1309/paper3.pdf
+* http://ceur-ws.org/Vol-1313/paper_8.pdf
+* http://ceur-ws.org/Vol-1315/paper9.pdf
+* http://ceur-ws.org/Vol-1315/paper13.pdf
+* http://ceur-ws.org/Vol-1320/paper_7.pdf
+* http://ceur-ws.org/Vol-1320/paper_12.pdf
+* http://ceur-ws.org/Vol-1320/paper_22.pdf
+* http://ceur-ws.org/Vol-1320/paper_31.pdf
 
 List of URLs for one-time download:
 
--- TODO --
+	http://ceur-ws.org/Vol-1518/paper1.pdf
+	http://ceur-ws.org/Vol-1518/paper2.pdf
+	http://ceur-ws.org/Vol-1518/paper3.pdf
+	http://ceur-ws.org/Vol-1518/paper4.pdf
+	http://ceur-ws.org/Vol-1518/paper5.pdf
+	http://ceur-ws.org/Vol-1518/paper6.pdf
+	http://ceur-ws.org/Vol-1518/paper7.pdf
+	http://ceur-ws.org/Vol-1518/paper8.pdf
+	http://ceur-ws.org/Vol-1518/paper9.pdf
+	http://ceur-ws.org/Vol-1521/paper1.pdf
+	http://ceur-ws.org/Vol-1521/paper2.pdf
+	http://ceur-ws.org/Vol-1521/paper3.pdf
+	http://ceur-ws.org/Vol-1521/paper4.pdf
+	http://ceur-ws.org/Vol-1521/paper5.pdf
+	http://ceur-ws.org/Vol-1521/paper6.pdf
+	http://ceur-ws.org/Vol-1521/paper7.pdf
+	http://ceur-ws.org/Vol-1500/paper1.pdf
+	http://ceur-ws.org/Vol-1500/paper2.pdf
+	http://ceur-ws.org/Vol-1500/paper3.pdf
+	http://ceur-ws.org/Vol-1500/paper4.pdf
+	http://ceur-ws.org/Vol-1500/paper6.pdf
+	http://ceur-ws.org/Vol-1319/morse14_paper_07.pdf
+	http://ceur-ws.org/Vol-1317/om2014_Tpaper1.pdf
+	http://ceur-ws.org/Vol-1514/paper1.pdf
+	http://ceur-ws.org/Vol-1514/paper2.pdf
+	http://ceur-ws.org/Vol-1514/paper3.pdf
+	http://ceur-ws.org/Vol-1514/paper4.pdf
+	http://ceur-ws.org/Vol-1514/paper5.pdf
+	http://ceur-ws.org/Vol-1514/paper6.pdf
+	http://ceur-ws.org/Vol-1405/paper06.pdf
+	http://ceur-ws.org/Vol-1303/paper_3.pdf
+	http://ceur-ws.org/Vol-1001/paper2.pdf
+	http://ceur-ws.org/Vol-1006/paper5.pdf
+	http://ceur-ws.org/Vol-1504/uai2015aci_paper3.pdf
+	http://ceur-ws.org/Vol-1504/uai2015aci_abstract1.pdf
+	http://ceur-ws.org/Vol-1531/paper1.pdf
+	http://ceur-ws.org/Vol-1309/paper2.pdf
+	http://ceur-ws.org/Vol-1309/paper3.pdf
+	http://ceur-ws.org/Vol-1313/paper_8.pdf
+	http://ceur-ws.org/Vol-1315/paper9.pdf
+	http://ceur-ws.org/Vol-1315/paper13.pdf
+	http://ceur-ws.org/Vol-1320/paper_7.pdf
+	http://ceur-ws.org/Vol-1320/paper_12.pdf
+	http://ceur-ws.org/Vol-1320/paper_22.pdf
+	http://ceur-ws.org/Vol-1320/paper_31.pdf
    
 ### Expected output on TD2
-
 	
-The --TODO-- ZIP file contains the expected output of all queries on all papers in the training dataset. 
+The following ZIP file contains the expected output of all queries on all papers in the training dataset: 
+
+--TODO--
 
 The archive contains the full list of queries (in `QUERIES-LIST.csv`) and the output of each of them in a separate .csv file.
 
