@@ -29,6 +29,20 @@ List of URLs for one-time download:
 
 -- TODO --
    
+### Expected output on Training Dataset
+
+	
+The --TODO-- ZIP file contains the expected output of all queries on all papers in the training dataset. 
+
+The archive contains the full list of queries (in `QUERIES-LIST.csv`) and the output of each of them in a separate .csv file.
+
+For each query there is an entry in `QUERIES-LIST.csv` indicating the identifier of the query and the natural language description. The output of that query is contained in the corresponding .csv file, as shown below:
+
+| QueryID | Natural language description                                                                 | CSV output file|
+|---------|----------------------------------------------------------------------------------------------|----------|
+| Q1.1    | Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1518/paper1.pdf | Q1.1.csv |
+
+
 ### Evalation dataset ED2
 
 The dataset ED2 will be releases a few days before the deadline.
