@@ -275,7 +275,7 @@ Tables must be represented as resources in the produced dataset identified by th
 			
 Participants are also required to identify the number of each table.
 
-**Important.** Caption labels, such as 'Fig.', 'Figure', 'Image' and so on, must not be included in the number (which is an integer value).
+**Important.** Caption labels, such as 'Table', 'Tab.', etc., must not be included in the number (which is an integer value).
 		 
 The numbering has to start from 1. The representation has to use arabic numerals, even if the original paper used roman numerals or letters.
 		
@@ -305,27 +305,16 @@ table-iri, table-number, table-caption
 </pre>
 
 
-**Query :** __
-
-Warning: file_get_contents(../csv/.csv): failed to open stream: No such file or directory in /Users/Angelo/Documents/Conferences & Workshops/ESWC16 SemPubChallenge/scripts/go-wiki.php on line 14
+**Query Q5.11:** _Identify the captions of the tables in the paper http://ceur-ws.org/Vol-1521/paper2.pdf_
 
 <pre>
-</pre>
-
-
-**Query :** __
-
-Warning: file_get_contents(../csv/.csv): failed to open stream: No such file or directory in /Users/Angelo/Documents/Conferences & Workshops/ESWC16 SemPubChallenge/scripts/go-wiki.php on line 14
-
-<pre>
-</pre>
-
-
-**Query :** __
-
-Warning: file_get_contents(../csv/.csv): failed to open stream: No such file or directory in /Users/Angelo/Documents/Conferences & Workshops/ESWC16 SemPubChallenge/scripts/go-wiki.php on line 14
-
-<pre>
+table-iri, table-number, table-caption
+&lt;http://ceur-ws.org/table/vol-1521-paper2_tab1&gt;, &quot;1&quot;^^xsd:integer, &quot;Number Of Named Entities Per Each Type In NER Data Sets&quot;
+&lt;http://ceur-ws.org/table/vol-1521-paper2_tab2&gt;, &quot;2&quot;^^xsd:integer, &quot;CoNLL F1 Scores on Turkish Formal Data Sets&quot;
+&lt;http://ceur-ws.org/table/vol-1521-paper2_tab3&gt;, &quot;3&quot;^^xsd:integer, &quot;Results on Turkish Informal Data Sets&quot;
+&lt;http://ceur-ws.org/table/vol-1521-paper2_tab4&gt;, &quot;4&quot;^^xsd:integer, &quot;Results on the MSM 2013 Data Set, ConLL F1 scores&quot;
+&lt;http://ceur-ws.org/table/vol-1521-paper2_tab5&gt;, &quot;5&quot;^^xsd:integer, &quot;Results on the Ritter Data Set, ConLL F1 scores&quot;
+&lt;http://ceur-ws.org/table/vol-1521-paper2_tab6&gt;, &quot;6&quot;^^xsd:integer, &quot;Top-5 Neighbours wrt Turkish Word Embeddings&quot;
 </pre>
 
 
