@@ -212,6 +212,23 @@ _Identify and interlink same entities
 that represent the same person
 but appear with different URIs within the CEUR dataset of Task 1 and DBLP dataset_
 
+### Example
+Interlink all URIs assigned to _Anastasia Dimou_ in CEUR dataset of Task 1 with the URI for the same entity in DBLP dataset.
+
+<pre>
+&lt;http://ceur-ws.org/Vol-717/#AnastasiaiDimou&gt;,&lt;http://dblp.l3s.de/d2r/resource/authors/Anastasia_Dimou&gt;
+&lt;http://ceur-ws.org/Vol-840/#AnastasiaiDimou&gt;,&lt;http://dblp.l3s.de/d2r/resource/authors/Anastasia_Dimou&gt;
+&lt;http://ceur-ws.org/Vol-1035/#AnastasiaiDimou&gt;,&lt;http://dblp.l3s.de/d2r/resource/authors/Anastasia_Dimou&gt;
+&lt;http://ceur-ws.org/Vol-1184/#AnastasiaiDimou&gt;,&lt;http://dblp.l3s.de/d2r/resource/authors/Anastasia_Dimou&gt;
+&lt;http://ceur-ws.org/Vol-1254/#AnastasiaiDimou&gt;,&lt;http://dblp.l3s.de/d2r/resource/authors/Anastasia_Dimou&gt;
+&lt;http://ceur-ws.org/Vol-1262/#AnastasiaiDimou&gt;,&lt;http://dblp.l3s.de/d2r/resource/authors/Anastasia_Dimou&gt;
+&lt;http://ceur-ws.org/Vol-1279/#AnastasiaiDimou&gt;,&lt;http://dblp.l3s.de/d2r/resource/authors/Anastasia_Dimou&gt;
+&lt;http://ceur-ws.org/Vol-1280/#AnastasiaiDimou&gt;,&lt;http://dblp.l3s.de/d2r/resource/authors/Anastasia_Dimou&gt;
+&lt;http://ceur-ws.org/Vol-1435/#AnastasiaiDimou&gt;,&lt;http://dblp.l3s.de/d2r/resource/authors/Anastasia_Dimou&gt;
+&lt;http://ceur-ws.org/Vol-1472/#AnastasiaiDimou&gt;,&lt;http://dblp.l3s.de/d2r/resource/authors/Anastasia_Dimou&gt;
+&lt;http://ceur-ws.org/Vol-1486/#AnastasiaiDimou&gt;,&lt;http://dblp.l3s.de/d2r/resource/authors/Anastasia_Dimou&gt;
+</pre>
+
 **Expected output format (CSV):**
 <pre>
 CEUR-iri,DBLP-iri
