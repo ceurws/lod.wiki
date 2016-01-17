@@ -25,3 +25,15 @@ but appear with different URIs within the CEUR dataset of Task 1_
 _Identify and interlink same entities 
 that represent the same conference
 but appear with different URIs within the CEUR dataset of Task 1_
+
+## Query Q3.3: Same citations in the dataset of CEUR-WS Task 2
+**Query:** 
+_Identify and interlink same entities 
+that represent the same cited paper
+but appear with different URIs within the CEUR dataset of Task 2_
+
+## Query Q3.4: Same people in the dataset of CEUR-WS Task 1 and Task 2
+**Query:** 
+_Identify and interlink same entities 
+that represent the same editor and/or author
+but appear with different URIs within the CEUR dataset of Task 1 and Task 2_
