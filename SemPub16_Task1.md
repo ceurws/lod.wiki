@@ -1,6 +1,6 @@
 # Task 1
 
-… of the [[Semantic Publishing Challenge 2015|SemPub2015]].
+… of the [[Semantic Publishing Challenge 2016|SemPub2016]].
 
 ## Motivation
 
@@ -35,7 +35,7 @@ The input datasets consist of:
 
 For technical reasons, the HTML is restricted to the US-ASCII character set.  All other characters are encoded as HTML entities, e.g. `&amp;eacute;` for é.  The latter, i.e. the native Unicode form, should be used in the extracted RDF.
 
-To support the evolution of extraction tools, the 2015 training dataset is largely the same as the union of the 2014 training dataset plus evaluation dataset, with a few additions.  PDF full texts are no longer part of the dataset for Task 1, as now [[Task 2|SemPub15_Task2]] deals exclusively with information extraction from PDFs.
+To support the evolution of extraction tools, the 2016 training dataset is largely the same as the union of the 2015 training dataset plus evaluation dataset, with a few additions.  PDF full texts are no longer part of the dataset for Task 1, as now [[Task 2|SemPub16_Task2]] deals exclusively with information extraction from PDFs.
 
 Datasets can be downloaded here:
 
