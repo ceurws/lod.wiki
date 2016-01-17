@@ -6,6 +6,8 @@
 
 [[Task3|SemPub16_Task3]]
 
+[[General Rules | SemPub16_GeneralRules]]
+
 [[Task 1 Queries|SemPub16_QueriesTask1]]
 
 [[Task 2 Queries|SemPub16_QueriesTask2]]
