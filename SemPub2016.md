@@ -110,17 +110,6 @@ https://groups.google.com/forum/#!forum/sempub-challenge in order to be kept up 
 latest news related to the challenge.
 
 ### Important dates
-* January 15, 2016: Publication of the full description of tasks, rules and queries; publication of
-the training dataset
-* January 29, 2016: Deadline for making remarks to the training dataset
-* January 31, 2016: Publication of the final training dataset
-* March 11, 2016: Paper submission
-* April 8, 2016: Notification and invitation to submit task results; publication of the evaluation tool
-* April 13, 2016: Publication of the evaluation dataset details
-* April 15, 2016: Results submission
-* April 24, 2016: Full paper camera-ready
-* May 29 June 2: Challenge days
-
 * January 18, 2016: Publication of the full description of tasks, rules and queries; publication of the training dataset
 * February 15, 2016: Publication of the evaluation tool			
 * March 31, 2016: Deadline for making remarks to the training dataset and the evaluation tool
