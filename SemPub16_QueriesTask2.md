@@ -55,7 +55,7 @@ The correct identification of the affiliations is tricky and would require to mo
 		
 Participants are also asked to extract the fullname of each author, without any further processing: author names must be extracted as they appear in the header. No normalizion on middlenames and initials is required.
 
-During the evaluation process, these values will be normalized in lowercase and spaces and punctuations will be stripped.
+During the evaluation process, these values will be normalized in lowercase; spaces, punctuations and special characters will be stripped.
 
 Further notes:
 * If the affiliation is composed of multiple parts (for instance, it indicates a Department of a University) all these parts must be included in the same affiliation. 
@@ -189,8 +189,10 @@ material-url
 **Query:** _Identify the titles of the first-level sections of the paper X._
 
 This year we would like to go deeper into the content of the papers. As first approximation, participants are required to extract the titles of the first-level sections of each paper. Though nested levels would be equally interesting, we limit the analysis to the main level only.
+
+Sections must be represented as resources in the produced dataset identified by the <tt>section-iri</tt> value.
 		
-Section titles can be in lowercase or uppercase (they will be normalized during the evaluation).
+Section titles can be in lowercase or uppercase (they will be normalized during the evaluation).		
 		
 Participants are also required to identify the number of each section, **even if the sections are not numbered in the original PDF source**. 
 		
@@ -204,8 +206,8 @@ The numbering has to start from 1. The representation has to use arabic numerals
    * acknowledgements must be considered as separate sections even if they are just formatted as special paragraphs at the end of the paper; instead, if the acknowledgments are in a footnote or in the main text of the paper they are not relevant for the purposes of this task.
 
 	
-During the evaluation process, section titles will be normalized in lowercase and spaces and punctuations will be stripped.
-
+During the evaluation process, section titles will be normalized in lowercase; spaces, punctuations and special characters will be stripped.
+		
 		
 **Expected output format (CSV):**
 <pre>
@@ -263,9 +265,22 @@ section-iri, section-number, section-title
 		
 ## Query Q2.5: Tables
 **Query:** _Identify the captions of the tables in the paper X_
+	
+Participants are also required to extract information about other structural components, among which tables.
 
--- TODO -- 
+In particular, they are asked to extract the captions of the tables in each paper. These captions can be in lowercase or uppercase (they will be normalized during the evaluation).
 
+Tables must be represented as resources in the produced dataset identified by the <tt>table-iri</tt> value.
+			
+Participants are also required to identify the number of each table.
+
+**Important.** Caption labels, such as 'Fig.', 'Figure', 'Image' and so on, must not be included.
+		 
+The numbering has to start from 1. The representation has to use arabic numerals, even if the original paper used roman numerals or letters.
+		
+During the evaluation process, captions will be normalized in lowercase; spaces, punctuations and special characters will be stripped.
+
+		
 **Expected output format (CSV):**
 <pre>
 table-iri, table-number, table-caption
@@ -274,12 +289,13 @@ table-iri, table-number, table-caption
 [...]
 </pre>
 
-### Example in TD
 
--- TODO --
+### Examples in TD
+
+Some examples of output are shown below, others can be found in the training dataset files.
 
 
-
+		
 ## Query Q2.6: Figures
 **Query:** _Identify the captions of the figures in the paper X_
 
@@ -293,9 +309,12 @@ figure-iri, figure-number, figure-caption
 [...]
 </pre>
 
-### Example in TD
 
--- TODO --
+### Examples in TD
+
+Some examples of output are shown below, others can be found in the training dataset files.
+
+
 
 
 ## Query Q2.7: Funding agencies
@@ -322,11 +341,10 @@ funding-agency-iri, funding-agency-name, funding-agency-acronym
 
 ### Examples in TD
 
--- TODO --
+Some examples of output are shown below, others can be found in the training dataset files.
 
 
-
-
+		
 ## Query Q2.8: EU projects
 
 **Query:** _Identify the EU project(s) that supported the research presented in the paper X (or part of it)._
@@ -346,6 +364,6 @@ project-iri, project-name
 </pre>
 
 
-### Example in TD
+### Examples in TD
 
--- TODO --
+Some examples of output are shown below, others can be found in the training dataset files.
