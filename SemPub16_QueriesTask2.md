@@ -2,7 +2,7 @@
 		
 # Queries for [[Task 2|SemPub16_Task2]] of the [[Semantic Publishing Challenge|SemPub2016]]
 
-More details and explanations will be gradually added to this page. Participants are invited to use the mailing list (https://groups.google.com/forum/#!forum/sempub2016) to comment, to ask questions, and to get in touch with chairs and other participants.
+More details and explanations will be gradually added to this page. Participants are invited to use the mailing list (https://groups.google.com/forum/#!forum/sempub-challenge) to comment, to ask questions, and to get in touch with chairs and other participants.
 
 # General information and rules
 
@@ -74,7 +74,7 @@ affiliation-iri, affiliation-fullname, author-iri, author-fullname
 
 ### Examples in TD
 
-Some examples of output are shown below, others can be found in the training dataset file.
+Some examples of output are shown below, others can be found in the training dataset files.
 
 
 **Query Q1.1:** _Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1518/paper1.pdf_
@@ -109,7 +109,7 @@ country-iri, country-fullname
 
 ### Examples in TD
 
-Some examples of output are shown below, others can be found in the training dataset file.
+Some examples of output are shown below, others can be found in the training dataset files.
 
 
 **Query Q2.3:** _Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1518/paper3.pdf_
@@ -164,7 +164,7 @@ material-url
 
 ### Examples in TD
 
-Some examples of output are shown below, others can be found in the training dataset file.
+Some examples of output are shown below, others can be found in the training dataset files.
 
 
 **Query Q3.15:** _Identify the supplementary material(s) for the paper http://ceur-ws.org/Vol-1521/paper6.pdf_
@@ -188,6 +188,28 @@ material-url
 ## Query Q2.4: Sections
 **Query:** _Identify the titles of the first-level sections of the paper X._
 
+This year we would like to go deeper into the content of the papers. As first approximation, participants are required to extract the titles of the first-level sections of each paper. Though nested levels would be equally interesting, we limit the analisys to the main level only.
+		
+Titles can be in lowercase or uppercase (they will be normalized during the evaluation).
+		
+Participants are also required to identify the number of each section, **even if the sections are not numbered in the original PDF source**. 
+		
+The numbering has to start from 1. The representation has to use arabic numerals, even if the original paper used roman numerlas or letters.
+		
+**Important.** The following rules apply to special sections:
+* Abstracts must NOT be included in the output, unless the paper is abstract-only.
+* The Reference sections must be included in the output. For uniformity, they must be numbered even if they were not numbered in the original PDF source
+* Acknowledgements sections must be identified as separate sections
+** for uniformity, these must be numbered even if they were not numbered in the original PDF source
+** acknowledgements must be considered as separate sections even if they are just formatted as special paragraphs at the end of the paper; instead, if acknowledgments are in a footnote or in the main text of the paper they are not relevant for the purposes of this task.
+
+	
+During the evaluation process, section titles will be normalized in lowercase and spaces and punctuations will be stripped.
+
+Further notes:
+* 
+				
+		
 **Expected output format (CSV):**
 <pre>
 section-iri, section-number, section-title
@@ -197,11 +219,34 @@ section-iri, section-number, section-title
 </pre>
 
 
-### Example in TD
+### Examples in TD
 
--- TODO --
+Some examples of output are shown below, others can be found in the training dataset files.
 
 
+**Query Q4.1:** _Identify the first-level sections of the paper http://ceur-ws.org/Vol-1518/paper1.pdf_
+
+<pre>
+section-iri, section-number, section-title
+&lt;http://ceur-ws.org/section/vol-1518-paper1_sec1&gt;, &quot;1&quot;^^xsd:integer, &quot;INTRODUCTION&quot;
+&lt;http://ceur-ws.org/section/vol-1518-paper1_sec2&gt;, &quot;2&quot;^^xsd:integer, &quot;PREDICTING ACADEMIC RISK&quot;
+&lt;http://ceur-ws.org/section/vol-1518-paper1_sec3&gt;, &quot;3&quot;^^xsd:integer, &quot;VISUALIZING UNCERTAINTY&quot;
+&lt;http://ceur-ws.org/section/vol-1518-paper1_sec4&gt;, &quot;4&quot;^^xsd:integer, &quot;CASE-STUDY: RISK TO FAIL&quot;
+&lt;http://ceur-ws.org/section/vol-1518-paper1_sec5&gt;, &quot;5&quot;^^xsd:integer, &quot;CONCLUSIONS AND FURTHER WORK&quot;
+&lt;http://ceur-ws.org/section/vol-1518-paper1_sec6&gt;, &quot;6&quot;^^xsd:integer, &quot;ACKNOWLEDGMENTS&quot;
+&lt;http://ceur-ws.org/section/vol-1518-paper1_sec7&gt;, &quot;7&quot;^^xsd:integer, &quot;REFERENCES&quot;
+</pre>
+
+
+**Query Q4.10:** _Identify the first-level sections of the paper http://ceur-ws.org/Vol-1521/paper1.pdf_
+
+<pre>
+section-iri, section-number, section-title
+&lt;http://ceur-ws.org/section/vol-1521-paper1_sec1&gt;, &quot;1&quot;^^xsd:integer, &quot;Abstract&quot;
+</pre>
+
+
+		
 ## Query Q2.5: Tables
 **Query:** _Identify the captions of the tables in the paper X_
 
