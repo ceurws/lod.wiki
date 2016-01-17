@@ -28,7 +28,9 @@ The queries' expected result format and the compliance rules are described in [[
 
 Participants will also be asked to submit an abstract, a paper and their tool (source and/or binaries, or a link these can be downloaded from, or a web service URL) for verification purposes. 
 
-Submission instructions will be available in this wiki..
+Submission instructions will be available in this wiki.
+
+More details will also be provided about the (in-progress and final) evaluation.
 
 === Evaluation ===
 
