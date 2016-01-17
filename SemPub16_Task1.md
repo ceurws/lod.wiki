@@ -335,22 +335,23 @@ Participants are required to produce a dataset for answering the following queri
 * Q1.1: List the full names of all editors of the proceedings of workshop *W*
 * Q1.2: Count the number of papers in workshop *W*
 * Q1.3: List the full names of all authors who have (co-)authored a paper in workshop *W*
-* Q1.4: Compute the average length (in numbers of pages) of a paper in workshop *W*
-* Q1.5: Find out whether the proceedings of workshop *W* were published on CEUR-WS.org before the workshop took place
-* Q1.6: Identify all editions that the workshop series titled *T* has published with CEUR-WS.org
-* Q1.7: Identify the full names of those chairs of the workshop series titled *T* that have so far been a chair in every edition of the workshop that was published with CEUR-WS.org
-* Q1.8: Identify all CEUR-WS.org proceedings volumes in which papers of workshops of conference *C* in year *Y* were published
-* Q1.9: Identify those papers of workshop *W* that were (co-)authored by at least one chair of the workshop
-* Q1.10: List the full names of all authors of invited papers in workshop *W*
-* Q1.11: Determine the number of editions that the workshop series titled *T* has had, regardless of whether published with CEUR-WS.org
-* Q1.12: Determine the title (without year) that workshop *W* had in its first edition
-* Q1.13: Of the workshops of conference *C* in year *Y*, identify those that did not publish with CEUR-WS.org in the following year (and that therefore probably no longer took place)
-* Q1.14: Identify the papers of the workshop titled *T* (which was published in a joint volume *V* with other workshops)
-* Q1.15: List the full names of all editors of the proceedings of the workshop titled *T* (which was published in a joint volume *V* with other workshops)
-* Q1.16: Of the workshops that had editions at conference *C* both in year *Y* and *Y+1*, identify the workshop(s) with the biggest percentage of growth
-* Q1.17: Return the acronyms of those workshops of conference *C* in year *Y* whose previous edition was co-located with a different conference series.
-* Q1.18: Of the workshop series titled *T*, identify those editions that took place more than two months later/earlier than the previous edition that was published with CEUR-WS.org
-* Q1.19: Identify the affiliations and countries of all editors of the proceedings of workshop *W*. Use DBpedia resources for the countries.
-* Q1.20: Identify the full names of those authors of papers in the workshop series titled *T* that have so far been a (co-)author of a paper in every edition of the workshop that was published with CEUR-WS.org
+* Q1.4: Identify the full names of those chairs of workshop W that are affiliated in the same country that the workshop took place among published workshops with CEUR-WS.org.
+* Q1.5: Compute the average length (in numbers of pages) of a paper in workshop *W*
+* Q1.6: Find out whether the proceedings of workshop *W* were published on CEUR-WS.org before the workshop took place
+* Q1.7: Identify all editions that the workshop series titled *T* has published with CEUR-WS.org
+* Q1.8: Identify the full names of those chairs of the workshop series titled *T* that have so far been a chair in every edition of the workshop that was published with CEUR-WS.org
+* Q1.9: Identify all CEUR-WS.org proceedings volumes in which papers of workshops of conference *C* in year *Y* were published
+* Q1.10: Identify those papers of workshop *W* that were (co-)authored by at least one chair of the workshop
+* Q1.11: List the full names of all authors of invited papers in workshop *W*
+* Q1.12: Determine the number of editions that the workshop series titled *T* has had, regardless of whether published with CEUR-WS.org
+* Q1.13: Determine the title (without year) that workshop *W* had in its first edition
+* Q1.14: Of the workshops of conference *C* in year *Y*, identify those that did not publish with CEUR-WS.org in the following year (and that therefore probably no longer took place)
+* Q1.15: Identify the papers of the workshop titled *T* (which was published in a joint volume *V* with other workshops)
+* Q1.16: List the full names of all editors of the proceedings of the workshop titled *T* (which was published in a joint volume *V* with other workshops)
+* Q1.17: Of the workshops that had editions at conference *C* both in year *Y* and *Y+1*, identify the workshop(s) with the biggest percentage of growth
+* Q1.18: Return the acronyms of those workshops of conference *C* in year *Y* whose previous edition was co-located with a different conference series.
+* Q1.19: Of the workshop series titled *T*, identify those editions that took place more than two months later/earlier than the previous edition that was published with CEUR-WS.org
+* Q1.20: Identify the affiliations and countries of all editors of the proceedings of workshop *W*. Use DBpedia resources for the countries.
+* Q1.21: Identify the full names of those authors of papers in the workshop series titled *T* that have so far been a (co-)author of a paper in every edition of the workshop that was published with CEUR-WS.org
 
 These queries have to be translated in SPARQL according to the [[challenge's general rules|SemPub15_GeneralRules]] and have to produce an output according to the [[detailed rules|SemPub15_QueriesTask1]].
