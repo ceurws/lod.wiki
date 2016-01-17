@@ -48,6 +48,8 @@ Use these values for *W* in the query; run the query for all values at once usin
 * http://ceur-ws.org/Vol-1008/
 * http://ceur-ws.org/Vol-540/
 * http://ceur-ws.org/Vol-1/
+* http://ceur-ws.org/Vol-1500/
+* http://ceur-ws.org/Vol-1533/
 
 **CSV output:**
 
@@ -71,6 +73,13 @@ Use these values for *W* in the query; run the query for all values at once usin
     <http://ceur-ws.org/Vol-1/>,"Martin Buchheit"
     <http://ceur-ws.org/Vol-1/>,"Manfred A. Jeusfeld"
     <http://ceur-ws.org/Vol-1/>,"Werner Nutt"
+    <http://ceur-ws.org/Vol-1500/>,"Juergen Dingel"
+    <http://ceur-ws.org/Vol-1500/>,"Sahar Kokaly"
+    <http://ceur-ws.org/Vol-1500/>,"Levi Lúcio"
+    <http://ceur-ws.org/Vol-1500/>,"Rick Salay"
+    <http://ceur-ws.org/Vol-1500/>,"Hans Vangheluwe"
+    <http://ceur-ws.org/Vol-1533/>,"Mouzhi Ge"
+    <http://ceur-ws.org/Vol-1533/>,"Francesco Ricci"
 
 ## Notes
 
@@ -93,20 +102,23 @@ Use these values for *W* in the query; run the query for all values at once usin
 * http://ceur-ws.org/Vol-1008/
 * http://ceur-ws.org/Vol-994/
 * http://ceur-ws.org/Vol-1/
+* http://ceur-ws.org/Vol-1503/
+* http://ceur-ws.org/Vol-1481/
 
 **CSV output:**
 
     workshop-iri,paper-count
-    <http://ceur-ws.org/Vol-1008/>,"8"^^xsd:integer
+    <http://ceur-ws.org/Vol-1503/>,"11"^^xsd:integer
+    <http://ceur-ws.org/Vol-1481/>,"33"^^xsd:integer
+    <http://ceur-ws.org/Vol-1008/>,"7"^^xsd:integer
     <http://ceur-ws.org/Vol-994/>,"8"^^xsd:integer
     <http://ceur-ws.org/Vol-979/>,"11"^^xsd:integer
     <http://ceur-ws.org/Vol-1/>,"15"^^xsd:integer
 
-
 ## Notes
 
 * http://ceur-ws.org/Vol-979/ has a single list of papers.
-* In http://ceur-ws.org/Vol-1008/ the first link is to “preface”, not to a proper paper.
+* In http://ceur-ws.org/Vol-1008/ the first link is to “preface”, and second link is an extended abstract of the keynote, not to a proper paper.
 * http://ceur-ws.org/Vol-994/ has some links to “auxiliary” papers that don't count as proper workshop papers.
 * In http://ceur-ws.org/Vol-1/ the papers are grouped by session; the first link is to “introduction”, not to a proper paper.
 
@@ -125,6 +137,8 @@ Use these values for *W* in the query; run the query for all values at once usin
 Use these values for *W* in the query; run the query for all values at once using *OR*:
 * http://ceur-ws.org/Vol-1085/
 * http://ceur-ws.org/Vol-994/
+* http://ceur-ws.org/Vol-1534/
+* http://ceur-ws.org/Vol-1521/
 
 **CSV output:**
 
@@ -188,6 +202,36 @@ Use these values for *W* in the query; run the query for all values at once usin
     <http://ceur-ws.org/Vol-994/>,"Silver Oliver"
     <http://ceur-ws.org/Vol-994/>,"Silvio Peroni"
     <http://ceur-ws.org/Vol-994/>,"Thilo Paul-Stueve"
+    <http://ceur-ws.org/Vol-1521/>,"Markus Schedl"
+    <http://ceur-ws.org/Vol-1521/>,"Kezban Dilek Kisa"
+    <http://ceur-ws.org/Vol-1521/>,"Pinar Karagoz"
+    <http://ceur-ws.org/Vol-1521/>,"Michele Berlingerio"
+    <http://ceur-ws.org/Vol-1521/>,"Martin Atzmuellerv
+    <http://ceur-ws.org/Vol-1521/>,"Dennis Kroll"
+    <http://ceur-ws.org/Vol-1521/>,"Mark Kibanov"
+    <http://ceur-ws.org/Vol-1521/>,"Matthias Trojahn"
+    <http://ceur-ws.org/Vol-1521/>,"Naveed Hayat"
+    <http://ceur-ws.org/Vol-1521/>,"Aditya Johri"
+    <http://ceur-ws.org/Vol-1521/>,"Carlotta Domeniconi"
+    <http://ceur-ws.org/Vol-1521/>,"Matt Revelle"
+    <http://ceur-ws.org/Vol-1521/>,"Avijit Saha"
+    <http://ceur-ws.org/Vol-1521/>,"Balaraman Ravindran"
+    <http://ceur-ws.org/Vol-1521/>,"Rishabh Misra"
+    <http://ceur-ws.org/Vol-1521/>,"Albert Bifet"
+    <http://ceur-ws.org/Vol-1534/>,"Peter Eklund"
+    <http://ceur-ws.org/Vol-1534/>,"Thomas Tilley"
+    <http://ceur-ws.org/Vol-1534/>,"Martin Atzmueller"
+    <http://ceur-ws.org/Vol-1534/>,"Alexandra Barysheva"
+    <http://ceur-ws.org/Vol-1534/>,"Anna Golubtsova"
+    <http://ceur-ws.org/Vol-1534/>,"Francesco Kriegel"
+    <http://ceur-ws.org/Vol-1534/>,"Rostislav Yavorskiy"
+    <http://ceur-ws.org/Vol-1534/>,"Alexey Neznanov"
+    <http://ceur-ws.org/Vol-1534/>,"Henry Soldano"
+    <http://ceur-ws.org/Vol-1534/>,"Andrey Parinov"
+    <http://ceur-ws.org/Vol-1534/>,"Guillaume Santini"
+    <http://ceur-ws.org/Vol-1534/>,"Dominique Bouthinon"
+    <http://ceur-ws.org/Vol-1534/>,"Carmen Pelaez-Moreno"
+    <http://ceur-ws.org/Vol-1534/>,"Francisco J. Valverde-Albacete"
 
 
 ## Notes
@@ -211,17 +255,21 @@ Use these values for *W* in the query; run the query for all values at once usin
 Use these values for *W* in the query; run the query for all values at once using *OR*:
 * http://ceur-ws.org/Vol-1085/
 * http://ceur-ws.org/Vol-994/
+* http://ceur-ws.org/Vol-1540/
+* http://ceur-ws.org/Vol-1512
 
 **CSV output:**
 
     workshop-iri,avg-page-count
     <http://ceur-ws.org/Vol-1085/>,"11.93333333333333"^^xsd:decimal
     <http://ceur-ws.org/Vol-994/>,"10.125"^^xsd:decimal
+    <http://ceur-ws.org/Vol-1540/>,"4,555555555555556"^^xsd:decimal
+    <http://ceur-ws.org/Vol-1512/>,"13"^^xsd:decima
 
 ## Notes
 
 * The papers of http://ceur-ws.org/Vol-1085/ always start on odd pages.
-* The page counting in http://ceur-ws.org/Vol-994/ doesn't start from 1.
+* The page counting in http://ceur-ws.org/Vol-994/ and http://ceur-ws.org/Vol-1512/ doesn't start from 1.
 * http://ceur-ws.org/Vol-1085/ and http://ceur-ws.org/Vol-994/ use RDFa.  Also be prepared to process tables of contents that don't use RDFa or microformats.  They obviously use different markup for the page numbers.
 * Page numbers in tables of contents are optional at CEUR-WS.org.  You only need to be able to answer this query for proceedings volumes that use page numbers; we do not ask you to determine the length of the paper PDF documents.
 
