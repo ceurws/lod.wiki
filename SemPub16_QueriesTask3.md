@@ -92,7 +92,7 @@ CEUR-iri
 </pre>
 
 ### Example
-Find all URIs assigned to the paper _Linked Data - The story so far_ when being cited by other papers.
+Find all URIs assigned to the paper _Linked Data - The Story So Far_ when being cited by other papers.
 
 <pre>
 http://ceur-ws.org/citation/Vol-665-NikolovEtAl_COLD2010_0
