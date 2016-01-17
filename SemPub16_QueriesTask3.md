@@ -51,3 +51,16 @@ but appear with different URIs within the CEUR dataset of Task 1 and Colinda dat
 _Identify and interlink same entities 
 that represent the same conference
 but appear with different URIs within the CEUR dataset of Task 1 and Colinda dataset_
+
+## Query Q3.7: Same workshops in the CEUR-WS Task 1 and DBLP datasets
+**Query:** 
+_Identify and interlink same entities 
+that represent the same workshop
+but appear with different URIs within the CEUR dataset of Task 1 and DBLP dataset_
+
+## Query Q3.8: Same workshops in the CEUR-WS Task 1 and Colinda datasets
+**Query:** 
+_Identify and interlink same entities 
+that represent the same person
+but appear with different URIs within the CEUR dataset of Task 1 and DBLP dataset_
+
