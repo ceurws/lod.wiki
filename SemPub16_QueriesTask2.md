@@ -142,16 +142,16 @@ country-iri, country-fullname
 ## Query Q2.3: Supplementary material
 **Query:** _Identify the supplementary material(s) for the paper X_
 
-Some scientific papers are equipped with supplementary material, that integrates the content of the paper. This material is linked in the fulltext of the paper (or in footnotes or in appendices) and includes: experimental data, more detailed report on evaluation, experimental datasets, further documentation and prototypes source code.
+Some scientific papers are equipped with supplementary material, that integrates the content of the paper. This material is linked in the fulltext (or in footnotes or in appendices) and might include: experimental datadets, report on evaluation, documentation, prototypes source code, etc..
 		
 Participants are required to identify these links in the paper and to extract the URL to access the supplementary material.
 		
-The following data are not required to be extracted and included in the output:
+**Important.** The following data are NOT required to be extracted and included in the output:
 * technical reports and extended versions of the papers
 * external datasets which are mentioned in a paper but exist independenly from that paper. Datasets should be only considered if they are explicitly mentioned as supplementary material
 * existing software, libraries, APIs and technologies used to develop a system
 		
-For the sake of simplicify, the web site of the system (or model, ontology, prototype, etc.) presented in a paper is considered as supplementary material for the purposes of this task.
+To avoid confusion, the web site of the system (or model, ontology, prototype, etc.) presented in a paper is considered as supplementary material for the purposes of this task.
 		
 
 **Expected output format (CSV):**
@@ -167,27 +167,27 @@ material-url
 Some examples of output are shown below, others can be found in the training dataset file.
 
 
-**Query 3.14:** _Identify the supplementary material(s) for the paper http://ceur-ws.org/Vol-1521/paper5.pdf_
-
-Warning: file_get_contents(../csv/3.14.csv): failed to open stream: No such file or directory in /Users/Angelo/Documents/Conferences & Workshops/ESWC16 SemPubChallenge/scripts/go-wiki.php on line 14
+**Query Q3.14:** _Identify the supplementary material(s) for the paper http://ceur-ws.org/Vol-1521/paper5.pdf_
 
 <pre>
+material-url
 </pre>
 
 
-**Query 3.15:** _Identify the supplementary material(s) for the paper http://ceur-ws.org/Vol-1521/paper6.pdf_
-
-Warning: file_get_contents(../csv/3.15.csv): failed to open stream: No such file or directory in /Users/Angelo/Documents/Conferences & Workshops/ESWC16 SemPubChallenge/scripts/go-wiki.php on line 14
+**Query Q3.15:** _Identify the supplementary material(s) for the paper http://ceur-ws.org/Vol-1521/paper6.pdf_
 
 <pre>
+material-url
+&quot;https://github.com/avijit1990&quot;^^xsd:anyURI
+&quot;https://github.com/rishabhmisra&quot;^^xsd:anyURI
 </pre>
 
 
-**Query 3.26:** _Identify the supplementary material(s) for the paper https://trac.cs.upb.de/mechatronicuml/wiki/PaperModevva2015_
-
-Warning: file_get_contents(../csv/3.26.csv): failed to open stream: No such file or directory in /Users/Angelo/Documents/Conferences & Workshops/ESWC16 SemPubChallenge/scripts/go-wiki.php on line 14
+**Query Q3.26:** _Identify the supplementary material(s) for the paper https://trac.cs.upb.de/mechatronicuml/wiki/PaperModevva2015_
 
 <pre>
+material-url
+&quot;https://trac.cs.upb.de/mechatronicuml/wiki/PaperModevva2015&quot;^^xsd:anyURI
 </pre>
 
 
