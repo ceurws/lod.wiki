@@ -128,6 +128,27 @@ CEUR1-iri,CEUR2-iri
 [...]
 </pre>
 
+### Example
+Interlink URIs assigned for Olaf Hartig at CEUR Task 1 dataset with the URIs assigned to the same person at CEUR Task 2 dataset
+
+<pre>
+http://ceur-ws.org/Vol-401/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
+http://ceur-ws.org/Vol-449/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
+http://ceur-ws.org/Vol-526/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
+http://ceur-ws.org/Vol-538/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
+http://ceur-ws.org/Vol-576/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
+http://ceur-ws.org/Vol-665/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
+http://ceur-ws.org/Vol-782/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
+http://ceur-ws.org/Vol-813/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
+http://ceur-ws.org/Vol-905/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
+http://ceur-ws.org/Vol-937/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
+http://ceur-ws.org/Vol-1034/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
+http://ceur-ws.org/Vol-1259/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
+http://ceur-ws.org/Vol-1264/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
+http://ceur-ws.org/Vol-1272/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
+http://ceur-ws.org/Vol-1378/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
+http://ceur-ws.org/Vol-1426/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
+</pre>
 
 ## Query Q3.5: Same workshops in the CEUR-WS and Colinda datasets
 **Query:** 
