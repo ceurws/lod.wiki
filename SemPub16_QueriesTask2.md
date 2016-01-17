@@ -191,7 +191,7 @@ This year we would like to go deeper into the content of the papers. As first st
 Sections must be represented as resources in the produced dataset identified by the <tt>section-iri</tt> value.
 		
 Section titles can be in lowercase or uppercase (they will be normalized during the evaluation).		
-For the sake of simplicity, subscript or superscript text is treated as normal text.
+For the sake of simplicity, subscript or superscript text in titles has to be treated as normal text.
 		
 Participants are also required to identify the number of each section, **even if the sections are not numbered in the original PDF source**. 
 		
@@ -268,8 +268,7 @@ section-iri, section-number, section-title
 Participants are also required to extract information about other structural components of the papers, among which tables.
 
 As first step, they are asked to extract the captions of the tables. These captions can be in lowercase or uppercase (they will be normalized during the evaluation). 
-For the sake of simplicity, subscript or superscript text is treated as normal text.
-		
+For the sake of simplicity, subscript or superscript text in the caption has to be treated as normal text.
 		
 Tables must be represented as resources in the produced dataset identified by the <tt>table-iri</tt> value.
 			
@@ -322,7 +321,24 @@ table-iri, table-number, table-caption
 ## Query Q2.6: Figures
 **Query:** _Identify the captions of the figures in the paper X_
 
--- TODO -- 
+Participants are also required to extract information about figures included in the papers.
+
+As first step, they are asked to extract the captions of the figures. These captions can be in lowercase or uppercase (they will be normalized during the evaluation). 
+For the sake of simplicity, subscript or superscript text in the caption has to be treated as normal text.
+		
+
+		
+Figures must be represented as resources in the produced dataset identified by the <tt>figure-iri</tt> value.
+			
+Participants are also required to identify the number of each figure.
+
+**Important.** Caption labels, such as 'Figure', 'Fig.', etc., must not be included in the number (which is an integer value).
+		 
+The numbering has to start from 1. The representation has to use arabic numerals, even if the original paper used roman numerals or letters.
+		
+During the evaluation process, captions will be normalized in lowercase; spaces, punctuations and special characters will be stripped.
+
+		 
 
 **Expected output format (CSV):**
 <pre>
