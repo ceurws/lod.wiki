@@ -58,7 +58,7 @@ Participants are also asked to extract the fullname of each author, without any 
 During the evaluation process, these values will be normalized in lowercase and spaces and punctuations will be stripped.
 
 Further notes:
-* If the affiliation is composed of multiple parts (for instance, it indicates a Department of a University) ALL these parts must be included in the same affiliation. 
+* If the affiliation is composed of multiple parts (for instance, it indicates a Department of a University) all these parts must be included in the same affiliation. 
 * If the affiliation is described in multiple lines, all these lines must be included apart from data about the location (according to the general rule above). Multiple lines can be collapsed in a single one, since newlines and punctuations will be stripped during the evaluation.	
 * In case of multiple affiliations for the same author, the query must return one line for each affiliation.
 * In case of multiple authors with the same affiliation, the query must return one line for each author.
@@ -90,8 +90,13 @@ affiliation-iri, affiliation-fullname, author-iri, author-fullname
 
 Participants are required to extract data about affiliations and to identify the country where each research institution is located.
 
-The analysis is restricted to countries explicitly mentioned in the affiliation. During the evaluation process, queries that do not meet this requirement will not be used.
-
+During the evaluation process, the name of the countries will be normalized in lowercase. 
+		
+Further notes:
+* the country names must be in English
+* if the country is not explicitely mentioned in the affiliation, it should be derived from external sources
+* the article 'the' in the country name is not relevant (for instance, 'The Netherlands' is considered equal to 'Netherlands')
+* some acronyms are normalized: for instance 'UK', 'U.K.' and 'United Kingdom' are considered equivalent; 'USA', 'U.S.A.' and 'United Stated of America' as well	
 
 **Expected output format (CSV):**
 <pre>
@@ -102,9 +107,27 @@ country-iri, country-fullname
 </pre>
 
 
-### Example in TD
+### Examples in TD
 
--- TODO --
+Some examples of output are shown below, others can be found in the training dataset file.
+
+
+**Query Q2.3:** _Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1518/paper3.pdf_
+
+<pre>
+country-iri, country-fullname
+&lt;http://ceur-ws.org/country/germany&gt;, &quot;Germany&quot;
+&lt;http://ceur-ws.org/country/the-netherlands&gt;, &quot;The Netherlands&quot;
+</pre>
+
+
+**Query Q2.20:** _http://ceur-ws.org/Vol-1500/paper4.pdf_
+
+<pre>
+country-iri, country-fullname
+&lt;http://ceur-ws.org/country/canada&gt;, &quot;Canada&quot;
+&lt;http://ceur-ws.org/country/united-kingdom&gt;, &quot;United Kingdom&quot;
+</pre>
 
 
 
