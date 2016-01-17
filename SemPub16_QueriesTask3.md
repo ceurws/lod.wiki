@@ -95,23 +95,23 @@ CEUR-iri
 Find all URIs assigned to the paper _Linked Data - The Story So Far_ when being cited by other papers.
 
 <pre>
-http://ceur-ws.org/citation/Vol-665-NikolovEtAl_COLD2010_0
-http://ceur-ws.org/citation/Vol-665-BizerEtAl_COLD2010_1
-http://ceur-ws.org/citation/Vol-665-IseleEtAl_COLD2010_2
-http://ceur-ws.org/citation/Vol-665-UmbrichEtAl_COLD2010_7
-http://ceur-ws.org/citation/Vol-778-pospaper3_0
-http://ceur-ws.org/citation/Vol-813-ldow2011-paper01_1
-http://ceur-ws.org/citation/Vol-813-ldow2011-paper05_2
-http://ceur-ws.org/citation/Vol-813-ldow2011-paper07_2
-http://ceur-ws.org/citation/Vol-813-ldow2011-paper09_2
-http://ceur-ws.org/citation/Vol-813-ldow2011-paper11_4
-http://ceur-ws.org/citation/Vol-903-paper-03_3
-http://ceur-ws.org/citation/Vol-1116-paper7_1
-http://ceur-ws.org/citation/Vol-1184-ldow2014_paper_02_1
-http://ceur-ws.org/citation/Vol-1184-ldow2014_paper_04_1
-http://ceur-ws.org/citation/Vol-1184-ldow2014_paper_11_3
-http://ceur-ws.org/citation/Vol-1184-ldow2014_paper_12_1
-http://ceur-ws.org/citation/Vol-1215-paper-06_1
+&lt;http://ceur-ws.org/citation/Vol-665-NikolovEtAl_COLD2010_0&gt;
+&lt;http://ceur-ws.org/citation/Vol-665-BizerEtAl_COLD2010_1&gt;
+&lt;http://ceur-ws.org/citation/Vol-665-IseleEtAl_COLD2010_2&gt;
+&lt;http://ceur-ws.org/citation/Vol-665-UmbrichEtAl_COLD2010_7&gt;
+&lt;http://ceur-ws.org/citation/Vol-778-pospaper3_0&gt;
+&lt;http://ceur-ws.org/citation/Vol-813-ldow2011-paper01_1&gt;
+&lt;http://ceur-ws.org/citation/Vol-813-ldow2011-paper05_2&gt;
+&lt;http://ceur-ws.org/citation/Vol-813-ldow2011-paper07_2&gt;
+&lt;http://ceur-ws.org/citation/Vol-813-ldow2011-paper09_2&gt;
+&lt;http://ceur-ws.org/citation/Vol-813-ldow2011-paper11_4&gt;
+&lt;http://ceur-ws.org/citation/Vol-903-paper-03_3&gt;
+&lt;http://ceur-ws.org/citation/Vol-1116-paper7_1&gt;
+&lt;http://ceur-ws.org/citation/Vol-1184-ldow2014_paper_02_1&gt;
+&lt;http://ceur-ws.org/citation/Vol-1184-ldow2014_paper_04_1&gt;
+&lt;http://ceur-ws.org/citation/Vol-1184-ldow2014_paper_11_3&gt;
+&lt;http://ceur-ws.org/citation/Vol-1184-ldow2014_paper_12_1&gt;
+&lt;http://ceur-ws.org/citation/Vol-1215-paper-06_1&gt;
 </pre>
 
 ## Query Q3.4: Same people - Different URIs in CEUR-WS subsets
@@ -132,22 +132,22 @@ CEUR1-iri,CEUR2-iri
 Interlink URIs assigned for Olaf Hartig at CEUR Task 1 dataset with the URIs assigned to the same person at CEUR Task 2 dataset
 
 <pre>
-http://ceur-ws.org/Vol-401/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
-http://ceur-ws.org/Vol-449/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
-http://ceur-ws.org/Vol-526/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
-http://ceur-ws.org/Vol-538/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
-http://ceur-ws.org/Vol-576/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
-http://ceur-ws.org/Vol-665/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
-http://ceur-ws.org/Vol-782/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
-http://ceur-ws.org/Vol-813/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
-http://ceur-ws.org/Vol-905/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
-http://ceur-ws.org/Vol-937/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
-http://ceur-ws.org/Vol-1034/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
-http://ceur-ws.org/Vol-1259/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
-http://ceur-ws.org/Vol-1264/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
-http://ceur-ws.org/Vol-1272/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
-http://ceur-ws.org/Vol-1378/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
-http://ceur-ws.org/Vol-1426/#OlafiHartig,http://ceur-ws.org/author/Olaf-Hartig
+&lt;http://ceur-ws.org/Vol-401/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
+&lt;http://ceur-ws.org/Vol-449/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
+&lt;http://ceur-ws.org/Vol-526/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
+&lt;http://ceur-ws.org/Vol-538/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
+&lt;http://ceur-ws.org/Vol-576/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
+&lt;http://ceur-ws.org/Vol-665/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
+&lt;http://ceur-ws.org/Vol-782/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
+&lt;http://ceur-ws.org/Vol-813/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
+&lt;http://ceur-ws.org/Vol-905/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
+&lt;http://ceur-ws.org/Vol-937/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
+&lt;http://ceur-ws.org/Vol-1034/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
+&lt;http://ceur-ws.org/Vol-1259/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
+&lt;http://ceur-ws.org/Vol-1264/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
+&lt;http://ceur-ws.org/Vol-1272/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
+&lt;http://ceur-ws.org/Vol-1378/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
+&lt;http://ceur-ws.org/Vol-1426/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
 </pre>
 
 ## Query Q3.5: Same workshops in the CEUR-WS and Colinda datasets
@@ -162,6 +162,13 @@ CEUR-iri,COLINDA-iri
 &lt;IRI&gt;,&lt;IRI&gt;
 &lt;IRI&gt;,&lt;IRI&gt;
 [...]
+</pre>
+
+### Example
+Interlink Workshop on Consuming Linked Data 2010 URI with the one from Colinda dataset
+
+<pre>
+&lt;http://ceur-ws.org/Vol-665/&gt;,&lt;http://colinda.org/resource/conference/COLD/2010&gt;
 </pre>
 
 ## Query Q3.6: Same conferences in the CEUR-WS and Colinda datasets
