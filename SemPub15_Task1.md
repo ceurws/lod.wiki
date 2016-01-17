@@ -1,6 +1,6 @@
 # Task 1
 
-… of the [[Semantic Publishing Challenge 2016|SemPub2016]].
+… of the [[Semantic Publishing Challenge 2015|SemPub2015]].
 
 ## Motivation
 
