@@ -292,12 +292,16 @@ Use these values for *W* in the query; run the query for all values at once usin
 Use these values for *W* in the query; run the query for all values at once using *OR*:
 * http://ceur-ws.org/Vol-1085/
 * http://ceur-ws.org/Vol-1/
+* http://ceur-ws.org/Vol-1515/
+* http://ceur-ws.org/Vol-1400/
 
 **CSV output:**
 
     workshop-iri,published-before
     <http://ceur-ws.org/Vol-1085/>,"true"^^xsd:boolean
     <http://ceur-ws.org/Vol-1/>,"false"^^xsd:boolean
+    <http://ceur-ws.org/Vol-1515/>,"false"^^xsd:boolean
+    <http://ceur-ws.org/Vol-1400//>,"true"^^xsd:boolean
 
 
 ## Notes
@@ -319,6 +323,7 @@ Old proceedings volumes do not have a separate “published” date, but only a 
 Use these values for *T* in the query; run the query for all values at once using *OR*:
 * "Linked Data on the Web"
 * "Workshop on Modular Ontologies"
+* "Ontology Matching"
 
 **CSV output:**
 
@@ -335,6 +340,16 @@ Use these values for *T* in the query; run the query for all values at once usin
     "Workshop on Modular Ontologies",<http://ceur-ws.org/Vol-875/>
     "Workshop on Modular Ontologies",<http://ceur-ws.org/Vol-315/>
     "Workshop on Modular Ontologies",<http://ceur-ws.org/Vol-232/>
+    "Ontology Matching",<http://ceur-ws.org/Vol-814/>
+    "Ontology Matching",<http://ceur-ws.org/Vol-225/>
+    "Ontology Matching",<http://ceur-ws.org/Vol-304/>
+    "Ontology Matching",<http://ceur-ws.org/Vol-431/>
+    "Ontology Matching",<http://ceur-ws.org/Vol-551/>
+    "Ontology Matching",<http://ceur-ws.org/Vol-946/>
+    "Ontology Matching",<http://ceur-ws.org/Vol-1317/>
+    "Ontology Matching",<http://ceur-ws.org/Vol-1111/>
+    "Ontology Matching",<http://ceur-ws.org/Vol-689/>
+
 
 ## Notes
 
@@ -391,6 +406,8 @@ Implement the query by looking for workshop title strings that *start* with the 
 Use these values in the query; run the query for all values at once using *OR*:
 * *C* = "LPNMR" and *Y* = 2013
 * *C* = "WWW" and *Y* = 2012
+* *C* = "WWW" and Y = 2015
+
 
 **CSV output:**
 
@@ -402,6 +419,8 @@ Use these values in the query; run the query for all values at once using *OR*:
     "WWW","2012"^^xsd:integer,<http://ceur-ws.org/Vol-859/>
     "WWW","2012"^^xsd:integer,<http://ceur-ws.org/Vol-840/>
     "WWW","2012"^^xsd:integer,<http://ceur-ws.org/Vol-838/>
+    "WWW","2015"^^xsd:integer,<http://ceur-ws.org/Vol-1395/>
+    "WWW","2015"^^xsd:integer,<http://ceur-ws.org/Vol-1409/>
 
 
 ## Notes
@@ -425,6 +444,8 @@ Use these values for *W* in the query; run the query for all values at once usin
 * http://ceur-ws.org/Vol-1008/
 * http://ceur-ws.org/Vol-721/
 * http://ceur-ws.org/Vol-1/
+http://ceur-ws.org/Vol-1407/
+http://ceur-ws.org/Vol-1507/
 
 **CSV output:**
 
@@ -434,6 +455,13 @@ Use these values for *W* in the query; run the query for all values at once usin
     <http://ceur-ws.org/Vol-721/>,<http://ceur-ws.org/Vol-721/#paper-04>
     <http://ceur-ws.org/Vol-1/>,<http://ceur-ws.org/Vol-1/#buchheit-et-al-long>
     <http://ceur-ws.org/Vol-1/>,<http://ceur-ws.org/Vol-1/#jeusfeld-long>
+    <http://ceur-ws.org/Vol-1407/>,<http://ceur-ws.org/Vol-1407/#paper-7.pdf>
+    <http://ceur-ws.org/Vol-1407/>,<http://ceur-ws.org/Vol-1507/#paper-11.pdf>
+    <http://ceur-ws.org/Vol-1507/>,<http://ceur-ws.org/Vol-1507/#paper-1.pdf>
+    <http://ceur-ws.org/Vol-1507/>,<http://ceur-ws.org/Vol-1507/#paper-3.pdf>
+    <http://ceur-ws.org/Vol-1507/>,<http://ceur-ws.org/Vol-1507/#paper-9.pdf>
+    <http://ceur-ws.org/Vol-1507/>,<http://ceur-ws.org/Vol-1507/#paper-11.pdf>
+    <http://ceur-ws.org/Vol-1507/>,<http://ceur-ws.org/Vol-1507/#paper-7.pdf>
 
 ## Notes
 
@@ -459,6 +487,10 @@ Use these values for *W* in the query; run the query for all values at once usin
 * http://ceur-ws.org/Vol-1008/
 * http://ceur-ws.org/Vol-875/
 * http://ceur-ws.org/Vol-1/
+* http://ceur-ws.org/Vol-1541/
+* http://ceur-ws.org/Vol-1501/
+* http://ceur-ws.org/Vol-1489/
+* http://ceur-ws.org/Vol-1510/
 
 **CSV output:**
 
@@ -473,6 +505,11 @@ Use these values for *W* in the query; run the query for all values at once usin
     <http://ceur-ws.org/Vol-875/>,"Luciano Serafini"
     <http://ceur-ws.org/Vol-1/>,"M. Lenzerini"
     <http://ceur-ws.org/Vol-1/>,"M. Scholl"
+    <http://ceur-ws.org/Vol-1541/>,"Mike Milinkovich"
+    <http://ceur-ws.org/Vol-1541/>,"Eclipse Foundation"
+    <http://ceur-ws.org/Vol-1501/>,"Pascal Hitzler"
+    <http://ceur-ws.org/Vol-1510/>,"Aldo Gangemi"
+    <http://ceur-ws.org/Vol-1510/>,"Amanda J. Sharkey"
 
 ## Notes
 
@@ -500,12 +537,14 @@ Use these values for *W* in the query; run the query for all values at once usin
 Use these values for *T* in the query; run the query for all values at once using *OR*:
 * "Linked Data on the Web"
 * "Workshop on Modular Ontologies"
+* "AI and Feedback"
 
 **CSV output:**
 
     workshop-title,edition-count
     "Linked Data on the Web","7"^^xsd:integer
     "Workshop on Modular Ontologies","8"^^xsd:integer
+    "AI and Feedback ","1"^^xsd:integer
 
 ## Notes
 
@@ -530,12 +569,14 @@ If information such as a full title “n-th workshop on …” is available, mak
 Use these values for *W* in the query; run the query for all values at once using *OR*:
 * http://ceur-ws.org/Vol-1074/
 * http://ceur-ws.org/Vol-1049/
+* http://ceur-ws.org/Vol-1407/
 
 **CSV output:**
 
     workshop-iri,first-title,first-iri
     <http://ceur-ws.org/Vol-1074/>,"Non-functional System Properties in Domain Specific Modeling Languages 2008.",<http://ceur-ws.org/Vol-394/>
     <http://ceur-ws.org/Vol-1049/>,"Forschungskolloquium Business Intelligence",<http://ceur-ws.org/Vol-542/>
+    <http://ceur-ws.org/Vol-1407/>,"AI and Feedback co-located",<http://ceur-ws.org/Vol-1407/>
 
 ## Notes
 
@@ -586,6 +627,8 @@ Use this value in the query:
 
 Use this value in the query:
 * *T* = "BeRSys" and *V* = http://ceur-ws.org/Vol-981/
+* *T* = "GEMOC" and V = http://ceur-ws.org/Vol-1511/
+* *T* = "FEOSW" and V = http://ceur-ws.org/Vol-862/
 
 **CSV output:**
 
@@ -593,6 +636,19 @@ Use this value in the query:
     "BeRSys",<http://ceur-ws.org/Vol-981/>,<http://ceur-ws.org/Vol-981/#BeRSys2013paper1>
     "BeRSys",<http://ceur-ws.org/Vol-981/>,<http://ceur-ws.org/Vol-981/#BeRSys2013paper2>
     "BeRSys",<http://ceur-ws.org/Vol-981/>,<http://ceur-ws.org/Vol-981/#BeRSys2013paper3>
+    "GEMOC",<http://ceur-ws.org/Vol-1511/>,<http://ceur-ws.org/Vol-1511/#paper-01>
+    "GEMOC",<http://ceur-ws.org/Vol-1511/>,<http://ceur-ws.org/Vol-1511/#paper-02>
+    "GEMOC",<http://ceur-ws.org/Vol-1511/>,<http://ceur-ws.org/Vol-1511/#paper-03>
+    "FEOSW",<http://ceur-ws.org/Vol-862/>,<http://ceur-ws.org/Vol-862/#paper-01>
+    "FEOSW",<http://ceur-ws.org/Vol-862/>,<http://ceur-ws.org/Vol-862/#paper-02>
+    "FEOSW",<http://ceur-ws.org/Vol-862/>,<http://ceur-ws.org/Vol-862/#paper-03>
+    "FEOSW",<http://ceur-ws.org/Vol-862/>,<http://ceur-ws.org/Vol-862/#paper-04>
+    "FEOSW",<http://ceur-ws.org/Vol-862/>,<http://ceur-ws.org/Vol-862/#paper-05>
+    "FEOSW",<http://ceur-ws.org/Vol-862/>,<http://ceur-ws.org/Vol-862/#paper-06>
+    "FEOSW",<http://ceur-ws.org/Vol-862/>,<http://ceur-ws.org/Vol-862/#paper-07>
+    "FEOSW",<http://ceur-ws.org/Vol-862/>,<http://ceur-ws.org/Vol-862/#paper-08>
+    "FEOSW",<http://ceur-ws.org/Vol-862/>,<http://ceur-ws.org/Vol-862/#paper-09>
+
 
 
 ## Notes
@@ -706,12 +762,25 @@ Use these values for *T* in the query; run the query for all values at once usin
 * "Linked Data on the Web"
 * "Workshop on Modular Ontologies"
 * "Scalable and High-Performance Semantic Web"
+* "Ontology Matching"
+* "Open Source Software for Model Driven Engineering"
+
 
 **CSV output:**
 
     workshop-title,year-before,year-after
     "Workshop on Modular Ontologies","2007"^^xsd:integer,"2012"^^xsd:integer
     "Scalable and High-Performance Semantic Web Systems","2011"^^xsd:integer,"2012"^^xsd:integer
+    "Ontology Matching","2014"^^xsd:integer,"2015"^^xsd:integer
+    "Ontology Matching","2013"^^xsd:integer,"2014"^^xsd:integer
+    "Ontology Matching","2012"^^xsd:integer,"2013"^^xsd:integer
+    "Ontology Matching","2011"^^xsd:integer,"2012"^^xsd:integer
+    "Ontology Matching","2010"^^xsd:integer,"2011"^^xsd:integer
+    "Ontology Matching","2009"^^xsd:integer,"2010"^^xsd:integer
+    "Ontology Matching","2008"^^xsd:integer,"2009"^^xsd:integer
+    "Ontology Matching","2007"^^xsd:integer,"2008"^^xsd:integer
+    "Ontology Matching","2006"^^xsd:integer,"2007"^^xsd:integer
+    "Open Source Software for Model Driven Engineering","2014"^^xsd:integer,"2015"^^xsd:integer
 
 ## Notes
 
@@ -811,8 +880,8 @@ Use these values for *T* in the query; run the query for all values at once usin
 
 **Expected output format (CSV):**
 
-    workshop-uri,chair-name, country
-    rdfs:Literal,rdfs:Literal,rdfs:Literal
+    workshop-iri,chair-name,country
+    <IRI>,rdfs:Literal,<IRI>
     [...]
 
 ## Example in TD
@@ -823,5 +892,5 @@ Use these values for *T* in the query; run the query for all values at once usin
 
 **CSV output:**
 
-    workshop-uri,chair-name,country
+    volume-iri,chair-name,country-dbpedia
     <http://ceur-ws.org/Vol-1081/>,"David Pearce",<http://dbpedia.org/page/Spain>
