@@ -37,3 +37,10 @@ but appear with different URIs within the CEUR dataset of Task 2_
 _Identify and interlink same entities 
 that represent the same editor and/or author
 but appear with different URIs within the CEUR dataset of Task 1 and Task 2_
+
+
+## Query Q3.5: Same events in the CEUR-WS Task 1 and Colinda datasets
+**Query:** 
+_Identify and interlink same entities 
+that represent the same conference or workshop
+but appear with different URIs within the CEUR dataset of Task 1 and Colinda dataset_
