@@ -2,7 +2,7 @@
 		
 # Queries for [[Task 2|SemPub16_Task2]] of the [[Semantic Publishing Challenge|SemPub2016]]
 
-More details and explanations will be gradually added to this page. Participants are invited to use the mailing list (https://groups.google.com/forum/#!forum/sempub2016) to comment, to ask questions, and to get in touch with chairs and other participants.
+More details and explanations will be gradually added to this page. Participants are invited to use the mailing list (https://groups.google.com/forum/#!forum/sempub-challenge) to comment, to ask questions, and to get in touch with chairs and other participants.
 
 # General information and rules
 
