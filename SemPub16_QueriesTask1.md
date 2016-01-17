@@ -782,7 +782,6 @@ Use these values in the query; run the query for all values at once using *OR*:
 Use these values for *T* in the query; run the query for all values at once using *OR*:
 * "Linked Data on the Web"
 * "Workshop on Modular Ontologies"
-* "Scalable and High-Performance Semantic Web"
 * "Ontology Matching"
 * "Open Source Software for Model Driven Engineering"
 
@@ -791,7 +790,6 @@ Use these values for *T* in the query; run the query for all values at once usin
 
     workshop-title,year-before,year-after
     "Workshop on Modular Ontologies","2007"^^xsd:integer,"2012"^^xsd:integer
-    "Scalable and High-Performance Semantic Web Systems","2011"^^xsd:integer,"2012"^^xsd:integer
     "Ontology Matching","2014"^^xsd:integer,"2015"^^xsd:integer
     "Ontology Matching","2013"^^xsd:integer,"2014"^^xsd:integer
     "Ontology Matching","2012"^^xsd:integer,"2013"^^xsd:integer
