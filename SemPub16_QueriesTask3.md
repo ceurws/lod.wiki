@@ -1,3 +1,13 @@
 # Queries for [[Task 3|SemPub16_Task3]] of the [[Semantic Publishing Challenge|SemPub2016]]
 
 More details and explanations will be gradually added to this page. Participants are invited to use the mailing list (https://groups.google.com/forum/#!forum/sempub2015) to comment, ask questions, and get in touch with chairs and other participants.
+
+# General information and rules
+
+* Participants are required to **translate the input queries into SPARQL queries** that can be executed against the produced LOD that contains the links between the different datasets. 
+The query result output must conform with the rules described on this page.
+
+* **Queries must produce a CSV output**, according to the rules detailed below.
+The evaluation will be performed automatically by comparing this output (on the evaluation dataset) with the expected results.
+
+* **The order of output records does not matter**.
