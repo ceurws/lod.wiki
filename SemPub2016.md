@@ -2,6 +2,10 @@
 
 ## News ##
 
+**The selection of the best challenge papers will be also published in the Satellite Event proceedings (a separate Springer LNCS Volume) of ESWC2016.**
+
+**All accepted challenge papers will be published in a separate volume of Communications in Computer and Information Science, published by Springer (http://www.springer.com/series/7899).**
+
 **The Challenge is open! Please subscribe to [the mailing list](#mailing-list) to be kept up to date.**
 
 
