@@ -52,7 +52,7 @@ PDF papers available in CEUR-WS.org.  Individual description given here; list of
 * http://ceur-ws.org/Vol-1514/paper4.pdf
 * http://ceur-ws.org/Vol-1514/paper5.pdf
 * http://ceur-ws.org/Vol-1514/paper6.pdf
-* http://ceur-ws.org/Vol-1405/paper06.pdf
+* http://ceur-ws.org/Vol-1405/paper-06.pdf
 * http://ceur-ws.org/Vol-1303/paper_3.pdf
 * http://ceur-ws.org/Vol-1001/paper2.pdf
 * http://ceur-ws.org/Vol-1006/paper5.pdf
@@ -100,7 +100,7 @@ List of URLs for one-time download:
 	http://ceur-ws.org/Vol-1514/paper4.pdf
 	http://ceur-ws.org/Vol-1514/paper5.pdf
 	http://ceur-ws.org/Vol-1514/paper6.pdf
-	http://ceur-ws.org/Vol-1405/paper06.pdf
+	http://ceur-ws.org/Vol-1405/paper-06.pdf
 	http://ceur-ws.org/Vol-1303/paper_3.pdf
 	http://ceur-ws.org/Vol-1001/paper2.pdf
 	http://ceur-ws.org/Vol-1006/paper5.pdf
