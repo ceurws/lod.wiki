@@ -115,7 +115,7 @@ latest news related to the challenge.
 
 ### Important dates
 * **January 18, 2016**: Publication of the full description of tasks, rules and queries; publication of the training dataset
-* **February 15, 2016**: Publication of the evaluation tool			
+* **February 25, 2016**: Publication of the evaluation tool			
 * **March 11, 2016**: Paper submission						
 * **March 31, 2016**: Deadline for making remarks to the training dataset and the evaluation tool
 * **April 8, 2016**: Notification and invitation to submit task results;    
@@ -124,7 +124,8 @@ latest news related to the challenge.
 * **May 13, 2016**: Results submission
 * **May 29 June 2**: Challenge days
 
-**NOTE**: Papers will be included in the Conference USB stick. After the conference, participants will be able to add data about the evaluation and to finalize the camera-ready for the final proceedings.
+**NOTE**: Papers will be included in the Conference USB stick. After the conference, participants will be able to add data about the evaluation and to finalize the camera-ready for the final proceedings, in a volume of the Communications in Computer and Information Science series, published by Springer.
+
 
 ### Challenge Chairs
 * **Angelo Di Iorio**, Department of Computer Science and Engineering, University of Bologna, IT
