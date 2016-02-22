@@ -95,6 +95,7 @@ CEUR-iri
 Find all URIs assigned to the paper _Linked Data - The Story So Far_ when being cited by other papers.
 
 <pre>
+CEUR-iri
 &lt;http://ceur-ws.org/citation/Vol-665-NikolovEtAl_COLD2010_0&gt;
 &lt;http://ceur-ws.org/citation/Vol-665-BizerEtAl_COLD2010_1&gt;
 &lt;http://ceur-ws.org/citation/Vol-665-IseleEtAl_COLD2010_2&gt;
@@ -132,6 +133,7 @@ CEUR1-iri,CEUR2-iri
 Interlink URIs assigned for Olaf Hartig at CEUR Task 1 dataset with the URIs assigned to the same person at CEUR Task 2 dataset
 
 <pre>
+CEUR1-iri,CEUR2-iri
 &lt;http://ceur-ws.org/Vol-401/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
 &lt;http://ceur-ws.org/Vol-449/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
 &lt;http://ceur-ws.org/Vol-526/#OlafiHartig&gt;,&lt;http://ceur-ws.org/author/Olaf-Hartig&gt;
@@ -168,6 +170,7 @@ CEUR-iri,COLINDA-iri
 Interlink Workshop on Consuming Linked Data 2010 URI with the one from Colinda dataset
 
 <pre>
+CEUR-iri,COLINDA-iri
 &lt;http://ceur-ws.org/Vol-665/&gt;,&lt;http://colinda.org/resource/conference/COLD/2010&gt;
 </pre>
 
@@ -189,6 +192,7 @@ CEUR-iri,DBLP-iri
 Interlink Workshop on Consuming Linked Data 2010 URI with the one from DbLP dataset
 
 <pre>
+CEUR-iri,DBLP-iri
 &lt;http://ceur-ws.org/Vol-665/&gt;,&lt;http://dblp.l3s.de/d2r/resource/publications/conf/semweb/2010cold&gt;
 </pre>
 
@@ -202,6 +206,7 @@ but appear with different URIs within the CEUR dataset of Task 1 and DBLP datase
 Interlink all URIs assigned to _Anastasia Dimou_ in CEUR dataset of Task 1 with the URI for the same entity in DBLP dataset.
 
 <pre>
+CEUR-iri,DBLP-iri
 &lt;http://ceur-ws.org/Vol-717/#AnastasiaiDimou&gt;,&lt;http://dblp.l3s.de/d2r/resource/authors/Anastasia_Dimou&gt;
 &lt;http://ceur-ws.org/Vol-840/#AnastasiaiDimou&gt;,&lt;http://dblp.l3s.de/d2r/resource/authors/Anastasia_Dimou&gt;
 &lt;http://ceur-ws.org/Vol-1035/#AnastasiaiDimou&gt;,&lt;http://dblp.l3s.de/d2r/resource/authors/Anastasia_Dimou&gt;
@@ -241,6 +246,7 @@ CEUR-iri,Springer-iri
 Interlink papers cited by _http://ceur-ws.org/Vol-813/#ldow2011-paper05_ and the URI of the conference it was published and whose proceedings are published by Springer.
 
 <pre>
+CEUR-iri,Springer-iri
 &lt;http://ceur-ws.org/citation/Vol-813-ldow2011-paper05_3&gt;,&lt;http://lod.springer.com/data/conference/edbt1994&gt;
 &lt;http://ceur-ws.org/citation/Vol-813-ldow2011-paper05_11&gt;,&lt;http://lod.springer.com/data/conference/semweb2009&gt;
 &lt;http://ceur-ws.org/citation/Vol-813-ldow2011-paper05_15&gt;,&lt;http://lod.springer.com/data/conference/semweb2010&gt;
