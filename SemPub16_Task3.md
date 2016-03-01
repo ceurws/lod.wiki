@@ -25,7 +25,7 @@ Metadata about CEUR-WS.org Workshop Proceedings
 
 homepage: http://ceur-ws.org/ 
 
-data dump: 
+data dump: [CEUR-Task-1](http://rml.io/data/SPC2016/CEUR-WS/CEUR-WStask1.rdf.gz), [CEUR-Task-2](http://rml.io/data/SPC2016/CEUR-WS/CEUR-WStask2.rdf.gz)
 
 Triple Pattern Fragments: http://data.linkeddatafragments.org/ceur-ws
 
