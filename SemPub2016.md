@@ -102,7 +102,7 @@ Six winners will be selected. For each task we will select:
 
 ### How to participate
 Participants are required to submit:
-* Abstract: no more than 200 words.
+* Abstract: no more than 200 words. (OPTIONAL)
 * Description: It should explain the details of the automated annotation system, including why the system is innovative, how it uses Semantic Web technology, what features or functions the system provides, what design choices were made and what lessons were learned. The description should also summarize how participants have addressed the evaluation tasks. An outlook towards how the data could be consumed is appreciated but not strictly required. Papers must be submitted in PDF format, following the style of the [Springer's Lecture Notes in Computer Science (LNCS) series](http://www.springer.com/computer/lncs/lncs+authors), and not exceeding 12 pages in length. Submissions in RASH format (http://cs.unibo.it/save-sd/rash/documentation/index.html) and dokieli (https://github.com/linkeddata/dokieli) are also accepted as long as the final camera-ready version conforms to Springer's requirements.
 * The Linked Dataset produced by their tool on the evaluation dataset (as a file or as a URL, in Turtle or RDF/XML). 
 * A set of SPARQL queries that work on that LOD and correspond to the natural language queries provided as input
