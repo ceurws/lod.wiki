@@ -2,7 +2,7 @@
 
 ## News ##
 
-**SUBMISSION DEADLINE EXTENDED to Friday March 21st, 2016**
+**SUBMISSION DEADLINE EXTENDED to Friday March 21st, 2016**  (the submission system will be available very soon).
 
 **The selection of the best challenge papers will be published in the Satellite Event proceedings (a separate Springer LNCS Volume) of ESWC2016.**
 
