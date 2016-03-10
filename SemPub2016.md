@@ -2,6 +2,8 @@
 
 ## News ##
 
+**SUBMISSION DEADLINE EXTENDED to Friday March 21st, 2016**
+
 **The selection of the best challenge papers will be published in the Satellite Event proceedings (a separate Springer LNCS Volume) of ESWC2016.**
 
 **All accepted challenge papers will be published in a separate volume of Communications in Computer and Information Science, published by Springer (http://www.springer.com/series/7899).**
@@ -116,13 +118,14 @@ latest news related to the challenge.
 ### Important dates
 * **January 18, 2016**: Publication of the full description of tasks, rules and queries; publication of the training dataset
 * **February 25, 2016**: Publication of the evaluation tool			
-* **March 11, 2016**: Paper submission						
-* **March 31, 2016**: Deadline for making remarks to the training dataset and the evaluation tool
+* **March 21, 2016**: Paper submission	**-- extended --**					
 * **April 8, 2016**: Notification and invitation to submit task results;    
+* **April 12, 2016**: Deadline for making remarks to the training dataset and the evaluation tool  **-- extended --**
 * **April 24, 2016**: Conference camera-ready (see note below)
 * **May 12, 2016**: Publication of the evaluation dataset details
 * **May 13, 2016**: Results submission
 * **May 29 June 2**: Challenge days
+
 
 **NOTE**: Papers will be included in the Conference USB stick. After the conference, participants will be able to add data about the evaluation and to finalize the camera-ready for the final proceedings, in a volume of the Communications in Computer and Information Science series, published by Springer.
 
