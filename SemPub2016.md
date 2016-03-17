@@ -2,7 +2,7 @@
 
 ## News ##
 
-**SUBMISSION DEADLINE EXTENDED to Friday March 21st, 2016**  
+**SUBMISSION DEADLINE EXTENDED to Monday March 21st, 2016**  
 **The submission Web site for SemPub16 is https://easychair.org/conferences/?conf=sempub16.
 
 **The selection of the best challenge papers will be published in the Satellite Event proceedings (a separate Springer LNCS Volume) of ESWC2016.**
