@@ -2,7 +2,9 @@
 
 ## News ##
 
-**SUBMISSION DEADLINE EXTENDED to Thursday March 24th, 2016**  
+**BEST-PERFORMING EVALUATION TOOL available at: https://github.com/angelobo/SemPubEvaluator**
+
+**Submission deadline extended to Thursday March 24th, 2016**  
 **The submission Web site for SemPub16 is https://easychair.org/conferences/?conf=sempub16.
 
 **The selection of the best challenge papers will be published in the Satellite Event proceedings (a separate Springer LNCS Volume) of ESWC2016.**
