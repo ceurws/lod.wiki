@@ -2,7 +2,7 @@
 
 ## News ##
 
-**BEST-PERFORMING EVALUATION TOOL available at: https://github.com/angelobo/SemPubEvaluator**
+**BEST-PERFORMING EVALUATION TOOL available on GitHub: [SemPubEvaluator](https://github.com/angelobo/SemPubEvaluator)**
 
 **Submission deadline extended to Thursday March 24th, 2016**  
 **The submission Web site for SemPub16 is https://easychair.org/conferences/?conf=sempub16.
