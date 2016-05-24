@@ -132,7 +132,93 @@ For each query there is an entry in `QUERIES-LIST.csv` indicating the identifier
 
 ### Evalation dataset ED2
 
-The dataset ED2 will be releases a few days before the deadline.
+PDF papers available in CEUR-WS.org.  Individual description given here; list of URLs for convenient one-time download below.
+
+
+* http://ceur-ws.org/Vol-1006/paper2.pdf
+* http://ceur-ws.org/Vol-1044/paper-01.pdf
+* http://ceur-ws.org/Vol-1116/paper1.pdf
+* http://ceur-ws.org/Vol-1116/paper6.pdf
+* http://ceur-ws.org/Vol-1184/ldow2014_paper_02.pdf
+* http://ceur-ws.org/Vol-1215/paper-05.pdf
+* http://ceur-ws.org/Vol-1303/paper_4.pdf
+* http://ceur-ws.org/Vol-1313/paper_11.pdf
+* http://ceur-ws.org/Vol-1313/paper_13.pdf
+* http://ceur-ws.org/Vol-1313/paper_14.pdf
+* http://ceur-ws.org/Vol-1313/paper_4.pdf
+* http://ceur-ws.org/Vol-1315/paper15.pdf
+* http://ceur-ws.org/Vol-1315/paper3.pdf
+* http://ceur-ws.org/Vol-1315-paper8.pdf
+* http://ceur-ws.org/Vol-1317-om2014_Tpaper5.pdf
+* http://ceur-ws.org/Vol-1317-om2014_poster3.pdf
+* http://ceur-ws.org/Vol-1317-om2014_poster4.pdf
+* http://ceur-ws.org/Vol-1317-om2014_poster8.pdf
+* http://ceur-ws.org/Vol-1319-morse14_paper_04.pdf
+* http://ceur-ws.org/Vol-1320/paper_25.pdf
+* http://ceur-ws.org/Vol-1405/paper-02.pdf
+* http://ceur-ws.org/Vol-1405/paper-03.pdf
+* http://ceur-ws.org/Vol-1405/paper-04.pdf
+* http://ceur-ws.org/Vol-1405/paper-07.pdf
+* http://ceur-ws.org/Vol-1504/uai2015aci_abstract2.pdf
+* http://ceur-ws.org/Vol-1531/paper2.pdf
+* http://ceur-ws.org/Vol-1531/paper4.pdf
+* http://ceur-ws.org/Vol-1531/paper8.pdf
+* http://ceur-ws.org/Vol-1554/PD_MoDELS_2015_paper_3.pdf
+* http://ceur-ws.org/Vol-1554/PD_MoDELS_2015_paper_5.pdf
+* http://ceur-ws.org/Vol-1554/PD_MoDELS_2015_paper_6.pdf
+* http://ceur-ws.org/Vol-1558/paper5.pdf
+* http://ceur-ws.org/Vol-1558/paper9.pdf
+* http://ceur-ws.org/Vol-1559/paper04.pdf
+* http://ceur-ws.org/Vol-1559/paper05.pdf
+* http://ceur-ws.org/Vol-1559/paper07.pdf
+* http://ceur-ws.org/Vol-1560/paper2.pdf
+* http://ceur-ws.org/Vol-1565/bmaw2015_paper4.pdf
+* http://ceur-ws.org/Vol-1565/bmaw2015_paper8.pdf
+* http://ceur-ws.org/Vol-1567/paper2.pdf
+
+List of URLs for one-time download:
+
+	http://ceur-ws.org/Vol-1006/paper2.pdf
+	http://ceur-ws.org/Vol-1044/paper-01.pdf
+	http://ceur-ws.org/Vol-1116/paper1.pdf
+	http://ceur-ws.org/Vol-1116/paper6.pdf
+	http://ceur-ws.org/Vol-1184/ldow2014_paper_02.pdf
+	http://ceur-ws.org/Vol-1215/paper-05.pdf
+	http://ceur-ws.org/Vol-1303/paper_4.pdf
+	http://ceur-ws.org/Vol-1313/paper_11.pdf
+	http://ceur-ws.org/Vol-1313/paper_13.pdf
+	http://ceur-ws.org/Vol-1313/paper_14.pdf
+	http://ceur-ws.org/Vol-1313/paper_4.pdf
+	http://ceur-ws.org/Vol-1315/paper15.pdf
+	http://ceur-ws.org/Vol-1315/paper3.pdf
+	http://ceur-ws.org/Vol-1315-paper8.pdf
+	http://ceur-ws.org/Vol-1317-om2014_Tpaper5.pdf
+	http://ceur-ws.org/Vol-1317-om2014_poster3.pdf
+	http://ceur-ws.org/Vol-1317-om2014_poster4.pdf
+	http://ceur-ws.org/Vol-1317-om2014_poster8.pdf
+	http://ceur-ws.org/Vol-1319-morse14_paper_04.pdf
+	http://ceur-ws.org/Vol-1320/paper_25.pdf
+	http://ceur-ws.org/Vol-1405/paper-02.pdf
+	http://ceur-ws.org/Vol-1405/paper-03.pdf
+	http://ceur-ws.org/Vol-1405/paper-04.pdf
+	http://ceur-ws.org/Vol-1405/paper-07.pdf
+	http://ceur-ws.org/Vol-1504/uai2015aci_abstract2.pdf
+	http://ceur-ws.org/Vol-1531/paper2.pdf
+	http://ceur-ws.org/Vol-1531/paper4.pdf
+	http://ceur-ws.org/Vol-1531/paper8.pdf
+	http://ceur-ws.org/Vol-1554/PD_MoDELS_2015_paper_3.pdf
+	http://ceur-ws.org/Vol-1554/PD_MoDELS_2015_paper_5.pdf
+	http://ceur-ws.org/Vol-1554/PD_MoDELS_2015_paper_6.pdf
+	http://ceur-ws.org/Vol-1558/paper5.pdf
+	http://ceur-ws.org/Vol-1558/paper9.pdf
+	http://ceur-ws.org/Vol-1559/paper04.pdf
+	http://ceur-ws.org/Vol-1559/paper05.pdf
+	http://ceur-ws.org/Vol-1559/paper07.pdf
+	http://ceur-ws.org/Vol-1560/paper2.pdf
+	http://ceur-ws.org/Vol-1565/bmaw2015_paper4.pdf
+	http://ceur-ws.org/Vol-1565/bmaw2015_paper8.pdf
+	http://ceur-ws.org/Vol-1567/paper2.pdf
+
 
 
 ## Queries
