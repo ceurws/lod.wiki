@@ -2,6 +2,8 @@
 
 ## News ##
 
+**EVALUATION DATASET AVAILABLE!** Instructions for the final submission at: SemPub16_FinalSubmission
+
 **BEST-PERFORMING EVALUATION TOOL available on GitHub: [SemPubEvaluator](https://github.com/angelobo/SemPubEvaluator)**
 
 **Submission deadline extended to Thursday March 24th, 2016**  
