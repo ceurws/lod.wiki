@@ -132,8 +132,26 @@ For each query there is an entry in `QUERIES-LIST.csv` indicating the identifier
 
 ### Evalation dataset ED2
 
-PDF papers available in CEUR-WS.org.  Individual description given here; list of URLs for convenient one-time download below.
+The final evaluation will be performed by using [SemPubEvaluator](https://github.com/angelobo/SemPubEvaluator) on the set of 40 papers described below.
 
+We will use the following configuration file, with the full list of queries:
+
+https://github.com/angelobo/SemPubEvaluator/blob/master/data/SemPub2016/queries/Task2_queries_ED.csv
+
+*IMPORTANT*: participants are required to submit the set of .CSV files that will be evaluated against the golden standard. Please follow the same numbering scheme used in the queries configuration file.
+
+For instance:
+
+| QueryID | Natural language description                                                                 | Name of the submitted CSV file|
+|---------|----------------------------------------------------------------------------------------------|----------|
+| Q1.1    | Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1006/paper2.pdf | Q1.1.csv |
+
+For your convenience, the same data are provided in a format that can be used to generate automatically the expected output for each query:
+
+https://github.com/angelobo/SemPubEvaluator/blob/master/data/SemPub2016/queries/Task2_queries_ED_parameters.csv
+
+
+Individual links to the papers in ED are given here; list of URLs for convenient one-time download below.
 
 * http://ceur-ws.org/Vol-1006/paper2.pdf
 * http://ceur-ws.org/Vol-1044/paper-01.pdf
