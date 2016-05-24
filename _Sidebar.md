@@ -1,5 +1,7 @@
 [[SemPub Challenge 2016|SemPub2016]]
 
+[[Final Submission Rules | SemPub16_FinalSubmission]]
+
 [[Task1|SemPub16_Task1]]
 
 [[Task2|SemPub16_Task2]]
