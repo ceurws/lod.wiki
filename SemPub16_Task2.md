@@ -171,12 +171,12 @@ Individual links to the papers in ED are given here; list of URLs for convenient
 * http://ceur-ws.org/Vol-1313/paper_4.pdf
 * http://ceur-ws.org/Vol-1315/paper15.pdf
 * http://ceur-ws.org/Vol-1315/paper3.pdf
-* http://ceur-ws.org/Vol-1315-paper8.pdf
-* http://ceur-ws.org/Vol-1317-om2014_Tpaper5.pdf
-* http://ceur-ws.org/Vol-1317-om2014_poster3.pdf
-* http://ceur-ws.org/Vol-1317-om2014_poster4.pdf
-* http://ceur-ws.org/Vol-1317-om2014_poster8.pdf
-* http://ceur-ws.org/Vol-1319-morse14_paper_04.pdf
+* http://ceur-ws.org/Vol-1315/paper8.pdf
+* http://ceur-ws.org/Vol-1317/om2014_Tpaper5.pdf
+* http://ceur-ws.org/Vol-1317/om2014_poster3.pdf
+* http://ceur-ws.org/Vol-1317/om2014_poster4.pdf
+* http://ceur-ws.org/Vol-1317/om2014_poster8.pdf
+* http://ceur-ws.org/Vol-1319/morse14_paper_04.pdf
 * http://ceur-ws.org/Vol-1320/paper_25.pdf
 * http://ceur-ws.org/Vol-1405/paper-02.pdf
 * http://ceur-ws.org/Vol-1405/paper-03.pdf
@@ -214,12 +214,12 @@ List of URLs for one-time download:
 	http://ceur-ws.org/Vol-1313/paper_4.pdf
 	http://ceur-ws.org/Vol-1315/paper15.pdf
 	http://ceur-ws.org/Vol-1315/paper3.pdf
-	http://ceur-ws.org/Vol-1315-paper8.pdf
-	http://ceur-ws.org/Vol-1317-om2014_Tpaper5.pdf
-	http://ceur-ws.org/Vol-1317-om2014_poster3.pdf
-	http://ceur-ws.org/Vol-1317-om2014_poster4.pdf
-	http://ceur-ws.org/Vol-1317-om2014_poster8.pdf
-	http://ceur-ws.org/Vol-1319-morse14_paper_04.pdf
+	http://ceur-ws.org/Vol-1315/paper8.pdf
+	http://ceur-ws.org/Vol-1317/om2014_Tpaper5.pdf
+	http://ceur-ws.org/Vol-1317/om2014_poster3.pdf
+	http://ceur-ws.org/Vol-1317/om2014_poster4.pdf
+	http://ceur-ws.org/Vol-1317/om2014_poster8.pdf
+	http://ceur-ws.org/Vol-1319/morse14_paper_04.pdf
 	http://ceur-ws.org/Vol-1320/paper_25.pdf
 	http://ceur-ws.org/Vol-1405/paper-02.pdf
 	http://ceur-ws.org/Vol-1405/paper-03.pdf
