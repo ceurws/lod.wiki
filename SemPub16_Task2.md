@@ -134,9 +134,11 @@ For each query there is an entry in `QUERIES-LIST.csv` indicating the identifier
 
 The final evaluation will be performed by using [SemPubEvaluator](https://github.com/angelobo/SemPubEvaluator) on the set of 40 papers described below.
 
-We will use the following configuration file, with the full list of queries:
+We will use the following configuration file:
 
 https://github.com/angelobo/SemPubEvaluator/blob/master/data/SemPub2016/queries/Task2_queries_ED.csv
+
+It can be downloaded directly from the GitHub repository of the evaluation tool.
 
 *IMPORTANT*: participants are required to submit the set of .CSV files that will be evaluated against the golden standard. Please follow the same numbering scheme used in the queries configuration file.
 
@@ -146,10 +148,11 @@ For instance:
 |---------|----------------------------------------------------------------------------------------------|----------|
 | Q1.1    | Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1006/paper2.pdf | Q1.1.csv |
 
-For your convenience, the same data are provided in a format that can be used to generate automatically the expected output for each query:
+For your convenience, the same data are provided in a format that can be used to generate automatically the expected .csv output for each query:
 
 https://github.com/angelobo/SemPubEvaluator/blob/master/data/SemPub2016/queries/Task2_queries_ED_parameters.csv
 
+This file can be downloaded from the GitHub repository of the evaluation tool as well.
 
 Individual links to the papers in ED are given here; list of URLs for convenient one-time download below.
 
