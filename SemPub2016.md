@@ -2,7 +2,7 @@
 
 ## News ##
 
-**EVALUATION DATASET AVAILABLE!** Instructions for the final submission at: SemPub16_FinalSubmission
+**EVALUATION DATASET AVAILABLE!** Instructions for the final submission at: [[Final Submission Rules | SemPub16_FinalSubmission]]
 
 **BEST-PERFORMING EVALUATION TOOL available on GitHub: [SemPubEvaluator](https://github.com/angelobo/SemPubEvaluator)**
 
