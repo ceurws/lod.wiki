@@ -1,5 +1,21 @@
 # Semantic Publishing Challenge 2016
 
+
+## Winners ##
+
+The challenge is over and we are happy to announce the winners:
+
+**Task 2: Extraction of contextual information from PDF papers**
+
+_Best-performing approach_
+
+- _Information Extraction from PDF Sources based on Rule-based System_ using Integrated Formats by Riaz Ahmad, Muhammad Tanvir Afzal and Muhammad Abdul Qadir 
+
+_Most innovative approach_
+
+- _Reconstructing the Logical Structure of a Scientific Publication using Machine Learning_ by Stefan Klampfl and Roman Kern
+
+
 ## News ##
 
 **EVALUATION DATASET AVAILABLE!** Instructions for the final submission at: [[Final Submission Rules | SemPub16_FinalSubmission]]
