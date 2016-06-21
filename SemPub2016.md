@@ -9,7 +9,7 @@ The challenge is over and we are happy to announce the winners:
 
 _Best-performing approach_
 
-- _Information Extraction from PDF Sources based on Rule-based System_ using Integrated Formats by Riaz Ahmad, Muhammad Tanvir Afzal and Muhammad Abdul Qadir 
+- _Information Extraction from PDF Sources based on Rule-based System using Integrated Formats_ by Riaz Ahmad, Muhammad Tanvir Afzal and Muhammad Abdul Qadir 
 
 _Most innovative approach_
 
