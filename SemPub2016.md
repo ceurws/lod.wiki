@@ -7,7 +7,7 @@ The challenge is over and we are happy to announce the winners:
 
 **Task 2: Extraction of contextual information from PDF papers**
 
-_Best-performing approach_
+_Best-performing tool
 
 - _Information Extraction from PDF Sources based on Rule-based System using Integrated Formats_ by Riaz Ahmad, Muhammad Tanvir Afzal and Muhammad Abdul Qadir 
 
@@ -15,7 +15,9 @@ _Most innovative approach_
 
 - _Reconstructing the Logical Structure of a Scientific Publication using Machine Learning_ by Stefan Klampfl and Roman Kern
 
-### Best-performing tool: final results
+
+_Best-performing approach: final results_
+
 
 | Title                                                               | Authors| Precision|Recall|F-score|
 |---------|----------------------------------------------------------------------------------------------|----------|----------|----------|----------|
