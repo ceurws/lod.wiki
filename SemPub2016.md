@@ -16,7 +16,7 @@ _Most innovative approach_
 - _Reconstructing the Logical Structure of a Scientific Publication using Machine Learning_ by Stefan Klampfl and Roman Kern
 
 
-**Best-performing approach: final results**
+**Task 2 best-performing tool: final results**
 
 
 | Title                                                               | Authors| Precision|Recall|F-score|
