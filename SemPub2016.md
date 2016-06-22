@@ -18,6 +18,8 @@ _Most innovative approach_
 
 ## News ##
 
+**EVALUATION GOLDEN STANDARD AVAILABLE**: see the [SemPubEvaluator](https://github.com/angelobo/SemPubEvaluator)** repository on GitHub.
+
 **EVALUATION DATASET AVAILABLE!** Instructions for the final submission at: [[Final Submission Rules | SemPub16_FinalSubmission]]
 
 **BEST-PERFORMING EVALUATION TOOL available on GitHub: [SemPubEvaluator](https://github.com/angelobo/SemPubEvaluator)**
