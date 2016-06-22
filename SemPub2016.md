@@ -15,10 +15,21 @@ _Most innovative approach_
 
 - _Reconstructing the Logical Structure of a Scientific Publication using Machine Learning_ by Stefan Klampfl and Roman Kern
 
+### Best-performing tool: final results
+
+| ID | Title                                                               | Precision|Recall|F-score|
+|---------|----------------------------------------------------------------------------------------------|----------|----------|----------|
+| 4	| Information Extraction from PDF Sources based on Rule-based System using Integrated Formats  | 0.775 | 0.778 | 0.771 |
+| 6	| An Automatic Workflow for Formalization of Scholarly Articles' Structural and Semantic Elements | 0.64 | 0.629 | 0.632 |	
+| 1	| Reconstructing the Logical Structure of a Scientific Publication using Machine Learning  | 0.593 | 0.606 | 0.592 | 
+| 3	| ACM: Article Content Miner | 0.412 | 0.43 | 0.416 | 
+| 2	| Automatically Identify and Label Sections in Scientific Journals using Conditional Random Fields | 0.393 | 0.428 | 0.389 | 
+
+See the [SemPubEvaluator](https://github.com/angelobo/SemPubEvaluator) repository on GitHub to access the golden standard and to run the final evaluation on your data.
 
 ## News ##
 
-**EVALUATION GOLDEN STANDARD AVAILABLE**: see the [SemPubEvaluator](https://github.com/angelobo/SemPubEvaluator)** repository on GitHub.
+**EVALUATION GOLDEN STANDARD AVAILABLE**: See the [SemPubEvaluator](https://github.com/angelobo/SemPubEvaluator) repository on GitHub.
 
 **EVALUATION DATASET AVAILABLE!** Instructions for the final submission at: [[Final Submission Rules | SemPub16_FinalSubmission]]
 
