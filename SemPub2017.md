@@ -42,4 +42,4 @@ Participants are required to interlink the CEUR-WS.org linked dataset with relev
 * May 11, 2017: Publication of the evaluation dataset details
 * May 13, 2017: Results submission
 * May 30 - June 1: Challenge days
-*June 30, 2017: Camera ready paper for challenges post proceedings (12 pages document)
+* June 30, 2017: Camera ready paper for challenges post proceedings (12 pages document)
