@@ -2,6 +2,18 @@
 
 … co-located with: <a href="http://2017.eswc-conferences.org">Extended Semantic Web Conference 2017</a>.
 
+###IMPORTANT DATES
+* January 13, 2017: Publication of tasks, rules and queries description, and training dataset
+* January 31, 2017: Publication of the evaluation tool
+* March 10, 2017: Paper submission (5 page document)
+* April 7, 2017: Notification and invitation to submit task results    
+* April 7, 2017: Test data (and other participation tools) published
+* April 23, 2017: Conference camera-ready papers submission (5 page document)
+* May 11, 2017: Publication of the evaluation dataset details
+* May 13, 2017: Results submission
+* May 30 - June 1: Challenge days
+*June 30, 2017: Camera ready paper for challenges post proceedings (12 pages document)
+
 ### Motivation and objectives
 
 As in 2016, 2015 and 2014, the goal is to facilitate measuring the excellence of papers, people and scientific venues by data analysis. Instead of considering publication venues as single and independent units, we focus on their explicit and implicit connections, interlinking and evolution.  We achieve that thanks to the primary data source we are using, which is highly relevant for computer science: the CEUR-WS.org workshop proceedings, which have accumulated 1,800 proceedings volumes with around 30,000 papers over 20 years and thus covers the majority of workshops in computer science. We go beyond the tasks of the 2016 challenge in two ways: (1) refining and extending the set of quality-related data to be extracted and (2) linking and exploiting existing Linked Open Data sources about authors, publications, topics, events and communities. The best data produced in the 2017 challenge will be published at CEUR-WS.org or in a separate LOD, interlinked to the official CEUR-WS.org LOD and to the whole Linked Open Data Cloud.
