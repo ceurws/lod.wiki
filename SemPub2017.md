@@ -13,7 +13,7 @@ The Challenge is open to people from industry and academia with diverse expertis
 ### Tasks
 Our challenge invites submissions in one or more out of three tasks, which are independent from each other but are conceptually connected by taking into account increasingly more contextual information. Some tasks include sub-tasks but participants will compete in a task as a whole. They are encouraged to address all sub-tasks (even partially) to increase their chance to win.
 
-Further details about the organization are provided [[in the general rules page|SemPub16_GeneralRules]].
+Further details about the organization are provided [[in the general rules page|SemPub17_GeneralRules]].
 
 The Challenge will include three tasks:
 
