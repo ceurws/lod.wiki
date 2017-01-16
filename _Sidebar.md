@@ -1,19 +1,19 @@
-[[SemPub Challenge 2016|SemPub2016]]
+[[SemPub Challenge 2017|SemPub2017]]
 
 [[Final Submission Rules | SemPub16_FinalSubmission]]
 
-[[Task1|SemPub16_Task1]]
+[[Task1|SemPub17_Task1]]
 
-[[Task2|SemPub16_Task2]]
+[[Task2|SemPub17_Task2]]
 
-[[Task3|SemPub16_Task3]]
+[[Task3|SemPub17_Task3]]
 
-[[General Rules | SemPub16_GeneralRules]]
+[[General Rules | SemPub17_GeneralRules]]
 
-[[Task 1 Queries|SemPub16_QueriesTask1]]
+[[Task 1 Queries|SemPub17_QueriesTask1]]
 
-[[Task 2 Queries|SemPub16_QueriesTask2]]
+[[Task 2 Queries|SemPub17_QueriesTask2]]
 
-[[Task 3 Queries|SemPub16_QueriesTask3]]
+[[Task 3 Queries|SemPub17_QueriesTask3]]
 
 [[CfP|CfP]]
