@@ -1,18 +1,8 @@
 # Semantic Publishing Challenge 2017
 
 … co-located with: <a href="http://2017.eswc-conferences.org">Extended Semantic Web Conference 2017</a>.
-
-###IMPORTANT DATES
-* January 13, 2017: Publication of tasks, rules and queries description, and training dataset
-* January 31, 2017: Publication of the evaluation tool
+###Latest News
 * March 10, 2017: Paper submission (5 page document)
-* April 7, 2017: Notification and invitation to submit task results    
-* April 7, 2017: Test data (and other participation tools) published
-* April 23, 2017: Conference camera-ready papers submission (5 page document)
-* May 11, 2017: Publication of the evaluation dataset details
-* May 13, 2017: Results submission
-* May 30 - June 1: Challenge days
-*June 30, 2017: Camera ready paper for challenges post proceedings (12 pages document)
 
 ### Motivation and objectives
 
@@ -40,3 +30,16 @@ Participants are required to extract information from the textual content of the
 **[[Task 3: Interlinking|SemPub17_Task3]]**
 
 Participants are required to interlink the CEUR-WS.org linked dataset with relevant datasets already existing in the LOD Cloud. Task 3 can be accomplished as an entity interlinking/instance matching task that aims to address both interlinking data from the output of the other tasks as well as interlinking the CEUR-WS.org linked dataset – as produced in previous editions of this challenge – to external datasets. Moreover, as triples are generated from different sources and due to different activities, tracking provenance information becomes increasingly important.
+
+
+###IMPORTANT DATES
+* January 13, 2017: Publication of tasks, rules and queries description, and training dataset
+* January 31, 2017: Publication of the evaluation tool
+* March 10, 2017: Paper submission (5 page document)
+* April 7, 2017: Notification and invitation to submit task results    
+* April 7, 2017: Test data (and other participation tools) published
+* April 23, 2017: Conference camera-ready papers submission (5 page document)
+* May 11, 2017: Publication of the evaluation dataset details
+* May 13, 2017: Results submission
+* May 30 - June 1: Challenge days
+*June 30, 2017: Camera ready paper for challenges post proceedings (12 pages document)
