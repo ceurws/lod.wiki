@@ -1,7 +1,5 @@
 [[SemPub Challenge 2017|SemPub2017]]
 
-[[Final Submission Rules | SemPub17_FinalSubmission]]
-
 [[Task1|SemPub17_Task1]]
 
 [[Task2|SemPub17_Task2]]
