@@ -436,6 +436,7 @@ Punctuation, spaces, prepositions and articles in these values will be normalize
 						
 Further notes: 
 * projects are identified by their name. If the paper mentions both the name and the EU agreement number, it is enough to include the name. 
+* if the paper mentions both the long name of the project and the short one, for instance in parentheses, the short one should be used
 * if the paper only mentions the number of the project, with no information about the name, the number must be included
 * the name of the project must be included without the string 'project'	
 		
