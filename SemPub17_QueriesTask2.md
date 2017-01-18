@@ -171,24 +171,25 @@ material-url
 ## Query Q2.4: Sections
 **Query:** _Identify the titles of the first-level sections of the paper X._
 
-This year we would like to go deeper into the content of the papers. As first step, participants are required to extract the titles of the first-level sections of each paper. Though nested levels would be equally interesting, we limit the analysis to the main level only.
+As last year, we would like to go deeper into the content and the organization of the papers. As first step, participants are required to extract the titles of the first-level sections of each paper. Though nested levels would be equally interesting, we limit the analysis to the main level only.
 
 Sections must be represented as resources in the produced dataset identified by the <tt>section-iri</tt> value.
 		
-Section titles can be in lowercase or uppercase (they will be normalized during the evaluation).		
+Section titles can be in lowercase or uppercase or capitalized (they will be normalized during the evaluation).		
 For the sake of simplicity, subscript or superscript text in titles has to be treated as normal text.
 		
-Participants are also required to identify the number of each section, **even if the sections are not numbered in the original PDF source**. 
+Participants are also required to identify the number of each section, **as it appears in the paper**. 
 		
-The numbering has to start from 1. The representation has to use arabic numerals, even if the original paper used roman numerals or letters.
+If a section is not numbered an empty value should be returned.
+
+If the numbering is not correct, it should be returned 'as is'.
 		
 **Important.** The following rules apply to special sections:
-* Abstracts must NOT be included in the output, unless the paper is abstract-only; in that case, the output has to indicate one section titled 'Abstract' and numbered '1'
-* The Reference section must be included in the output. For uniformity, it must be numbered even if it was not numbered in the original PDF source
+* Abstracts must NOT be included in the output, unless the paper is abstract-only; 
+* The Reference section must be included in the output. It might be numbered or not.
 * Acknowledgements sections must be identified as separate sections
-   * for uniformity, these must be numbered even if they were not numbered in the original PDF source
    * acknowledgements must be considered as separate sections even if they are just formatted as special paragraphs at the end of the paper; instead, if the acknowledgments are in a footnote or in the main text of the paper they are not relevant for the purposes of this task.
-
+* Appendixes must be considered sections too, and included in the output if present in the input paper.
 	
 During the evaluation process, section titles will be normalized in lowercase; spaces, punctuations and special characters will be stripped.
 		
