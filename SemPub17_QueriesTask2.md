@@ -262,7 +262,7 @@ Participants are also required to identify the number of each table.
 
 **Important.** Caption labels, such as 'Table', 'Tab.', etc., must not be part of the number (which is an integer value).
 		 
-The numbering has to start from 1. The representation has to use arabic numerals, even if the original paper used roman numerals or letters.
+The representation has to use arabic numerals, even if the original paper used roman numerals or letters.
 		
 During the evaluation process, captions will be normalized in lowercase; spaces, punctuations and special characters will be stripped.
 
@@ -321,7 +321,7 @@ Participants are also required to identify the number of each figure.
 		
 **Important.** Caption labels, such as 'Figure', 'Fig.', etc., must not be part of the number (which is an integer value). The number of each image has to match its position in the paper.
 		 
-The numbering has to start from 1. The representation has to use arabic numerals, even if the original paper used roman numerals or letters.
+The representation has to use arabic numerals, even if the original paper used roman numerals or letters.
 		
 During the evaluation process, captions will be normalized in lowercase; spaces, punctuations and special characters will be stripped.
 
