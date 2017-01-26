@@ -321,22 +321,29 @@ figure-iri, figure-number, figure-caption
 **Query:** _Identify the footnotes in the paper X._
 
 Participants are required to extract the footnotes from the paper. For each footnote, they are required to extract:
-* the footnote marker: the symbol used to identify the footnote in the text (usually a superscripted number)
-* the footnote body: the actual content of the footnote
-* the footnote sentence: the sentence the footnote is referred from. 
+* the footnote marker: the symbol used to identify the footnote in the text, usually a superscripted number
+* the footnote body: the actual content of the footnote (without the footnote marker)
+* the footnote sentence: the sentence the footnote is referred from (after some normalization of the footnote marker) 
 
-The footnote sentence should be extracted as follows:
-* the footnote marker should be substituted with the sequence of characters '******'; footnote markers pointing to other footnotes should be removed
-* if the footnote marker is in a paragraph only the sentence (bounded by '.') should be extracted. The rest of the paragraph is not relevant
+The footnote sentence should be extracted and rebuilt as follows:
+* the footnote marker should be substituted with the sequence of characters '******'; footnote markers for other footnotes should be removed from the sentence
+* if the footnote marker is in a paragraph, only the sentence including the marker should be extracted. The sentence is considered as bounded by '.', for the sake of simplicity. The rest of the paragraph is not relevant
+* if the footnote sentence spans two pages, it should be rebuilt completely (merging the content from the two pages)
+* if the footnote marker is in a sentence within parentheses, only that sentence should be extracted
 * if the footnote marker is in a list item, only the content of that list item should be extracted
 * if the footnote marker is in a table cell, only the content of that cell should be extracted
 
 Footnotes must be represented as resources in the produced dataset identified by the <tt>footnote-iri</tt> value.
 
-The countent can be in lowercase or uppercase (it will be normalized during the evaluation). Punctuation and spaces will be normalized during the evaluation process too.
+The content can be in lowercase or uppercase (it will be normalized during the evaluation). Punctuation and spaces will be normalized during the evaluation process too.
+
+Footnotes used for authors should NOT be considered for this query.
 
 Further notes:
 * footnote markers should be reported as normal text, instead of superscript (even if it was originally formatted as superscript)
+* if a footnote is referred many times in the paper, only the first occurrence should be considered
+* links within footnotes should be considered as plain text
+* references within footnotes should be considered as plain text
 
 		
 **Expected output format (CSV):**
@@ -371,6 +378,15 @@ footnote-iri, footnote-marker, footnote-body, sentence-with-footnote
 </pre>
 
 
+
+**Query Q7.37:** _Identify the footnotes in the paper http://ceur-ws.org/Vol-1766/om2016_poster2.pdf_
+
+<pre>
+footnote-iri, footnote-marker, footnote-body, sentence-with-footnote
+&lt;http://ceur-ws.org/footnote/vol-1766-om2016_poster2_footnote3&gt;, &quot;3&quot;, &quot;http://oaei.ontologymatching.org/&quot;, &quot;As this field has solid tools and benchmarks******, we design a framework that provides the required input to any ontology matching tool, resulting in Web table annotations.&quot;
+&lt;http://ceur-ws.org/footnote/vol-1766-om2016_poster2_footnote4&gt;, &quot;4&quot;, &quot;http://webdatacommons.org/webtables/goldstandard.html&quot;, &quot;We evaluate our approach using the instance mappings of the T2D gold standard****** and LogMap [5], one of the most efficient ontology matching tools [3].&quot;
+&lt;http://ceur-ws.org/footnote/vol-1766-om2016_poster2_footnote5&gt;, &quot;5&quot;, &quot;http://wiki.dbpedia.org/projects/dbpedia-lookup&quot;, &quot;For each entity label in our table, we use top-1 DBpedia lookup****** result as annotation.&quot;
+</pre>
 		
 ## Query Q2.8: EU projects
 
