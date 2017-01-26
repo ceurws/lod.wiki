@@ -418,34 +418,13 @@ project-iri, project-name
 Some examples of output are shown below, others can be found in the training dataset files.
 
 
-**Query Q8.3:** _Identify the EU project(s) that supported the research presented in the paper http://ceur-ws.org/Vol-1518/paper3.pdf (or part of it)_
+**Query Q8.10:** _Identify the EU project(s) that supported the research presented in the paper http://ceur-ws.org/Vol-1123/paper4.pdf (or part of it)_
 
 <pre>
 project-iri, project-name
-&lt;http://ceur-ws.org/project/open-discovery-space&gt;, &quot;Open Discovery Space&quot;
+&lt;http://ceur-ws.org/project/smartagrifood&gt;, &quot;SmartAgriFood&quot;
+&lt;http://ceur-ws.org/project/fispace&gt;, &quot;FISpace&quot;
 </pre>
 
 
-**Query Q8.42:** _Identify the EU project(s) that supported the research presented in the paper http://ceur-ws.org/Vol-1320/paper_7.pdf (or part of it)_
 
-<pre>
-project-iri, project-name
-&lt;http://ceur-ws.org/project/linked2safety&gt;, &quot;Linked2Safety&quot;
-&lt;http://ceur-ws.org/project/geoknow&gt;, &quot;GeoKnow&quot;
-</pre>
-
-
-**Query Q8.45:** _Identify the EU project(s) that supported the research presented in the paper http://ceur-ws.org/Vol-1320/paper_31.pdf (or part of it)_
-
-<pre>
-project-iri, project-name
-&lt;http://ceur-ws.org/project/optique&gt;, &quot;OPTIQUE&quot;
-</pre>
-
-
-**Query Q8.37:** _Identify the EU project(s) that supported the research presented in the paper http://ceur-ws.org/Vol-1309/paper2.pdf_
-
-<pre>
-project-iri, project-name
-&lt;http://ceur-ws.org/project/246016&gt;, &quot;246016&quot;
-</pre>
