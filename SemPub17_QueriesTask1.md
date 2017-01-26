@@ -22,6 +22,6 @@ dataset-iri, subject
 
 ### Examples in TD
 
+Some examples of output are shown below, others can be found in the training dataset files.
 DBpedia subset, 9.5
 GeoNames, 7.48
-Some examples of output are shown below, others can be found in the training dataset files.
