@@ -13,5 +13,3 @@
 [[Task 2 Queries|SemPub17_QueriesTask2]]
 
 [[Task 3 Queries|SemPub17_QueriesTask3]]
-
-[[CfP|CfP]]
