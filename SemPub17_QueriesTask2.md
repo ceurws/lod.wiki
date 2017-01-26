@@ -105,24 +105,6 @@ country-iri, country-fullname
 </pre>
 
 
-**Query Q2.17:** _Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1500/paper1.pdf_
-
-<pre>
-country-iri, country-fullname
-&lt;http://ceur-ws.org/country/canada&gt;, &quot;Canada&quot;
-</pre>
-
-
-**Query Q2.20:** _Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1500/paper4.pdf_
-
-<pre>
-country-iri, country-fullname
-&lt;http://ceur-ws.org/country/canada&gt;, &quot;Canada&quot;
-&lt;http://ceur-ws.org/country/united-kingdom&gt;, &quot;United Kingdom&quot;
-</pre>
-
-
-
 ## Query Q2.3: Supplementary material
 **Query:** _Identify the supplementary material(s) for the paper X_
 
@@ -132,7 +114,7 @@ Participants are required to identify these links in the paper and to extract th
 		
 **Important.** The following data are NOT required to be extracted and included in the output:
 * technical reports and extended versions of the papers
-* external datasets which are mentioned in a paper but exist independenly from that paper. Datasets should be only considered if they are explicitly mentioned as supplementary material
+* external datasets which are mentioned in a paper but exist independently from that paper. Datasets should be only considered if they are explicitly mentioned as supplementary material
 * existing software, libraries, APIs and technologies used to develop a system
 		
 To avoid confusion, the web site of the system (or model, ontology, prototype, etc.) is instead considered as supplementary material for the purposes of this task.
@@ -151,20 +133,20 @@ material-url
 Some examples of output are shown below, others can be found in the training dataset files.
 
 
-**Query Q3.15:** _Identify the supplementary material(s) for the paper http://ceur-ws.org/Vol-1521/paper6.pdf_
+**Query Q3.13:** _Identify the supplementary material(s) for the paper http://ceur-ws.org/Vol-1522/Badreddin2015HuFaMo.pdf_
 
 <pre>
 material-url
-&quot;https://github.com/avijit1990&quot;^^xsd:anyURI
-&quot;https://github.com/rishabhmisra&quot;^^xsd:anyURI
+&quot;https://zenodo.org/record/20367?ln=en#.Veuv5dNViFI&quot;^^xsd:anyURI
 </pre>
 
 
-**Query Q3.26:** _Identify the supplementary material(s) for the paper https://trac.cs.upb.de/mechatronicuml/wiki/PaperModevva2015_
+**Query Q3.19:** _Identify the supplementary material(s) for the paper http://ceur-ws.org/Vol-1758/paper3.pdf_
 
 <pre>
 material-url
-&quot;https://trac.cs.upb.de/mechatronicuml/wiki/PaperModevva2015&quot;^^xsd:anyURI
+&quot;http://github.com/georghinkel/TTC2016CRA&quot;^^xsd:anyURI
+&quot;http://is.ieis.tue.nl/staff/pvgorp/share/?page=ConfigureNewSession&vdi=XP-TUe_TTC16_NMF.vdi&quot;^^xsd:anyURI
 </pre>
 
 
@@ -209,46 +191,33 @@ section-iri, section-number, section-title
 Some examples of output are shown below, others can be found in the training dataset files.
 
 
-**Query Q4.1:** _Identify the first-level sections of the paper http://ceur-ws.org/Vol-1518/paper1.pdf_
+**Query Q4.1:** _Identify the first-level sections of the paper http://ceur-ws.org/Vol-1006/paper2.pdf_
 
 <pre>
 section-iri, section-number, section-title
-&lt;http://ceur-ws.org/section/vol-1518-paper1_sec1&gt;, &quot;1&quot;^^xsd:integer, &quot;INTRODUCTION&quot;
-&lt;http://ceur-ws.org/section/vol-1518-paper1_sec2&gt;, &quot;2&quot;^^xsd:integer, &quot;PREDICTING ACADEMIC RISK&quot;
-&lt;http://ceur-ws.org/section/vol-1518-paper1_sec3&gt;, &quot;3&quot;^^xsd:integer, &quot;VISUALIZING UNCERTAINTY&quot;
-&lt;http://ceur-ws.org/section/vol-1518-paper1_sec4&gt;, &quot;4&quot;^^xsd:integer, &quot;CASE-STUDY: RISK TO FAIL&quot;
-&lt;http://ceur-ws.org/section/vol-1518-paper1_sec5&gt;, &quot;5&quot;^^xsd:integer, &quot;CONCLUSIONS AND FURTHER WORK&quot;
-&lt;http://ceur-ws.org/section/vol-1518-paper1_sec6&gt;, &quot;6&quot;^^xsd:integer, &quot;ACKNOWLEDGMENTS&quot;
-&lt;http://ceur-ws.org/section/vol-1518-paper1_sec7&gt;, &quot;7&quot;^^xsd:integer, &quot;REFERENCES&quot;
+&lt;http://ceur-ws.org/section/vol-1006-paper2_sec1&gt;, &quot;1&quot;^^xsd:integer, &quot;Introduction&quot;
+&lt;http://ceur-ws.org/section/vol-1006-paper2_sec2&gt;, &quot;2&quot;^^xsd:integer, &quot;Related Work&quot;
+&lt;http://ceur-ws.org/section/vol-1006-paper2_sec3&gt;, &quot;3&quot;^^xsd:integer, &quot;ICMM for Collaborative Innovation Governance&quot;
+&lt;http://ceur-ws.org/section/vol-1006-paper2_sec4&gt;, &quot;4&quot;^^xsd:integer, &quot;Limitation and Outlook&quot;
+&lt;http://ceur-ws.org/section/vol-1006-paper2_secnonum_1&gt;, , &quot;Acknowledgment&quot;
+&lt;http://ceur-ws.org/section/vol-1006-paper2_secnonum_2&gt;, , &quot;References&quot;
+
 </pre>
 
 
-**Query Q4.10:** _Identify the first-level sections of the paper http://ceur-ws.org/Vol-1521/paper1.pdf_
+**Query Q4.5:** _Identify the first-level sections of the paper http://ceur-ws.org/Vol-1405/paper-02.pdf_
 
 <pre>
 section-iri, section-number, section-title
-&lt;http://ceur-ws.org/section/vol-1521-paper1_sec1&gt;, &quot;1&quot;^^xsd:integer, &quot;Abstract&quot;
+&lt;http://ceur-ws.org/section/vol-1405-paper-02_sec1&gt;, &quot;1&quot;^^xsd:integer, &quot;INTRODUCTION&quot;
+&lt;http://ceur-ws.org/section/vol-1405-paper-02_sec2&gt;, &quot;2&quot;^^xsd:integer, &quot;RECOMMENDATION MODELS&quot;
+&lt;http://ceur-ws.org/section/vol-1405-paper-02_sec3&gt;, &quot;3&quot;^^xsd:integer, &quot;EXPERIMENTAL EVALUATION&quot;
+&lt;http://ceur-ws.org/section/vol-1405-paper-02_sec4&gt;, &quot;4&quot;^^xsd:integer, &quot;CONCLUSIONS&quot;
+&lt;http://ceur-ws.org/section/vol-1405-paper-02_sec5&gt;, &quot;5&quot;^^xsd:integer, &quot;ACKNOWLEDGEMENTS&quot;
+&lt;http://ceur-ws.org/section/vol-1405-paper-02_sec6&gt;, &quot;6&quot;^^xsd:integer, &quot;REFERENCES&quot;
 </pre>
 
 
-**Query Q4.44:** _Identify the first-level sections of the paper http://ceur-ws.org/Vol-1320/paper_22.pdf_
-
-<pre>
-section-iri, section-number, section-title
-&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec1&gt;, &quot;1&quot;^^xsd:integer, &quot;Introduction&quot;
-&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec2&gt;, &quot;2&quot;^^xsd:integer, &quot;Backgrounds&quot;
-&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec3&gt;, &quot;3&quot;^^xsd:integer, &quot;Material and Methods&quot;
-&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec4&gt;, &quot;4&quot;^^xsd:integer, &quot;Results&quot;
-&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec5&gt;, &quot;5&quot;^^xsd:integer, &quot;Discussion&quot;
-&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec6&gt;, &quot;6&quot;^^xsd:integer, &quot;Conclusion&quot;
-&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec7&gt;, &quot;7&quot;^^xsd:integer, &quot;Authors&rsquo; contributions&quot;
-&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec8&gt;, &quot;8&quot;^^xsd:integer, &quot;Acknowledgements&quot;
-&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec9&gt;, &quot;9&quot;^^xsd:integer, &quot;Conflict of Interest&quot;
-&lt;http://ceur-ws.org/section/vol-1320-paper_22_sec10&gt;, &quot;10&quot;^^xsd:integer, &quot;References&quot;
-</pre>
-
-
-		
 ## Query Q2.5: Tables
 **Query:** _Identify the captions of the tables in the paper X_
 	
