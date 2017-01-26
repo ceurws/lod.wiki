@@ -22,9 +22,89 @@ Datasets can be downloaded here:
 
 PDF papers available in CEUR-WS.org.  Individual description given here; list of URLs for convenient one-time download below.
 
+* http://ceur-ws.org/Vol-1006/paper2.pdf 
+* http://ceur-ws.org/Vol-1116/paper6.pdf 
+* http://ceur-ws.org/Vol-1116/paper7.pdf 
+* http://ceur-ws.org/Vol-1116/paper8.pdf 
+* http://ceur-ws.org/Vol-1123/paper4.pdf 
+* http://ceur-ws.org/Vol-1123/paper5.pdf 
+* http://ceur-ws.org/Vol-1184/ldow2014_paper_02.pdf 
+* http://ceur-ws.org/Vol-1184/ldow2014_paper_05.pdf 
+* http://ceur-ws.org/Vol-1313/paper_14.pdf 
+* http://ceur-ws.org/Vol-1315/paper15.pdf 
+* http://ceur-ws.org/Vol-1320/paper_25.pdf 
+* http://ceur-ws.org/Vol-1324/paper_10.pdf 
+* http://ceur-ws.org/Vol-1324/paper_4.pdf 
+* http://ceur-ws.org/Vol-1405/paper-02.pdf 
+* http://ceur-ws.org/Vol-1405/paper-06.pdf 
+* http://ceur-ws.org/Vol-1500/paper3.pdf 
+* http://ceur-ws.org/Vol-1503/01_pap_batot.pdf 
+* http://ceur-ws.org/Vol-1503/06_pap_rosa.pdf 
+* http://ceur-ws.org/Vol-1522/Badreddin2015HuFaMo.pdf 
+* http://ceur-ws.org/Vol-1522/Liebel2015HuFaMo.pdf 
+* http://ceur-ws.org/Vol-1531/paper8.pdf 
+* http://ceur-ws.org/Vol-1746/paper-11.pdf 
+* http://ceur-ws.org/Vol-1746/paper-13.pdf 
+* http://ceur-ws.org/Vol-1749/paper_006.pdf 
+* http://ceur-ws.org/Vol-1749/paper_008.pdf 
+* http://ceur-ws.org/Vol-1751/AICS_2016_paper_12.pdf 
+* http://ceur-ws.org/Vol-1751/AICS_2016_paper_15.pdf 
+* http://ceur-ws.org/Vol-1751/AICS_2016_paper_30.pdf 
+* http://ceur-ws.org/Vol-1755/160-168.pdf 
+* http://ceur-ws.org/Vol-1755/79-84.pdf 
+* http://ceur-ws.org/Vol-1758/paper1.pdf 
+* http://ceur-ws.org/Vol-1758/paper3.pdf 
+* http://ceur-ws.org/Vol-1760/paper1.pdf 
+* http://ceur-ws.org/Vol-1760/paper6.pdf 
+* http://ceur-ws.org/Vol-1766/om2016_poster2.pdf 
+* http://ceur-ws.org/Vol-1766/om2016_poster4.pdf 
+* http://ceur-ws.org/Vol-1769/paper01.pdf 
+* http://ceur-ws.org/Vol-1769/paper09.pdf 
+* http://ceur-ws.org/Vol-1771/paper13.pdf 
+* http://ceur-ws.org/Vol-1771/paper3.pdf 
 
 List of URLs for one-time download:
 
+	http://ceur-ws.org/Vol-1006/paper2.pdf 
+	http://ceur-ws.org/Vol-1116/paper6.pdf 
+	http://ceur-ws.org/Vol-1116/paper7.pdf 
+	http://ceur-ws.org/Vol-1116/paper8.pdf 
+	http://ceur-ws.org/Vol-1123/paper4.pdf 
+	http://ceur-ws.org/Vol-1123/paper5.pdf 
+	http://ceur-ws.org/Vol-1184/ldow2014_paper_02.pdf 
+	http://ceur-ws.org/Vol-1184/ldow2014_paper_05.pdf 
+	http://ceur-ws.org/Vol-1313/paper_14.pdf 
+	http://ceur-ws.org/Vol-1315/paper15.pdf 
+	http://ceur-ws.org/Vol-1320/paper_25.pdf 
+	http://ceur-ws.org/Vol-1324/paper_10.pdf 
+	http://ceur-ws.org/Vol-1324/paper_4.pdf 
+	http://ceur-ws.org/Vol-1405/paper-02.pdf 
+	http://ceur-ws.org/Vol-1405/paper-06.pdf 
+	http://ceur-ws.org/Vol-1500/paper3.pdf 
+	http://ceur-ws.org/Vol-1503/01_pap_batot.pdf 
+	http://ceur-ws.org/Vol-1503/06_pap_rosa.pdf 
+	http://ceur-ws.org/Vol-1522/Badreddin2015HuFaMo.pdf 
+	http://ceur-ws.org/Vol-1522/Liebel2015HuFaMo.pdf 
+	http://ceur-ws.org/Vol-1531/paper8.pdf 
+	http://ceur-ws.org/Vol-1746/paper-11.pdf 
+	http://ceur-ws.org/Vol-1746/paper-13.pdf 
+	http://ceur-ws.org/Vol-1749/paper_006.pdf 
+	http://ceur-ws.org/Vol-1749/paper_008.pdf 
+	http://ceur-ws.org/Vol-1751/AICS_2016_paper_12.pdf 
+	http://ceur-ws.org/Vol-1751/AICS_2016_paper_15.pdf 
+	http://ceur-ws.org/Vol-1751/AICS_2016_paper_30.pdf 
+	http://ceur-ws.org/Vol-1755/160-168.pdf 
+	http://ceur-ws.org/Vol-1755/79-84.pdf 
+	http://ceur-ws.org/Vol-1758/paper1.pdf 
+	http://ceur-ws.org/Vol-1758/paper3.pdf 
+	http://ceur-ws.org/Vol-1760/paper1.pdf 
+	http://ceur-ws.org/Vol-1760/paper6.pdf 
+	http://ceur-ws.org/Vol-1766/om2016_poster2.pdf 
+	http://ceur-ws.org/Vol-1766/om2016_poster4.pdf 
+	http://ceur-ws.org/Vol-1769/paper01.pdf 
+	http://ceur-ws.org/Vol-1769/paper09.pdf 
+	http://ceur-ws.org/Vol-1771/paper13.pdf 
+	http://ceur-ws.org/Vol-1771/paper3.pdf 
    
 ### Expected output on TD2
 	
