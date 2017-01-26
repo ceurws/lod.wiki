@@ -60,11 +60,11 @@ affiliation-iri, affiliation-fullname, author-iri, author-fullname
 Some examples of output are shown below, others can be found in the training dataset files.
 
 
-**Query Q1.1:** _Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1518/paper1.pdf_
+**Query Q1.3:** _Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1531/paper8.pdf_
 
 <pre>
 affiliation-iri, affiliation-fullname, author-iri, author-fullname
-&lt;http://ceur-ws.org/affiliation/escuela-superior-politecnica-del-litoral&gt;, &quot;Escuela Superior Polit&eacute;cnica del Litoral&quot;, &lt;http://ceur-ws.org/author/xavier-ochoa&gt;, &quot;Xavier Ochoa&quot;
+&lt;http://ceur-ws.org/affiliation/department-of-systems-and-computer-engineering-carleton-university&gt;, &quot;Department of Systems and Computer Engineering Carleton University&quot;, &lt;http://ceur-ws.org/author/adnan-faisal&gt;, &quot;Adnan Faisal&quot;
 </pre>
 
 
@@ -95,12 +95,13 @@ country-iri, country-fullname
 Some examples of output are shown below, others can be found in the training dataset files.
 
 
-**Query Q2.3:** _Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1518/paper3.pdf_
+**Query Q2.13:** _Identify the countries of the affiliations of the authors in the paper http://ceur-ws.org/Vol-1522/Badreddin2015HuFaMo.pdf_
 
 <pre>
 country-iri, country-fullname
-&lt;http://ceur-ws.org/country/germany&gt;, &quot;Germany&quot;
-&lt;http://ceur-ws.org/country/the-netherlands&gt;, &quot;The Netherlands&quot;
+&lt;http://ceur-ws.org/country/usa&gt;, &quot;U.S.A.&quot;
+&lt;http://ceur-ws.org/country/israel&gt;, &quot;Israel&quot;
+&lt;http://ceur-ws.org/country/canada&gt;, &quot;Canada&quot;
 </pre>
 
 
