@@ -1,3 +1,78 @@
-** Interlinking**
+# Task 3
 
-Participants are required to interlink the CEUR-WS.org linked dataset with relevant datasets already existing in the LOD Cloud. Task 3 can be accomplished as an entity interlinking/instance matching task that aims to address both interlinking data from the output of the other tasks as well as interlinking the CEUR-WS.org linked dataset – as produced in previous editions of this challenge – to external datasets. Moreover, as triples are generated from different sources and due to different activities, tracking provenance information becomes increasingly important.
+… of the [[Semantic Publishing Challenge 2017|SemPub2017]].
+
+## Motivation
+
+Information about workshops, their proceedings and conferences, as well as their papers and their authors published in CEUR-WS.org might exist in other datasets, too. 
+Our goal is to interlink such entities with the same entities as they appear in other datasets.
+
+Persons acting e.g as authors of a publication or editors of a workshop, and their affiliations might already appear on other datasets of LOD, e.g. DBLP. 
+Similarly, events, as conferences and workshops, might also appear on the aforementioned datasets or at COLINDA and their venue at DBpedia. 
+All those entities should be identified and interlinked.
+
+This way, the knowledge regarding CEUR-WS proceedings is extended beyond the dataset's boundaries.
+Participants are required to identify the entities that appear in CEUR-WS dataset in other datasets too and interlink the CEUR-WS.org linked dataset with relevant datasets already existing at the Linked Open Data cloud. 
+Moreover, as triples are generated from different sources and due to different activities, tracking provenance information becomes increasingly important.
+
+## Training Datasets
+
+The input datasets consists of a set of datasets, taken from the Linked Open Data cloud and interlinked with the CEUR-WS dataset.
+
+#### CEUR-WS
+
+Metadata about CEUR-WS.org Workshop Proceedings
+
+homepage: http://ceur-ws.org/ 
+
+data dump: [CEUR-Task-1](http://rml.io/data/SPC2016/CEUR-WS/CEUR-WStask1.rdf.gz), [CEUR-Task-2](http://rml.io/data/SPC2016/CEUR-WS/CEUR-WStask2.rdf.gz)
+
+Triple Pattern Fragments: http://data.linkeddatafragments.org/ceur-ws
+
+#### COLINDA
+
+Metadata about events announced at Eventseer and WikiCfP
+
+homepage: http://www.colinda.org/
+
+data dump: https://github.com/ceurws/lod/blob/master/data/colinda.nt
+
+endpoint: http://data.colinda.org/endpoint.html
+
+Triple Pattern Fragments: http://data.linkeddatafragments.org/colinda
+
+#### DBLP
+
+Metadata about Computer Science publications in the DBLP collection
+
+homepage: http://dblp.l3s.de/dblp++.php
+
+data dump: http://dblp.l3s.de/dblp.rdf.gz
+
+endpoint: http://dblp.l3s.de/d2r/sparql 
+
+Triple Pattern Fragments: http://data.linkeddatafragments.org/dblp 
+
+#### Scholarly data
+
+Scholarlydata dataset is a refactoring of the Semantic Web Dog Food (SWDF)
+
+homepage: http://www.scholarlydata.org/
+data dump: 
+http://www.scholarlydata.org/dumps/workshops/simple/ AND http://www.scholarlydata.org/dumps/conferences/simple/ 
+
+endpoint: http://www.scholarlydata.org/sparql/
+
+Triple Pattern Fragments: http://data.linkeddatafragments.org/scholarlydata
+
+#### Springer LD
+
+Metadata about conference proceedings published at Springer
+
+homepage: http://lod.springer.com
+
+data dump: http://lod.springer.com/data/dump/lodspringerdump-20170101060027728.zip
+
+endpoint: http://lod.springer.com/sparql
+
+Triple Pattern Fragments: http://data.linkeddatafragments.org/springer
