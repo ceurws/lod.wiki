@@ -251,29 +251,16 @@ table-iri, table-number, table-caption
 Some examples of output are shown below, others can be found in the training dataset files.
 
 
-**Query Q5.2:** _Identify the captions of the tables in the paper http://ceur-ws.org/Vol-1518/paper2.pdf_
+**Query Q5.6:** _Identify the captions of the tables in the paper http://ceur-ws.org/Vol-1500/paper3.pdf_
 
 <pre>
 table-iri, table-number, table-caption
-&lt;http://ceur-ws.org/table/vol-1518-paper2_tab1&gt;, &quot;1&quot;^^xsd:integer, &quot;Top 10 candidate summary sentences for Example 1&quot;
-&lt;http://ceur-ws.org/table/vol-1518-paper2_tab2&gt;, &quot;2&quot;^^xsd:integer, &quot;Top 10 candidate summary sentences for Example 2&quot;
+&lt;http://ceur-ws.org/table/vol-1500-paper3_tab1&gt;, &quot;1&quot;^^xsd:integer, &quot;GQM model for evaluating systems according to our proposed benchmark criteria.&quot;
+&lt;http://ceur-ws.org/table/vol-1500-paper3_tab2&gt;, &quot;2&quot;^^xsd:integer, &quot;Results of our manual and example implementations for the metrics defined as benchmark.&quot;
+&lt;http://ceur-ws.org/table/vol-1500-paper3_tab3&gt;, &quot;3&quot;^^xsd:integer, &quot;Rounded average execution times of the benchmarking example.&quot;
 </pre>
 
-
-**Query Q5.11:** _Identify the captions of the tables in the paper http://ceur-ws.org/Vol-1521/paper2.pdf_
-
-<pre>
-table-iri, table-number, table-caption
-&lt;http://ceur-ws.org/table/vol-1521-paper2_tab1&gt;, &quot;1&quot;^^xsd:integer, &quot;Number Of Named Entities Per Each Type In NER Data Sets&quot;
-&lt;http://ceur-ws.org/table/vol-1521-paper2_tab2&gt;, &quot;2&quot;^^xsd:integer, &quot;CoNLL F1 Scores on Turkish Formal Data Sets&quot;
-&lt;http://ceur-ws.org/table/vol-1521-paper2_tab3&gt;, &quot;3&quot;^^xsd:integer, &quot;Results on Turkish Informal Data Sets&quot;
-&lt;http://ceur-ws.org/table/vol-1521-paper2_tab4&gt;, &quot;4&quot;^^xsd:integer, &quot;Results on the MSM 2013 Data Set, ConLL F1 scores&quot;
-&lt;http://ceur-ws.org/table/vol-1521-paper2_tab5&gt;, &quot;5&quot;^^xsd:integer, &quot;Results on the Ritter Data Set, ConLL F1 scores&quot;
-&lt;http://ceur-ws.org/table/vol-1521-paper2_tab6&gt;, &quot;6&quot;^^xsd:integer, &quot;Top-5 Neighbours wrt Turkish Word Embeddings&quot;
-</pre>
-
-
-		
+	
 ## Query Q2.6: Figures
 **Query:** _Identify the captions of the figures in the paper X_
 
@@ -311,64 +298,52 @@ figure-iri, figure-number, figure-caption
 Some examples of output are shown below, others can be found in the training dataset files.
 
 
-**Query Q6.8:** _Identify the captions of the figures in the paper http://ceur-ws.org/Vol-1518/paper8.pdf_
+**Query Q6.10:** _Identify the captions of the figures in the paper http://ceur-ws.org/Vol-1123/paper4.pdf_
 
 <pre>
 figure-iri, figure-number, figure-caption
-&lt;http://ceur-ws.org/figure/vol-1518-paper8_fig1&gt;, &quot;1&quot;^^xsd:integer, &quot;LAK Explorer components&quot;
-&lt;http://ceur-ws.org/figure/vol-1518-paper8_fig2&gt;, &quot;2&quot;^^xsd:integer, &quot;LAK Explorer home page&quot;
-&lt;http://ceur-ws.org/figure/vol-1518-paper8_fig3&gt;, &quot;3&quot;^^xsd:integer, &quot;Using autocomplete&quot;
-&lt;http://ceur-ws.org/figure/vol-1518-paper8_fig4&gt;, &quot;4&quot;^^xsd:integer, &quot;The search results page&quot;
-&lt;http://ceur-ws.org/figure/vol-1518-paper8_fig5&gt;, &quot;5&quot;^^xsd:integer, &quot;The search results page&quot;
-&lt;http://ceur-ws.org/figure/vol-1518-paper8_fig6&gt;, &quot;6&quot;^^xsd:integer, &quot;Browsing similar papers&quot;
-&lt;http://ceur-ws.org/figure/vol-1518-paper8_fig7&gt;, &quot;7&quot;^^xsd:integer, &quot;Visually representing similar papers&quot;
+&lt;http://ceur-ws.org/figure/vol-1123-paper4_fig1&gt;, &quot;1&quot;^^xsd:integer, &quot;EPCIS event classes as represented in EEM&quot;
+&lt;http://ceur-ws.org/figure/vol-1123-paper4_fig2&gt;, &quot;2&quot;^^xsd:integer, &quot;Business context entities, relationships and representative individuals&quot;
+&lt;http://ceur-ws.org/figure/vol-1123-paper4_fig3&gt;, &quot;3&quot;^^xsd:integer, &quot;Interlinking EPCIS event data&quot;
+&lt;http://ceur-ws.org/figure/vol-1123-paper4_fig4&gt;, &quot;4&quot;^^xsd:integer, &quot;EPCIS events, sensor installations and workflow&quot;
+&lt;http://ceur-ws.org/figure/vol-1123-paper4_fig5&gt;, &quot;5&quot;^^xsd:integer, &quot;An EEM object event representation from the tomato supply chain&quot;
 </pre>
 
-
-**Query Q6.9:** _Identify the captions of the figures in the paper http://ceur-ws.org/Vol-1518/paper9.pdf_
-
-<pre>
-figure-iri, figure-number, figure-caption
-&lt;http://ceur-ws.org/figure/vol-1518-paper9_fig1&gt;, &quot;1&quot;^^xsd:integer, &quot;Diagrammatic view of the methodological steps followed in this study.&quot;
-&lt;http://ceur-ws.org/figure/vol-1518-paper9_fig2&gt;, &quot;2&quot;^^xsd:integer, &quot;Four co-occurrence matrices constructed from the term-by-document matrix.&quot;
-&lt;http://ceur-ws.org/figure/vol-1518-paper9_fig3&gt;, &quot;3&quot;^^xsd:integer, &quot;Sampling of the output from the analysis&quot;
-</pre>
-
-
-**Query Q6.23:** _Identify the captions of the figures in the paper http://ceur-ws.org/Vol-1317/om2014_Tpaper1.pdf_
+**Query Q6.5:** _Identify the captions of the figures in the paper http://ceur-ws.org/Vol-1405/paper-02.pdf_
 
 <pre>
 figure-iri, figure-number, figure-caption
 </pre>
 
 
+## Query Q2.7: Footnotes
 
+**Query:** _Identify the footnotes in the paper X._
 
-## Query Q2.7: Funding agencies
+Participants are required to extract the footnotes from the paper. For each footnote, they are required to extract:
+* the footnote marker: the symbol used to identify the footnote in the text (usually a superscripted number)
+* the footnote body: the actual content of the footnote
+* the footnote sentence: the sentence the footnote is referred from. 
 
-**Query:** _Identify the funding agencies that funded the research presented in the paper X (or part of it)._
+The footnote sentence should be extracted as follows:
+* the footnote marker should be substituted with the sequence of characters '******'; footnote markers pointing to other footnotes should be removed
+* if the footnote marker is in a paragraph only the sentence (bounded by '.') should be extracted. The rest of the paragraph is not relevant
+* if the footnote marker is in a list item, only the content of that list item should be extracted
+* if the footnote marker is in a table cell, only the content of that cell should be extracted
 
-Participants are required to extract the funding agencies explicitly mentioned in the paper. The analysis is restricted to these agencies only.
-		 
-Each agency is identified by a name or an acronym, or both these values. All data in the paper must be extracted. Data must be copied directly from the paper, without looking at external data sources.
-		
-Funding agencies must be represented as resources in the produced dataset identified by the <tt>funding-agency-iri</tt> value.
+Footnotes must be represented as resources in the produced dataset identified by the <tt>footnote-iri</tt> value.
 
-Note: in case of papers whose research is supported by a EU project, EU Commission must not be included among the funding agencies. That is covered by query Q2.8.
-
-Punctuation, spaces, prepositions and articles in the agency name will be normalized during the evaluation process.
+The countent can be in lowercase or uppercase (it will be normalized during the evaluation). Punctuation and spaces will be normalized during the evaluation process too.
 
 Further notes:
-* for the sake of simplicity, if the paper mentions a  project without any information about its funding agency, this must not be included
-* for the same reason, the hierarchical organization of agencies is not taken into account; if a funding agency is listed as body of another funding agency (for instance, 'National Center For Advancing Translational Sciences of the National Institutes of Health') the full name has to be considered
-* the article 'the' in the funding agency name is not relevant
+* footnote markers should be reported as normal text, instead of superscript (even if it was originally formatted as superscript)
 
 		
 **Expected output format (CSV):**
 <pre>
-funding-agency-iri, funding-agency-name, funding-agency-acronym  
-&lt;IRI&gt;,rdfs:Literal,rdfs:Literal
-&lt;IRI&gt;,rdfs:Literal,rdfs:Literal
+footnote-iri, footnote-marker, footnote-body, sentence-with-footnote
+&lt;IRI&gt;,rdfs:Literal,rdfs:Literal,rdfs:Literal
+&lt;IRI&gt;,rdfs:Literal,rdfs:Literal,rdfs:Literal
 [...] 
 </pre>
 
@@ -378,19 +353,21 @@ funding-agency-iri, funding-agency-name, funding-agency-acronym
 Some examples of output are shown below, others can be found in the training dataset files.
 
 
-**Query Q7.33:** _Identify the funding agencies that supported the research presented in the paper http://ceur-ws.org/Vol-1006/paper5.pdf (or part of it)_
+**Query Q7.4:** _Identify the footnotes in the paper http://ceur-ws.org/Vol-1184/ldow2014_paper_02.pdf_
 
 <pre>
-funding-agency-iri, funding-agency-name, funding-agency-acronym
-&lt;http://ceur-ws.org/funding-agency/center-for-service-innovation&gt;, &quot;Center for Service Innovation&quot;, &quot;CSI&quot;
+footnote-iri, footnote-marker, footnote-body, sentence-with-footnote
+&lt;http://ceur-ws.org/footnote/vol-1184-ldow2014_paper_02_footnote1&gt;, &quot;1&quot;, &quot;ClueWeb, 2009, http://lemurproject.org/clueweb09.php&quot;, &quot;For instance, Cafarella et al. report 14.1 billion HTML tables in English documents in Googles's main index [4] and over 400,000 Excel spreadsheets in the Clueweb09****** crawl [5].&quot;
+&lt;http://ceur-ws.org/footnote/vol-1184-ldow2014_paper_02_footnote2&gt;, &quot;2&quot;, &quot;We use the patterns in the PATTY system [12].&quot;, &quot;We start from a list of textual patterns that are associated with each relation; such patterns are detected by automatic methods for building knowledge bases from natural language******.&quot;
 </pre>
 
 
-**Query Q7.17:** _Identify the funding agencies that supported the research presented in the paper http://ceur-ws.org/Vol-1500/paper1.pdf (or part of it)_
+
+**Query Q7.4:** _Identify the footnotes in the paper http://ceur-ws.org/Vol-1184/ldow2014_paper_02.pdf_
 
 <pre>
-funding-agency-iri, funding-agency-name, funding-agency-acronym
-&lt;http://ceur-ws.org/funding-agency/nserc&gt;, , &quot;NSERC&quot;
+footnote-iri, footnote-marker, footnote-body, sentence-with-footnote
+&lt;http://ceur-ws.org/footnote/vol-1522-badreddin2015hufamo_footnote1&gt;, &quot;1&quot;, &quot;https://zenodo.org/record/20367?ln=en#.Veuv5dNViFI&quot;, &quot;The complete raw data as well as summarised data are made publicly available****** to facilitate replication and validation of the results [17].&quot;
 </pre>
 
 
