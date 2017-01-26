@@ -25,3 +25,13 @@ dataset-iri, subject
 Some examples of output are shown below, others can be found in the training dataset files.
 DBpedia subset, 9.5
 GeoNames, 7.48
+
+**Query Q1.2:** _ Find all the results for LUBM and UOBM in paper X_
+
+
+**Expected output format (CSV):**
+<pre>
+dataset-iri, subject 
+&lt;IRI&gt;,rdfs:Literal
+[...]
+</pre>
