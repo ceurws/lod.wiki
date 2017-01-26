@@ -36,7 +36,7 @@ More details will also be provided about the (in-progress and final) evaluation.
 
 The Challenge will have six winners.  For each task we will select:
 * ''best performing tool'', given to the paper which will get the highest score in the evaluation
-* ''most original approach'', selected by the Challenge Committee with the reviewing process
+* ''best paper'', selected by the Challenge Committee
 
 ==== Best-performing tool ====
 The selection of the best-performing approach will be done mostly automatically (with exceptions defined below) by measuring precision and recall.
@@ -58,8 +58,8 @@ We reserve the right to inspect the LOD provided by the authors and to devalue a
 
 Finally, we reserve the right to run the extraction tool ourselves, and to inspect its source code. The evaluation will be initially performed on the LOD provided by the authors.
 
-==== Most original approach ====
+==== Best paper ====
 
 After a first round of review, the Program Committee and the chairs will select a number of submissions that will be invited to demo their work at ESWC.
 
-For each task, one winner for the ''most original approach'' will be selected.
+For each task, one winner for the ''best paper'' will be selected.
