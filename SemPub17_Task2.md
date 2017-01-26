@@ -108,7 +108,7 @@ List of URLs for one-time download:
    
 ### Expected output on TD2
 	
-The following ZIP file contains the expected output of all queries on all papers in the training dataset: [sempub17-T2.zip](http://diiorio.nws.cs.unibo.it/spchallenge/2017/sempub17-T2.zip)
+The following ZIP file contains the expected output of all queries on all papers in the training dataset: [sempub17-TD2.zip](http://diiorio.nws.cs.unibo.it/spchallenge/2017/sempub17-TD2.zip)
 
 The archive contains the full list of queries (in `QUERIES-LIST.csv`) and the output of each of them in a separate .csv file.
 
