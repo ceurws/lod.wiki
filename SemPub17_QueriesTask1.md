@@ -41,8 +41,8 @@ Participants are also asked to extract the fullname of each author, without any 
 **Expected output format (CSV):**
 <pre>
 dataset, subject 
-&DBpedia subset&gt;,9.5
-&GeoNames&gt;,7.48
+DBpedia subset, 9.5
+GeoNames, 7.48
 [...]
 </pre>
 
