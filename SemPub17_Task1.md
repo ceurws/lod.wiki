@@ -42,7 +42,7 @@ The final evaluation will be performed by using [SemPubEvaluator](https://github
 
 Participants are required to produce a dataset for answering the following queries.
 
-* **Q2.1 (Affiliations in a paper)**: Identify the affiliations of the authors of the paper X.
+* **Q1.1 (Affiliations in a paper)**: Identify the affiliations of the authors of the paper X.
 
 
 These queries have to be translated in SPARQL according to the [[challenge's general rules|SemPub17_GeneralRules]] and have to produce an output according to the [[detailed rules|SemPub17_QueriesTask1]].
