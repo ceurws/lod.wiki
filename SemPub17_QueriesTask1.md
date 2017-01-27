@@ -35,70 +35,76 @@ E.g.  For each dataset D of FedBench ran in paper http://ceur-ws.org/Vol-782/Goe
 
 NOTE: From the same table different values might be requested to be extracted during the evaluation but the dataset will remain the same.
 	
-Participants are also asked to extract the name of the dataset and corresponding number of its subjects in the expriments about fedbench system in tables of a given paper.
-
-	
 **Expected output format (CSV):**
 <pre>
-table-iri, dataset, subjects 
-&lt;IRI&gt;,rdfs:Literal;,xsd:decimal
-&lt;IRI&gt;,rdfs:Literal;,xsd:decimal
+dataset, subjects 
+rdfs:Literal;,xsd:decimal
+rdfs:Literal;,xsd:decimal
 [...]
 </pre>
 
-* Use the following values to run the query: X=subjects, P=http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011.pdf
+* Use the following values to run the query: 
+* X=subjects, P=http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011.pdf
 
 ### Examples in TD
     Some examples of output are shown below, others can be found in the training dataset files.
 
-    <http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011_tab1>, "DBpedia subset", "9.5"^^xsd:decimal
-    <http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011_tab1>, "GeoNames", "7.48"^^xsd:decimal
-    <http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011_tab1>, "LinkedMDB", "0.694"^^xsd:decimal
+ "DBpedia subset", "9.5"^^xsd:decimal
+ "GeoNames", "7.48"^^xsd:decimal
+ "LinkedMDB", "0.694"^^xsd:decimal
+ "Jamendo", "0.336"^^xsd:decimal
+ "New York Times", "21.7"^^xsd:decimal
+ "SW Dog Food", "12"^^xsd:decimal
+ "KEGG", "34.3"^^xsd:decimal
+ "ChEBI", "50.5"^^xsd:decimal
+ "Drugbank", "19.7"^^xsd:decimal
+ "LS3", "9054"^^xsd:decimal
+ "LS4", "3"^^xsd:decimal
+ "LS5", "393"^^xsd:decimal
+ "LS6", "28"^^xsd:decimal
+ "LS7", "144"^^xsd:decimal
 
 ## Query Q1.2: Results for certain ontologies
 **Query Q1.2:** _Find all the results for LUBM and UOBM in paper X_
 
+NOTE: From the same table different values might be requested to be extracted during the evaluation but the dataset will remain the same.
 
 **Expected output format (CSV):**
 <pre>
-table-iri, result1, result2, [...]
-&lt;IRI&gt;,rdfs:Literal;,rdfs:Literal
+benchmarks, system, DL, Axioms, Facts
+rdfs:Literal;,rdfs:Literal;,xsd:integer;,xsd:integer
 [...]
 </pre>
 
 * Use the following input information to construct the corresponding query:
-* Vol-1193/paper_52.pdf Table 1 (time for HermiT-BGP, Hydrowl)
-* Vol-1387/paper_1.pdf Table 1 (#axioms, #rules, #E-rules, #V-rules, #facts)
-* Vol-1193/paper_58.pdf Table 2 (DL, Axioms, Facts, RL Bounds, EL Lower Bound, Dependencies)
-* Vol-846/paper_40.pdf Table 2 (time for Static, Dynamic, Sampling)
-* Vol-1014/paper_40.pdf Table 1 (SQOWL2 loading T-box, classification, Building DB schema, type inference, A-box facts, facts after reasoning)
-* Vol-1193/paper_65.pdf Table 1 (ontology, rules, RDF graph, resources, triples)
+* http://ceur-ws.org/Vol-1193/paper_58.pdf
 
 ### Examples in TD
-    <http://ceur-ws.org/Vol-1193/paper_52_tab1>, "HermiT-BGP", "Hydrowl"
+"LUBM", "SHI", "93", "10^2 n"
+
 
 ## Query Q1.3: Test cases
 **Query Q1.3:** _ Which are the test cases T for OAEI in year Y? _
 
 **Expected output format (CSV):**
 <pre>
-table-iri, test case
-&lt;IRI&gt;,rdfs:Literal
+test case, year
+rdfs:Literal;,xsd:integer
 [...]
 </pre>
 
 * Run the query for Y=2016
 
 ### Examples in TD
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "benchmarks"
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "anatomy"
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "conference"
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "largebio"
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "phenotype"
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "multifarm"
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "interactive"
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "process model"
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "instance"
+ "benchmarks", "2016"^^xsd:integer
+ "anatomy", "2016"^^xsd:integer
+ "conference", "2016"^^xsd:integer
+ "largebio", "2016"^^xsd:integer
+ "phenotype", "2016"^^xsd:integer
+ "multifarm", "2016"^^xsd:integer
+ "interactive", "2016"^^xsd:integer
+ "process model", "2016"^^xsd:integer
+ "instance", "2016"^^xsd:integer
 
 ## Query Q1.4: Common test cases of two editions
 **Query Q1.4:** _ Which test cases T did all editions have in common from year Y1 to Y2? _
@@ -106,18 +112,18 @@ table-iri, test case
 
 **Expected output format (CSV):**
 <pre>
-table-iri, table-iri,, test case
-&lt;IRI&gt;,&lt;IRI&gt;,rdfs:Literal
+test case
+&lt;IRI&gt;,rdfs:Literal
 [...]
 </pre>
 
 * Run the query for Y1=2010, Y2=2013
 
 ### Examples in TD
-    <http://ceur-ws.org/Vol-689/oaei10_paper0_tab1>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab1>, "benchmark"
-    <http://ceur-ws.org/Vol-689/oaei10_paper0_tab1>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab1>, "anatomy"
-    <http://ceur-ws.org/Vol-689/oaei10_paper0_tab1>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab1>, "conference"
-    <http://ceur-ws.org/Vol-689/oaei10_paper0_tab1>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab1>, "iimdb"
+    "benchmark"
+    "anatomy"
+    "conference"
+    "iimdb"
 
 
 ## Query Q1.5: Persistant participants 
@@ -125,16 +131,16 @@ table-iri, table-iri,, test case
 
 **Expected output format (CSV):**
 <pre>
-table-iri, table-iri,, test case
-&lt;IRI&gt;,&lt;IRI&gt;,rdfs:Literal
+test case
+rdfs:Literal
 [...]
 </pre>
 
 * Run the query for Y1=2010, Y2=2013
 
 ### Examples in TD
-    <http://ceur-ws.org/Vol-689/oaei10_paper0_tab2>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab2>, "Aroma"
-    <http://ceur-ws.org/Vol-689/oaei10_paper0_tab2>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab2>, "CODI"
+"Aroma"
+"CODI"
 
 
 ## Query Q1.6: Repeated test cases 
@@ -142,15 +148,15 @@ table-iri, table-iri,, test case
 
 **Expected output format (CSV):**
 <pre>
-table-iri, table-iri,, test case
-&lt;IRI&gt;,&lt;IRI&gt;,rdfs:Literal
+ test case
+ rdfs:Literal
 [...]
 </pre>
 
 * Run the query for T=anatomy, Y1=2010, Y2=2013
 
 ### Examples in TD
-    <http://ceur-ws.org/Vol-689/oaei10_paper0_tab2>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab2>, "CODI"
+ "CODI"
 
 
 ## Query Q1.7: Information of datasets
@@ -160,16 +166,16 @@ e.g. How many entities X did test dataset D have in 2016?
 
 **Expected output format (CSV):**
 <pre>
-table-iri, dataset, entities
-&lt;IRI&gt;,rdfs:Literal;,xsd:integer
+dataset, entities
+rdfs:Literal;,xsd:integer
 [...]
 </pre>
 
 * Run the query for Y=2016
 
 ### Examples in TD
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab3>, "biblio", "209"^^xsd:integer
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab3>, "film", "284"^^xsd:integer
+ "biblio", "209"^^xsd:integer
+ "film", "284"^^xsd:integer
 
 ## Query Q1.8: Information of systems for datasets
 **Query Q1.8:** _ What was the X of system S in year Y for test dataset D? _
@@ -188,25 +194,25 @@ table-iri, system, dataset, precision
 
 ### Examples in TD
 
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "edna", "biblio", "0.35"^^xsd:decimal
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "edna", "film", "0.43"^^xsd:decimal
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "AML", "biblio", "1"^^xsd:decimal
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "CroMatcher", "biblio", "0.96"^^xsd:decimal
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "Lily", "biblio", "0.97"^^xsd:decimal
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "Lily", "film", "0.97"^^xsd:decimal
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMap", "biblio", "0.93"^^xsd:decimal
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMap", "film", "0.83"^^xsd:decimal
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMapLt", "biblio", "0.43"^^xsd:decimal
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMF", "film", "0.03"^^xsd:decimal
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMF", "biblio", "0.03"^^xsd:decimal
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMM", "film", "0.03"^^xsd:decimal
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMM", "biblio", "0.03"^^xsd:decimal
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMP", "film", "0.02"^^xsd:decimal
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMP", "biblio", "0.03"^^xsd:decimal
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "XMap", "film", "0.95"^^xsd:decimal
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "XMap", "biblio", "0.78"^^xsd:decimal
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMapBio", "film", "0.48"^^xsd:decimal
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMapBio", "biblio", "0.59"^^xsd:decimal
+  "edna", "biblio", "0.35"^^xsd:decimal
+  "edna", "film", "0.43"^^xsd:decimal
+  "AML", "biblio", "1"^^xsd:decimal
+  "CroMatcher", "biblio", "0.96"^^xsd:decimal
+  "Lily", "biblio", "0.97"^^xsd:decimal
+  "Lily", "film", "0.97"^^xsd:decimal
+  "LogMap", "biblio", "0.93"^^xsd:decimal
+  "LogMap", "film", "0.83"^^xsd:decimal
+  "LogMapLt", "biblio", "0.43"^^xsd:decimal
+  "PhenoMF", "film", "0.03"^^xsd:decimal
+  "PhenoMF", "biblio", "0.03"^^xsd:decimal
+  "PhenoMM", "film", "0.03"^^xsd:decimal
+  "PhenoMM", "biblio", "0.03"^^xsd:decimal
+  "PhenoMP", "film", "0.02"^^xsd:decimal
+  "PhenoMP", "biblio", "0.03"^^xsd:decimal
+  "XMap", "film", "0.95"^^xsd:decimal
+  "XMap", "biblio", "0.78"^^xsd:decimal
+  "LogMapBio", "film", "0.48"^^xsd:decimal
+  "LogMapBio", "biblio", "0.59"^^xsd:decimal
 
 ## Query Q1.9: Systems best performance
 **Query Q1.9:** _ Which system S in year Y had the best X ever? _
@@ -218,35 +224,35 @@ e.g. Which system S in year 2016 had the best runtime R ever?
 
 **Expected output format (CSV):**
 <pre>
-table-iri, system, runtime
-&lt;IRI&gt;,rdfs:Literal;,xsd:integer
+system, runtime
+rdfs:Literal;,xsd:integer
 [...]
 </pre>
 
 ### Examples in TD
-    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab6>, "LogMapLite", "20"^^xsd:integer
+    "LogMapLite", "20"^^xsd:integer
 
 ## Query Q1.10: All tools ever mentioned in one edition of QALD
 **Query Q1.10:** _ List the names of all systems that have ever been used in an experiment in an edition of QALD. _
 
 **Expected output format (CSV):**
 <pre>
-table-iri, system, 
-&lt;IRI&gt;,rdfs:Literal
+system, year
+rdfs:Literal;,xsd:integer
 [...]
 </pre>
 
 * Run the query for Y=2014, http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014.pdf
 
 ### Examples in TD
-    <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "Xser"
-    <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "gAnswer"
-    <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "CASIA"
-    <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "Intui3"
-    <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "ISOFT"
-    <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "RO_FII"
-    <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab2>, "GFMed"
-    <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab2>, "POMELO"
+   "Xser", "2014"^^xsd:integer
+   "gAnswer", "2014"^^xsd:integer
+   "CASIA", "2014"^^xsd:integer
+   "Intui3", "2014"^^xsd:integer
+   "ISOFT", "2014"^^xsd:integer
+   "RO_FII", "2014"^^xsd:integer
+   "GFMed", "2014"^^xsd:integer
+   "POMELO", "2014"^^xsd:integer
 
 ## Query Q1.11: All tools ever mentioned in one edition of QALD
 **Query Q1.11:** _ For Multilingual QA in the QALD challenge, what system in what edition had the best precision, and what system in what edition had the worst recall?
@@ -254,13 +260,13 @@ table-iri, system,
 
 **Expected output format (CSV):**
 <pre>
-table-iri, system, year of best precision, table-iri, year of worst recall, 
-&lt;IRI&gt;,rdfs:Literal;,xsd:integer;,&lt;IRI&gt;,xsd:integer
+system, year of best precision , year of worst recall, 
+rdfs:Literal;,xsd:integer;,&lt;IRI&gt;,xsd:integer
 [...]
 </pre>
 
 * Run the query for Y=2013, Y=2014, Y=2015, Y=2015
 
 ### Examples in TD
-    "Xser", <http://ceur-ws.org/Vol-1391/173-CR_tab1>, "2015"^^xsd:integer, <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "2014"^^xsd:integer
-    "qAnswer", <http://ceur-ws.org/Vol-1391/173-CR_tab1>, "2015"^^xsd:integer, <http://ceur-ws.org/Vol-1391/173-CR_tab1>, "2015"^^xsd:integer
+    "Xser", "2015"^^xsd:integer, "2014"^^xsd:integer
+    "qAnswer", "2015"^^xsd:integer, "2015"^^xsd:integer
