@@ -80,15 +80,17 @@ Triple Pattern Fragments: http://data.linkeddatafragments.org/springer
 
 ## Queries
 
-Participants are required to produce a dataset for answering the following queries.
+Participants are required to produce a dataset for answering the following queries:
 
-*
-*
-*
-*
-*
-*
-*
-* 
+* Q3.1: Same person - Multiple URIs
+* Q3.2: Same conference - Multiple URIs
+* Q3.3: Same cited paper - Multiple URIs
+* Q3.4: Same people - Different URIs in CEUR-WS subsets
+* Q3.5: Same workshops in the CEUR-WS and Colinda datasets
+* Q3.6: Same workshops in the CEUR-WS and DBLP datasets
+* Q3.7: Same people in the CEUR-WS and DBLP datasets
+* Q3.8: Cited papers in CEUR dataset presented at conferences of Springer dataset
 
-These queries have to be translated in SPARQL according to the [[challenge's general rules|SemPub17_GeneralRules]] and have to produce an output according to the [[detailed rules|SemPub17_QueriesTask3]].
+More details are available at [[detailed rules|SemPub17_QueriesTask3]]. The same page describes to rules which the output of each query should be compliant to.
+
+These queries have to be translated in SPARQL according to the [[challenge's general rules|SemPub17_GeneralRules]].
