@@ -8,7 +8,7 @@ Participants are required to extract information from the tables of the papers (
 
 ## Data Source
 
-blabla
+
 
 Datasets can be downloaded here:
 
@@ -23,7 +23,7 @@ List of URLs for one-time download:
    
 ### Expected output on TD1
 	
-The following ZIP file contains the expected output of all queries on all papers in the training dataset: [sempub17-TD2.zip](http://diiorio.nws.cs.unibo.it/spchallenge/2017/sempub17-TD2.zip)
+The following ZIP file contains the expected output of all queries on all papers in the training dataset: [sempub17-TD1.zip](http://diiorio.nws.cs.unibo.it/spchallenge/2017/sempub17-TD1.zip)
 
 The archive contains the full list of queries (in `QUERIES-LIST.csv`) and the output of each of them in a separate .csv file.
 
@@ -31,7 +31,7 @@ For each query there is an entry in `QUERIES-LIST.csv` indicating the identifier
 
 | QueryID | Natural language description                                                                 | CSV output file|
 |---------|----------------------------------------------------------------------------------------------|----------|
-| Q1.1    | Identify the affiliations of the authors of the paper http://ceur-ws.org/Vol-1006/paper2.pdf | Q1.1.csv |
+| Q1.1    | For each dataset D of FedBench in paper P, find the number of subjects X: X=subjects, P=http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011.pdf| Q1.1.csv |
 
 
 ### Evalation dataset ED1
@@ -42,7 +42,7 @@ The final evaluation will be performed by using [SemPubEvaluator](https://github
 
 Participants are required to produce a dataset for answering the following queries.
 
-* **Q1.1 (Affiliations in a paper)**: Identify the affiliations of the authors of the paper X.
+* **Q1.1 (Subjects of a dataset in a paper)**: For each dataset D of FedBench in paper P, find the number of subjects X.
 
 
 These queries have to be translated in SPARQL according to the [[challenge's general rules|SemPub17_GeneralRules]] and have to produce an output according to the [[detailed rules|SemPub17_QueriesTask1]].
