@@ -12,7 +12,8 @@ E.g.  For each dataset D of FedBench ran in paper http://ceur-ws.org/Vol-782/Goe
 NOTE: From the same table different values might be requested to be extracted during the evaluation but the dataset will remain the same.
 	
 Participants are also asked to extract the name of the dataset and corresponding number of its subjects in the expriments about fedbench system in tables of a given paper.
-		
+
+	
 **Expected output format (CSV):**
 <pre>
 table-iri, dataset, subjects 
@@ -21,9 +22,11 @@ table-iri, dataset, subjects
 [...]
 </pre>
 
-### Examples in TD
+* Use the following values to run the query: X=subjects, P=http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011.pdf
 
+### Examples in TD
     Some examples of output are shown below, others can be found in the training dataset files.
+
     <http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011_tab1>, "DBpedia subset", "9.5"^^xsd:float
     <http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011_tab1>, "GeoNames", "7.48"^^xsd:float
     <http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011_tab1>, "LinkedMDB", "0.694"^^xsd:float
@@ -39,12 +42,19 @@ table-iri, result1, result2, [...]
 [...]
 </pre>
 
+* Use the following input information to construct the corresponding query:
+* Vol-1193/paper_52.pdf Table 1 (time for HermiT-BGP, Hydrowl)
+* Vol-1387/paper_1.pdf Table 1 (#axioms, #rules, #E-rules, #V-rules, #facts)
+* Vol-1193/paper_58.pdf Table 2 (DL, Axioms, Facts, RL Bounds, EL Lower Bound, Dependencies)
+* Vol-846/paper_40.pdf Table 2 (time for Static, Dynamic, Sampling)
+* Vol-1014/paper_40.pdf Table 1 (SQOWL2 loading T-box, classification, Building DB schema, type inference, A-box facts, facts after reasoning)
+* Vol-1193/paper_65.pdf Table 1 (ontology, rules, RDF graph, resources, triples)
+
 ### Examples in TD
     <http://ceur-ws.org/Vol-1193/paper_52_tab1>, "HermiT-BGP", "Hydrowl"
 
 ## Query Q1.3: Test cases
 **Query Q1.3:** _ Which are the test cases T for OAEI in year Y? _
-
 
 **Expected output format (CSV):**
 <pre>
@@ -52,6 +62,8 @@ table-iri, test case
 &lt;IRI&gt;,rdfs:Literal
 [...]
 </pre>
+
+* Run the query for Y=2016
 
 ### Examples in TD
     <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "benchmarks"
@@ -64,7 +76,6 @@ table-iri, test case
     <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "process model"
     <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "instance"
 
-
 ## Query Q1.4: Common test cases of two editions
 **Query Q1.4:** _ Which test cases T did all editions have in common from year Y1 to Y2? _
 
@@ -76,6 +87,8 @@ table-iri, table-iri,, test case
 [...]
 </pre>
 
+* Run the query for Y1=2010, Y2=2013
+
 ### Examples in TD
     <http://ceur-ws.org/Vol-689/oaei10_paper0_tab1>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab1>, "benchmark"
     <http://ceur-ws.org/Vol-689/oaei10_paper0_tab1>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab1>, "anatomy"
@@ -86,13 +99,14 @@ table-iri, table-iri,, test case
 ## Query Q1.5: Persistant participants 
 **Query Q1.5:** _ Which participants P participated in all editions from Y1 to Y2? _
 
-
 **Expected output format (CSV):**
 <pre>
 table-iri, table-iri,, test case
 &lt;IRI&gt;,&lt;IRI&gt;,rdfs:Literal
 [...]
 </pre>
+
+* Run the query for Y1=2010, Y2=2013
 
 ### Examples in TD
     <http://ceur-ws.org/Vol-689/oaei10_paper0_tab2>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab2>, "Aroma"
@@ -102,13 +116,14 @@ table-iri, table-iri,, test case
 ## Query Q1.6: Repeated test cases 
 **Query Q1.6:** _ Which participants P have addressed test case T for every edition from Y1 to Y2? _
 
-
 **Expected output format (CSV):**
 <pre>
 table-iri, table-iri,, test case
 &lt;IRI&gt;,&lt;IRI&gt;,rdfs:Literal
 [...]
 </pre>
+
+* Run the query for T=anatomy, Y1=2010, Y2=2013
 
 ### Examples in TD
     <http://ceur-ws.org/Vol-689/oaei10_paper0_tab2>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab2>, "CODI"
@@ -126,6 +141,8 @@ table-iri, dataset, entities
 [...]
 </pre>
 
+* Run the query for Y=2016
+
 ### Examples in TD
     <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab3>, "biblio", "209"^^xsd:integer
     <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab3>, "film", "284"^^xsd:integer
@@ -142,6 +159,8 @@ table-iri, system, dataset, precision
 &lt;IRI&gt;,rdfs:Literal;,rdfs:Literal;,xsd:float
 [...]
 </pre>
+
+* Run the query for X=precision, Y=2016
 
 ### Examples in TD
 
@@ -171,6 +190,8 @@ table-iri, system, dataset, precision
 (X=runtime/size/precision/F-measure/recall)
 e.g. Which system S in year 2016 had the best runtime R ever?
 
+* Run the query for X=runtime, Y=2016 on http://ceur-ws.org/Vol-1766/oaei16_paper0.pdf 
+
 **Expected output format (CSV):**
 <pre>
 table-iri, system, runtime
@@ -190,6 +211,8 @@ table-iri, system,
 &lt;IRI&gt;,rdfs:Literal
 [...]
 </pre>
+
+* Run the query for Y=2014, http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014.pdf
 
 ### Examples in TD
     <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "Xser"
@@ -211,6 +234,8 @@ table-iri, system, year of best precision, table-iri, year of worst recall,
 &lt;IRI&gt;,rdfs:Literal;,xsd:integer;,&lt;IRI&gt;,xsd:integer
 [...]
 </pre>
+
+* Run the query for Y=2013, Y=2014, Y=2015, Y=2015
 
 ### Examples in TD
     "Xser", <http://ceur-ws.org/Vol-1391/173-CR_tab1>, "2015"^^xsd:integer, <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "2014"^^xsd:integer
