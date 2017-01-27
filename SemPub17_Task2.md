@@ -21,6 +21,7 @@ Datasets can be downloaded here:
 ### Training Dataset TD2
 
 PDF papers available in CEUR-WS.org.  Individual description given here; list of URLs for convenient one-time download below.
+The expected output on TD2 is also available below.
 
 * http://ceur-ws.org/Vol-1006/paper2.pdf 
 * http://ceur-ws.org/Vol-1116/paper6.pdf 
