@@ -76,3 +76,19 @@ data dump: http://lod.springer.com/data/dump/lodspringerdump-20170101060027728.z
 endpoint: http://lod.springer.com/sparql
 
 Triple Pattern Fragments: http://data.linkeddatafragments.org/springer
+
+
+## Queries
+
+Participants are required to produce a dataset for answering the following queries.
+
+*
+*
+*
+*
+*
+*
+*
+* 
+
+These queries have to be translated in SPARQL according to the [[challenge's general rules|SemPub17_GeneralRules]] and have to produce an output according to the [[detailed rules|SemPub17_QueriesTask3]].
