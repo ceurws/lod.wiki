@@ -6,16 +6,16 @@
 
 ## Query Q1.1: Subjects of a dataset in a paper
 **Query:** _For each dataset D of FedBench in paper P, find the number of subjects X_
+
 E.g.  For each dataset D of FedBench ran in paper http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011.pdf, find the number of triples T.
 
-####NOTE: From the same table different values might be requested to be extracted during the evaluation but the dataset will remain the same.
-
-		
-Participants are also asked to extract 
+NOTE: From the same table different values might be requested to be extracted during the evaluation but the dataset will remain the same.
+	
+Participants are also asked to extract the name of the dataset and corresponding number of its subjects in the expriments about fedbench system in tables of a given paper.
 		
 **Expected output format (CSV):**
 <pre>
-paper-iri, dataset, subjects 
+table-iri, dataset, subjects 
 &lt;IRI&gt;,rdfs:Literal;,xsd:float
 &lt;IRI&gt;,rdfs:Literal;,xsd:float
 [...]
@@ -24,15 +24,194 @@ paper-iri, dataset, subjects
 ### Examples in TD
 
 Some examples of output are shown below, others can be found in the training dataset files.
-<http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011.pdf>, "DBpedia subset", "9.5"^^xsd:float.
+<http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011_tab1>, "DBpedia subset", "9.5"^^xsd:float
+<http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011_tab1>, "GeoNames", "7.48"^^xsd:float
+<http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011_tab1>, "LinkedMDB", "0.694"^^xsd:float
 
-## Query Q1.2: Results for certain systems
+## Query Q1.2: Results for certain ontologies
 **Query Q1.2:** _Find all the results for LUBM and UOBM in paper X_
 
 
 **Expected output format (CSV):**
 <pre>
-dataset-iri, subject 
+table-iri, result1, result2, [...]
+&lt;IRI&gt;,rdfs:Literal;,rdfs:Literal
+[...]
+</pre>
+
+### Examples in TD
+<http://ceur-ws.org/Vol-1193/paper_52_tab1>, "HermiT-BGP", "Hydrowl"
+
+## Query Q1.3: Test cases
+**Query Q1.3:** _ Which are the test cases T for OAEI in year Y? _
+
+
+**Expected output format (CSV):**
+<pre>
+table-iri, test case
 &lt;IRI&gt;,rdfs:Literal
 [...]
 </pre>
+
+### Examples in TD
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "benchmarks"
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "anatomy"
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "conference"
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "largebio"
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "phenotype"
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "multifarm"
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "interactive"
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "process model"
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "instance"
+
+
+## Query Q1.4: Common test cases of two editions
+**Query Q1.4:** _ Which test cases T did all editions have in common from year Y1 to Y2? _
+
+
+**Expected output format (CSV):**
+<pre>
+table-iri, table-iri,, test case
+&lt;IRI&gt;,&lt;IRI&gt;,rdfs:Literal
+[...]
+</pre>
+
+### Examples in TD
+<http://ceur-ws.org/Vol-689/oaei10_paper0_tab1>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab1>, "benchmark"
+<http://ceur-ws.org/Vol-689/oaei10_paper0_tab1>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab1>, "anatomy"
+<http://ceur-ws.org/Vol-689/oaei10_paper0_tab1>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab1>, "conference"
+<http://ceur-ws.org/Vol-689/oaei10_paper0_tab1>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab1>, "iimdb"
+
+
+## Query Q1.5: Persistant participants 
+**Query Q1.5:** _ Which participants P participated in all editions from Y1 to Y2? _
+
+
+**Expected output format (CSV):**
+<pre>
+table-iri, table-iri,, test case
+&lt;IRI&gt;,&lt;IRI&gt;,rdfs:Literal
+[...]
+</pre>
+
+### Examples in TD
+<http://ceur-ws.org/Vol-689/oaei10_paper0_tab2>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab2>, "Aroma"
+<http://ceur-ws.org/Vol-689/oaei10_paper0_tab2>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab2>, "CODI"
+
+
+## Query Q1.6: Repeated test cases 
+**Query Q1.6:** _ Which participants P have addressed test case T for every edition from Y1 to Y2? _
+
+
+**Expected output format (CSV):**
+<pre>
+table-iri, table-iri,, test case
+&lt;IRI&gt;,&lt;IRI&gt;,rdfs:Literal
+[...]
+</pre>
+
+### Examples in TD
+<http://ceur-ws.org/Vol-689/oaei10_paper0_tab2>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab2>, "CODI"
+
+
+## Query Q1.7: Information of datasets
+**Query Q1.7:** _ How many X did test dataset D have in year Y? _
+
+e.g. How many entities X did test dataset D have in 2016?
+
+**Expected output format (CSV):**
+<pre>
+table-iri, dataset, entities
+&lt;IRI&gt;,rdfs:Literal;,xsd:integer
+[...]
+</pre>
+
+### Examples in TD
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab3>, "biblio", "209"^^xsd:integer
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab3>, "film", "284"^^xsd:integer
+
+## Query Q1.8: Information of systems for datasets
+**Query Q1.8:** _ What was the X of system S in year Y for test dataset D? _
+
+Find one of the measuere: precision/recall/F-measure.
+e.g. What was the precision of system S in year 2016 for test case T?
+
+**Expected output format (CSV):**
+<pre>
+table-iri, system, dataset, precision
+&lt;IRI&gt;,rdfs:Literal;,rdfs:Literal;,xsd:float
+[...]
+</pre>
+
+### Examples in TD
+
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "edna", "biblio", "0.35"^^xsd:float
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "edna", "film", "0.43"^^xsd:float
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "AML", "biblio", "1"^^xsd:float
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "CroMatcher", "biblio", "0.96"^^xsd:float
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "Lily", "biblio", "0.97"^^xsd:float
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "Lily", "film", "0.97"^^xsd:float
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMap", "biblio", "0.93"^^xsd:float
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMap", "film", "0.83"^^xsd:float
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMapLt", "biblio", "0.43"^^xsd:float
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMF", "film", "0.03"^^xsd:float
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMF", "biblio", "0.03"^^xsd:float
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMM", "film", "0.03"^^xsd:float
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMM", "biblio", "0.03"^^xsd:float
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMP", "film", "0.02"^^xsd:float
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMP", "biblio", "0.03"^^xsd:float
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "XMap", "film", "0.95"^^xsd:float
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "XMap", "biblio", "0.78"^^xsd:float
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMapBio", "film", "0.48"^^xsd:float
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMapBio", "biblio", "0.59"^^xsd:float
+
+## Query Q1.9: Systems best performance
+**Query Q1.9:** _ Which system S in year Y had the best X ever? _
+
+(X=runtime/size/precision/F-measure/recall)
+e.g. Which system S in year 2016 had the best runtime R ever?
+
+**Expected output format (CSV):**
+<pre>
+table-iri, system, runtime
+&lt;IRI&gt;,rdfs:Literal;,xsd:integer
+[...]
+</pre>
+
+### Examples in TD
+<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab6>, "LogMapLite", "20"^^xsd:integer
+
+## Query Q1.10: All tools ever mentioned in one edition of QALD
+**Query Q1.10:** _ List the names of all systems that have ever been used in an experiment in an edition of QALD. _
+
+**Expected output format (CSV):**
+<pre>
+table-iri, system, 
+&lt;IRI&gt;,rdfs:Literal
+[...]
+</pre>
+
+### Examples in TD
+<http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "Xser"
+<http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "gAnswer"
+<http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "CASIA"
+<http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "Intui3"
+<http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "ISOFT"
+<http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "RO_FII"
+<http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab2>, "GFMed"
+<http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab2>, "POMELO"
+
+## Query Q1.11: All tools ever mentioned in one edition of QALD
+**Query Q1.11:** _ For Multilingual QA in the QALD challenge, what system in what edition had the best precision, and what system in what edition had the worst recall?
+ _
+
+**Expected output format (CSV):**
+<pre>
+table-iri, system, year of best precision, table-iri, year of worst recall, 
+&lt;IRI&gt;,rdfs:Literal;,xsd:integer;,&lt;IRI&gt;,xsd:integer
+[...]
+</pre>
+
+### Examples in TD
+"Xser", <http://ceur-ws.org/Vol-1391/173-CR_tab1>, "2015"^^xsd:integer, <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "2014"^^xsd:integer
+"qAnswer", <http://ceur-ws.org/Vol-1391/173-CR_tab1>, "2015"^^xsd:integer, <http://ceur-ws.org/Vol-1391/173-CR_tab1>, "2015"^^xsd:integer
