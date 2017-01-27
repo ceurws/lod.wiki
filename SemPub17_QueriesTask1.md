@@ -23,10 +23,10 @@ table-iri, dataset, subjects
 
 ### Examples in TD
 
-Some examples of output are shown below, others can be found in the training dataset files.
-<http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011_tab1>, "DBpedia subset", "9.5"^^xsd:float
-<http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011_tab1>, "GeoNames", "7.48"^^xsd:float
-<http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011_tab1>, "LinkedMDB", "0.694"^^xsd:float
+    Some examples of output are shown below, others can be found in the training dataset files.
+    <http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011_tab1>, "DBpedia subset", "9.5"^^xsd:float
+    <http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011_tab1>, "GeoNames", "7.48"^^xsd:float
+    <http://ceur-ws.org/Vol-782/GoerlitzAndStaab_COLD2011_tab1>, "LinkedMDB", "0.694"^^xsd:float
 
 ## Query Q1.2: Results for certain ontologies
 **Query Q1.2:** _Find all the results for LUBM and UOBM in paper X_
@@ -40,7 +40,7 @@ table-iri, result1, result2, [...]
 </pre>
 
 ### Examples in TD
-<http://ceur-ws.org/Vol-1193/paper_52_tab1>, "HermiT-BGP", "Hydrowl"
+    <http://ceur-ws.org/Vol-1193/paper_52_tab1>, "HermiT-BGP", "Hydrowl"
 
 ## Query Q1.3: Test cases
 **Query Q1.3:** _ Which are the test cases T for OAEI in year Y? _
@@ -54,15 +54,15 @@ table-iri, test case
 </pre>
 
 ### Examples in TD
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "benchmarks"
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "anatomy"
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "conference"
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "largebio"
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "phenotype"
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "multifarm"
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "interactive"
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "process model"
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "instance"
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "benchmarks"
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "anatomy"
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "conference"
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "largebio"
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "phenotype"
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "multifarm"
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "interactive"
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "process model"
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab1>, "instance"
 
 
 ## Query Q1.4: Common test cases of two editions
@@ -77,10 +77,10 @@ table-iri, table-iri,, test case
 </pre>
 
 ### Examples in TD
-<http://ceur-ws.org/Vol-689/oaei10_paper0_tab1>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab1>, "benchmark"
-<http://ceur-ws.org/Vol-689/oaei10_paper0_tab1>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab1>, "anatomy"
-<http://ceur-ws.org/Vol-689/oaei10_paper0_tab1>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab1>, "conference"
-<http://ceur-ws.org/Vol-689/oaei10_paper0_tab1>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab1>, "iimdb"
+    <http://ceur-ws.org/Vol-689/oaei10_paper0_tab1>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab1>, "benchmark"
+    <http://ceur-ws.org/Vol-689/oaei10_paper0_tab1>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab1>, "anatomy"
+    <http://ceur-ws.org/Vol-689/oaei10_paper0_tab1>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab1>, "conference"
+    <http://ceur-ws.org/Vol-689/oaei10_paper0_tab1>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab1>, "iimdb"
 
 
 ## Query Q1.5: Persistant participants 
@@ -95,8 +95,8 @@ table-iri, table-iri,, test case
 </pre>
 
 ### Examples in TD
-<http://ceur-ws.org/Vol-689/oaei10_paper0_tab2>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab2>, "Aroma"
-<http://ceur-ws.org/Vol-689/oaei10_paper0_tab2>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab2>, "CODI"
+    <http://ceur-ws.org/Vol-689/oaei10_paper0_tab2>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab2>, "Aroma"
+    <http://ceur-ws.org/Vol-689/oaei10_paper0_tab2>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab2>, "CODI"
 
 
 ## Query Q1.6: Repeated test cases 
@@ -111,7 +111,7 @@ table-iri, table-iri,, test case
 </pre>
 
 ### Examples in TD
-<http://ceur-ws.org/Vol-689/oaei10_paper0_tab2>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab2>, "CODI"
+    <http://ceur-ws.org/Vol-689/oaei10_paper0_tab2>, <http://ceur-ws.org/Vol-1111/oaei13_paper0_tab2>, "CODI"
 
 
 ## Query Q1.7: Information of datasets
@@ -127,8 +127,8 @@ table-iri, dataset, entities
 </pre>
 
 ### Examples in TD
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab3>, "biblio", "209"^^xsd:integer
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab3>, "film", "284"^^xsd:integer
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab3>, "biblio", "209"^^xsd:integer
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab3>, "film", "284"^^xsd:integer
 
 ## Query Q1.8: Information of systems for datasets
 **Query Q1.8:** _ What was the X of system S in year Y for test dataset D? _
@@ -145,25 +145,25 @@ table-iri, system, dataset, precision
 
 ### Examples in TD
 
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "edna", "biblio", "0.35"^^xsd:float
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "edna", "film", "0.43"^^xsd:float
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "AML", "biblio", "1"^^xsd:float
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "CroMatcher", "biblio", "0.96"^^xsd:float
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "Lily", "biblio", "0.97"^^xsd:float
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "Lily", "film", "0.97"^^xsd:float
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMap", "biblio", "0.93"^^xsd:float
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMap", "film", "0.83"^^xsd:float
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMapLt", "biblio", "0.43"^^xsd:float
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMF", "film", "0.03"^^xsd:float
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMF", "biblio", "0.03"^^xsd:float
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMM", "film", "0.03"^^xsd:float
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMM", "biblio", "0.03"^^xsd:float
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMP", "film", "0.02"^^xsd:float
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMP", "biblio", "0.03"^^xsd:float
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "XMap", "film", "0.95"^^xsd:float
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "XMap", "biblio", "0.78"^^xsd:float
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMapBio", "film", "0.48"^^xsd:float
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMapBio", "biblio", "0.59"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "edna", "biblio", "0.35"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "edna", "film", "0.43"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "AML", "biblio", "1"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "CroMatcher", "biblio", "0.96"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "Lily", "biblio", "0.97"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "Lily", "film", "0.97"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMap", "biblio", "0.93"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMap", "film", "0.83"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMapLt", "biblio", "0.43"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMF", "film", "0.03"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMF", "biblio", "0.03"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMM", "film", "0.03"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMM", "biblio", "0.03"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMP", "film", "0.02"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "PhenoMP", "biblio", "0.03"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "XMap", "film", "0.95"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "XMap", "biblio", "0.78"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMapBio", "film", "0.48"^^xsd:float
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab4>, "LogMapBio", "biblio", "0.59"^^xsd:float
 
 ## Query Q1.9: Systems best performance
 **Query Q1.9:** _ Which system S in year Y had the best X ever? _
@@ -179,7 +179,7 @@ table-iri, system, runtime
 </pre>
 
 ### Examples in TD
-<http://ceur-ws.org/Vol-1766/oaei16_paper0_tab6>, "LogMapLite", "20"^^xsd:integer
+    <http://ceur-ws.org/Vol-1766/oaei16_paper0_tab6>, "LogMapLite", "20"^^xsd:integer
 
 ## Query Q1.10: All tools ever mentioned in one edition of QALD
 **Query Q1.10:** _ List the names of all systems that have ever been used in an experiment in an edition of QALD. _
@@ -192,14 +192,14 @@ table-iri, system,
 </pre>
 
 ### Examples in TD
-<http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "Xser"
-<http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "gAnswer"
-<http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "CASIA"
-<http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "Intui3"
-<http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "ISOFT"
-<http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "RO_FII"
-<http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab2>, "GFMed"
-<http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab2>, "POMELO"
+    <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "Xser"
+    <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "gAnswer"
+    <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "CASIA"
+    <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "Intui3"
+    <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "ISOFT"
+    <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "RO_FII"
+    <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab2>, "GFMed"
+    <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab2>, "POMELO"
 
 ## Query Q1.11: All tools ever mentioned in one edition of QALD
 **Query Q1.11:** _ For Multilingual QA in the QALD challenge, what system in what edition had the best precision, and what system in what edition had the worst recall?
@@ -213,5 +213,5 @@ table-iri, system, year of best precision, table-iri, year of worst recall,
 </pre>
 
 ### Examples in TD
-"Xser", <http://ceur-ws.org/Vol-1391/173-CR_tab1>, "2015"^^xsd:integer, <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "2014"^^xsd:integer
-"qAnswer", <http://ceur-ws.org/Vol-1391/173-CR_tab1>, "2015"^^xsd:integer, <http://ceur-ws.org/Vol-1391/173-CR_tab1>, "2015"^^xsd:integer
+    "Xser", <http://ceur-ws.org/Vol-1391/173-CR_tab1>, "2015"^^xsd:integer, <http://ceur-ws.org/Vol-1180/CLEF2014wn-QA-UngerEt2014_tab1>, "2014"^^xsd:integer
+    "qAnswer", <http://ceur-ws.org/Vol-1391/173-CR_tab1>, "2015"^^xsd:integer, <http://ceur-ws.org/Vol-1391/173-CR_tab1>, "2015"^^xsd:integer
