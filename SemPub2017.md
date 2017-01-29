@@ -2,7 +2,7 @@
 
 … co-located with: <a href="http://2017.eswc-conferences.org">Extended Semantic Web Conference 2017</a>.
 ###Latest News
-* January 27, 2017: Publication of tasks, rules and queries description
+* January 29, 2017: Publication of tasks, rules and queries description
 * February 10, 2017: Publication of the evaluation tool
 * March 10, 2017: Paper submission (5 page document)
 
@@ -83,8 +83,8 @@ Six winners will be selected from those teams who participate in the challenge a
 
 ###IMPORTANT DATES
 
-* January 27, 2017: Publication of tasks, rules and queries description
-* January 27, 2017: Publication of the training dataset
+* January 29, 2017: Publication of tasks, rules and queries description
+* January 29, 2017: Publication of the training dataset
 * February 10, 2017: Publication of the evaluation tool
 * March 10, 2017: Paper submission (5 page document)
 * April 7, 2017: Notification and invitation to submit task results    
