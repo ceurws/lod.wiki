@@ -58,6 +58,7 @@ Triple Pattern Fragments: http://data.linkeddatafragments.org/dblp
 Scholarlydata dataset is a refactoring of the Semantic Web Dog Food (SWDF)
 
 homepage: http://www.scholarlydata.org/
+
 data dump: 
 http://www.scholarlydata.org/dumps/workshops/simple/ AND http://www.scholarlydata.org/dumps/conferences/simple/ 
 
