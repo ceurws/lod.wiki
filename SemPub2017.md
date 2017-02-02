@@ -98,6 +98,7 @@ Six winners will be selected from those teams who participate in the challenge a
 
 
 ###PROGRAM COMMITTEE
+* Aliaksandr Birukou, Springer Verlag, Heidelberg, Germany
 * Maxim Kolchin, ITMO University, Saint-Petersburg, Russia
 * Axel-Cyrille Ngonga Ngomo, University of Leipzig, Germany
 * Ruben Verborgh, Ghent University – imec
