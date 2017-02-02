@@ -5,7 +5,7 @@
 … co-located with: <a href="http://2017.eswc-conferences.org">Extended Semantic Web Conference 2017</a>.
 ###Latest News
 * February 2, 2017: Publication of tasks, rules and queries description
-* March 10, 2017: Paper submission (5 page document)
+* March 10, 2017: First paper submission (5 page document)
 
 ### Motivation and objectives
 
