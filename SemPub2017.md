@@ -97,7 +97,7 @@ Six winners will be selected from those teams who participate in the challenge a
 * June 30, 2017: Camera ready paper for challenges post-proceedings (12 pages document)
 
 
-###COMMITTEE
+###PROGRAM COMMITTEE
 * Maxim Kolchin, ITMO University, Saint-Petersburg, Russia
 * Axel-Cyrille Ngonga Ngomo, University of Leipzig, Germany
 * Ruben Verborgh, Ghent University – imec
