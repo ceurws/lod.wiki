@@ -95,3 +95,14 @@ Six winners will be selected from those teams who participate in the challenge a
 * May 13, 2017: Results submission
 * May 30 - June 1: Challenge days
 * June 30, 2017: Camera ready paper for challenges post-proceedings (12 pages document)
+
+
+###COMMITTEE
+* Maxim Kolchin, ITMO University, Saint-Petersburg, Russia
+* Axel-Cyrille Ngonga Ngomo, University of Leipzig, Germany
+* Ruben Verborgh, Ghent University – imec
+* Vladimir Alexiev - Ontotext
+* Tom De Nies, Ghent University - imec
+* Francesco Osborne, Knowledge Media institute (KMi)
+
+We are inviting further members.
