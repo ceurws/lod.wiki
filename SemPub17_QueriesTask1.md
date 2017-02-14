@@ -64,27 +64,8 @@ rdfs:Literal;,xsd:decimal
  "LS6", "28"^^xsd:decimal
  "LS7", "144"^^xsd:decimal
 
-## Query Q1.2: Results for certain ontologies
-**Query Q1.2:** _Find all the results for LUBM and UOBM in paper X_
-
-NOTE: From the same table different values might be requested to be extracted during the evaluation but the dataset will remain the same.
-
-**Expected output format (CSV):**
-<pre>
-benchmarks, system, DL, Axioms, Facts
-rdfs:Literal;,rdfs:Literal;,xsd:integer;,xsd:integer
-[...]
-</pre>
-
-* Use the following input information to construct the corresponding query:
-* http://ceur-ws.org/Vol-1193/paper_58.pdf
-
-### Examples in TD
-"LUBM", "SHI", "93", "10^2 n"
-
-
-## Query Q1.3: Test cases
-**Query Q1.3:** _ Which are the test cases T for OAEI in year Y? _
+## Query Q1.2: Test cases
+**Query Q1.2:** _ Which are the test cases T for OAEI in year Y? _
 
 **Expected output format (CSV):**
 <pre>
@@ -106,8 +87,8 @@ rdfs:Literal;,xsd:integer
  "process model", "2016"^^xsd:integer
  "instance", "2016"^^xsd:integer
 
-## Query Q1.4: Common test cases of two editions
-**Query Q1.4:** _ Which test cases T did all editions have in common from year Y1 to Y2? _
+## Query Q1.3: Common test cases of two editions
+**Query Q1.3:** _ Which test cases T did all editions have in common from year Y1 to Y2? _
 
 
 **Expected output format (CSV):**
@@ -126,8 +107,8 @@ test case
     "iimdb"
 
 
-## Query Q1.5: Persistant participants 
-**Query Q1.5:** _ Which participants P participated in all editions from Y1 to Y2? _
+## Query Q1.4: Persistant participants 
+**Query Q1.4:** _ Which participants P participated in all editions from Y1 to Y2? _
 
 **Expected output format (CSV):**
 <pre>
@@ -143,8 +124,8 @@ rdfs:Literal
 "CODI"
 
 
-## Query Q1.6: Repeated test cases 
-**Query Q1.6:** _ Which participants P have addressed test case T for every edition from Y1 to Y2? _
+## Query Q1.5: Repeated test cases 
+**Query Q1.5:** _ Which participants P have addressed test case T for every edition from Y1 to Y2? _
 
 **Expected output format (CSV):**
 <pre>
@@ -159,8 +140,8 @@ rdfs:Literal
  "CODI"
 
 
-## Query Q1.7: Information of datasets
-**Query Q1.7:** _ How many X did test dataset D have in year Y? _
+## Query Q1.6: Information of datasets
+**Query Q1.6:** _ How many X did test dataset D have in year Y? _
 
 e.g. How many entities X did test dataset D have in 2016?
 
@@ -177,8 +158,8 @@ rdfs:Literal;,xsd:integer
  "biblio", "209"^^xsd:integer
  "film", "284"^^xsd:integer
 
-## Query Q1.8: Information of systems for datasets
-**Query Q1.8:** _ What was the X of system S in year Y for test dataset D? _
+## Query Q1.7: Information of systems for datasets
+**Query Q1.7:** _ What was the X of system S in year Y for test dataset D? _
 
 Find one of the measuere: precision/recall/F-measure.
 e.g. What was the precision of system S in year 2016 for test case T?
@@ -214,8 +195,8 @@ table-iri, system, dataset, precision
   "LogMapBio", "film", "0.48"^^xsd:decimal
   "LogMapBio", "biblio", "0.59"^^xsd:decimal
 
-## Query Q1.9: Systems best performance
-**Query Q1.9:** _ Which system S in year Y had the best X ever? _
+## Query Q1.8: Systems best performance
+**Query Q1.8:** _ Which system S in year Y had the best X ever? _
 
 (X=runtime/size/precision/F-measure/recall)
 e.g. Which system S in year 2016 had the best runtime R ever?
@@ -232,8 +213,8 @@ rdfs:Literal;,xsd:integer
 ### Examples in TD
     "LogMapLite", "20"^^xsd:integer
 
-## Query Q1.10: All tools ever mentioned in one edition of QALD
-**Query Q1.10:** _ List the names of all systems that have ever been used in an experiment in an edition of QALD. _
+## Query Q1.9: All tools ever mentioned in one edition of QALD
+**Query Q1.9:** _ List the names of all systems that have ever been used in an experiment in an edition of QALD. _
 
 **Expected output format (CSV):**
 <pre>
@@ -254,8 +235,8 @@ rdfs:Literal;,xsd:integer
    "GFMed", "2014"^^xsd:integer
    "POMELO", "2014"^^xsd:integer
 
-## Query Q1.11: All tools ever mentioned in one edition of QALD
-**Query Q1.11:** _ For Multilingual QA in the QALD challenge, what system in what edition had the best precision, and what system in what edition had the worst recall?
+## Query Q1.10: All tools ever mentioned in one edition of QALD
+**Query Q1.10:** _ For Multilingual QA in the QALD challenge, what system in what edition had the best precision, and what system in what edition had the worst recall?
  _
 
 **Expected output format (CSV):**
