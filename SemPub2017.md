@@ -4,6 +4,9 @@
 
 … co-located with: <a href="http://2017.eswc-conferences.org">Extended Semantic Web Conference 2017</a>.
 ###Latest News
+
+* The Third SemWebEval Challenge proceedings ([Springer](http://link.springer.com/book/10.1007%2F978-3-319-46565-4)) will be available free of charge until 17 March
+
 * February 2, 2017: Publication of tasks, rules and queries description
 * March 10, 2017: First paper submission (5 page document)
 
