@@ -5,9 +5,9 @@
 … co-located with: <a href="http://2017.eswc-conferences.org">Extended Semantic Web Conference 2017</a>.
 ###Latest News
 
-* EXTENDED DEADLINE: March 20, 2017: First paper submission (5 page document)
+* **EXTENDED DEADLINE: March 20, 2017: First paper submission (5 page document)**
 
-* Evaluation tool available at [SemPubEvaluator](https://github.com/angelobo/SemPubEvaluator)
+* **Evaluation tool available at [SemPubEvaluator](https://github.com/angelobo/SemPubEvaluator)**
 
 * Access to the [Third SemWebEval Challenge proceedings](http://2016.eswc-conferences.org/) will be enabled shortly (free of charge) until 17 March. Please use the link to check the submissions of last year. 
 
@@ -92,8 +92,8 @@ Six winners will be selected from those teams who participate in the challenge a
 
 * February 2, 2017: Publication of tasks, rules and queries description
 * February 2, 2017: Publication of the training dataset
-* February 15, 2017: Publication of the evaluation tool
-* March 10, 2017: Paper submission (5 page document)
+* March 7, 2017: Publication of the evaluation tool  /*** delayed ***/
+* March 20, 2017: Paper submission (5 page document)  /*** extended deadline ***/
 * April 7, 2017: Notification and invitation to submit task results    
 * April 7, 2017: Test data (and other participation tools) published
 * April 23, 2017: Conference camera-ready papers submission (5-page document)
