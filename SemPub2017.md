@@ -5,11 +5,14 @@
 … co-located with: <a href="http://2017.eswc-conferences.org">Extended Semantic Web Conference 2017</a>.
 ###Latest News
 
+* EXTENDED DEADLINE: March 20, 2017: First paper submission (5 page document)
+
+* Evaluation tool available at [SemPubEvaluator](https://github.com/angelobo/SemPubEvaluator)
+
 * Access to the [Third SemWebEval Challenge proceedings](http://2016.eswc-conferences.org/) will be enabled shortly (free of charge) until 17 March. Please use the link to check the submissions of last year. 
 
 * February 2, 2017: Publication of tasks, rules and queries description
-* March 10, 2017: First paper submission (5 page document)
-
+ 
 ### Motivation and objectives
 
 As in 2016, 2015 and 2014, the goal is to facilitate measuring the excellence of papers, people and scientific venues by data analysis. Instead of considering publication venues as single and independent units, we focus on their explicit and implicit connections, interlinking and evolution.  We achieve that thanks to the primary data source we are using, which is highly relevant for computer science: the CEUR-WS.org workshop proceedings, which have accumulated 1,800 proceedings volumes with around 30,000 papers over 20 years and thus covers the majority of workshops in computer science. We go beyond the tasks of the 2016 challenge in two ways: (1) refining and extending the set of quality-related data to be extracted and (2) linking and exploiting existing Linked Open Data sources about authors, publications, topics, events, and communities. The best data produced in the 2017 challenge will be published at CEUR-WS.org or in a separate LOD, interlinked to the official CEUR-WS.org LOD and to the whole Linked Open Data Cloud.
