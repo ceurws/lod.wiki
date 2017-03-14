@@ -92,7 +92,7 @@ Six winners will be selected from those teams who participate in the challenge a
 
 * February 2, 2017: Publication of tasks, rules and queries description
 * February 2, 2017: Publication of the training dataset
-* March 7, 2017: Publication of the evaluation tool  /*** delayed ***/
+* March 7, 2017: Publication of the evaluation tool
 * March 20, 2017: Paper submission (5 page document)  /*** extended deadline ***/
 * April 7, 2017: Notification and invitation to submit task results    
 * April 7, 2017: Test data (and other participation tools) published
