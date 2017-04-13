@@ -94,8 +94,7 @@ Six winners will be selected from those teams who participate in the challenge a
 * February 2, 2017: Publication of the training dataset
 * March 7, 2017: Publication of the evaluation tool
 * March 20, 2017: Paper submission (5 page document)  /*** extended deadline ***/
-* April 7, 2017: Notification and invitation to submit task results    
-* April 7, 2017: Test data (and other participation tools) published
+* April 14, 2017: Notification and invitation to submit task results
 * April 23, 2017: Conference camera-ready papers submission (5-page document)
 * May 11, 2017: Publication of the evaluation dataset details
 * May 13, 2017: Results submission
