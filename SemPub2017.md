@@ -1,6 +1,6 @@
 # Semantic Publishing Challenge 2017
 
-<span style="text-color:red; color:red;"> --- CANCELED --- </span>: unfortunately due the low number of submissions we have to cancel the 2017 edition of the Semantic Publishing Challenge. Thanks to all participants and see you next year!
+_**--- CANCELED --- : unfortunately due the low number of submissions we have to cancel the 2017 edition of the Semantic Publishing Challenge. Thanks to all participants and see you next year!**_
 
 … sponsored by: <a href="http://www.springer.com/"><img src="http://www.springer.com/spcom/sites/sgw/images/logo.png" width="200px" title="Sponsored by Springer" alt="Sponsored by Springer"/></a>
 
