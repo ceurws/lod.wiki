@@ -20,7 +20,7 @@ _Most innovative approach_
 
 
 | Title                                                               | Authors| Precision|Recall|F-score|
-|---------|----------------------------------------------------------------------------------------------|----------|----------|----------|----------|
+|---------|----------------------------------------------------------------------------------------------|----------|----------|----------|
 | Information Extraction from PDF Sources based on Rule-based System using Integrated Formats  | Riaz Ahmad, Muhammad Tanvir Afzal and Muhammad Abdul Qadir. | 0.775 | 0.778 | 0.771 |
 | An Automatic Workflow for Formalization of Scholarly Articles' Structural and Semantic Elements | Bahar Sateli and René Witte. | 0.64 | 0.629 | 0.632 |	
 | Reconstructing the Logical Structure of a Scientific Publication using Machine Learning  | Stefan Klampfl and Roman Kern | 0.593 | 0.606 | 0.592 | 
