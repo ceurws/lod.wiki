@@ -10,7 +10,7 @@ This page describes the steps to run a local CEUR-WS copy using docker
 ```
 mkdir www
 cd www
-rsync -avz ceurws@mars.informatik.rwth-aachen.de:www/* .
+rsync -avz <user@host>:www/* .
 ```
 
 see e.g. https://www.tecmint.com/install-apache-web-server-in-a-docker-container/
