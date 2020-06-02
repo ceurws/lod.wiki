@@ -29,6 +29,9 @@ The links on the http://ceur-ws.org/ website are relative to http://ceur-ws.org/
 
 As of 2020-06 in some 2800 HTML files there are 2-6 hard links to http://ceur-ws.org in the HTML files. On average there a 3.8 such hard links per HTML file.
 
+#### Ideas to fix the static content "on the fly"
+* https://stackoverflow.com/questions/40133/getting-apache-to-modify-static-webpages-on-the-fly
+
 
 ### Script to analyze static links
 ```
