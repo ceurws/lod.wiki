@@ -40,6 +40,29 @@ As of 2020-06 in some 2800 HTML files there are 2-6 hard links to http://ceur-ws
 
 that allow to build a special Ubuntu 18.04 Apache 2.4 Webserver and run it against a local www ceur-wg.org copy by mounting that volume to /var/www/html  
 
+#### Steps to get docker image running
+```
+git clone https://github.com/ceurws/lod
+cd docker
+./build
+./run -s
+```
+The run script has a usage and a few options:
+```
+run -h
+./run -h
+./run [-b|--bash|-h|--help|-s|--start]
+
+-b | --bash: start a bash terminal shell within the currently running container
+-h | --help: show this usage
+-s | --start: start the docker image
+```
+so to inspect your environement you might want to run
+```
+./run -b
+```
+to check what is going on in the Ubuntu 18.04 image file
+
 
 ### Script to analyze static links
 ```
