@@ -4,7 +4,7 @@ This page describes the steps to run a local CEUR-WS copy using docker
 ### Steps
 1. get a copy of the www directory
 2. simple direct serving
-3. 
+3. fixing link handling
 
 ### get a copy of the www directory
 ```
@@ -31,6 +31,13 @@ As of 2020-06 in some 2800 HTML files there are 2-6 hard links to http://ceur-ws
 
 #### Ideas to fix the static content "on the fly"
 * https://stackoverflow.com/questions/40133/getting-apache-to-modify-static-webpages-on-the-fly
+
+#### Initial Ubuntu 18.04 LTS docker image
+* The commit https://github.com/ceurws/lod/commit/fa86d0ae7f451ef9ab2bf5627435ca95b12a9880 has three initial files
+** Dockerfile
+** build
+** run
+that allow to build a special Ubuntu 18.04 Apache 2.4 Webserver and run it against a local www ceur-wg.org copy by mounting that volume to /var/www/html  
 
 
 ### Script to analyze static links
