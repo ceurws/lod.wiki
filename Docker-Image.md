@@ -1,4 +1,9 @@
-see e.g. https://www.tecmint.com/install-apache-web-server-in-a-docker-container/
+https://github.com/ceurws/lod/issues/16 calls for a docker image to be created
+
+This page describes the steps to run a local CEUR-WS copy using docker
+### Steps
+1. get a copy of the www directory
+2. simple direct serving
 
 ### get a copy of the www directory
 ```
@@ -6,6 +11,10 @@ mkdir www
 cd www
 rsync -avz ceurws@mars.informatik.rwth-aachen.de:www/* .
 ```
+
+see e.g. https://www.tecmint.com/install-apache-web-server-in-a-docker-container/
+
+
 
 ### simple direct serving
 ```
