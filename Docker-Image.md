@@ -31,6 +31,7 @@ As of 2020-06 in some 2800 HTML files there are 2-6 hard links to http://ceur-ws
 
 #### Ideas to fix the static content "on the fly"
 * https://stackoverflow.com/questions/40133/getting-apache-to-modify-static-webpages-on-the-fly
+  * https://httpd.apache.org/docs/2.4/mod/mod_ext_filter.html
 
 #### Initial Ubuntu 18.04 LTS docker image
 * The commit https://github.com/ceurws/lod/commit/fa86d0ae7f451ef9ab2bf5627435ca95b12a9880 has three initial files:
