@@ -29,9 +29,11 @@ The links on the http://ceur-ws.org/ website are relative to http://ceur-ws.org/
 
 As of 2020-06 in some 2800 HTML files there are 2-6 hard links to http://ceur-ws.org in the HTML files. On average there a 3.8 such hard links per HTML file.
 
-#### Ideas to fix the static content "on the fly"
+#### Idea to fix the static content "on the fly"
 * https://stackoverflow.com/questions/40133/getting-apache-to-modify-static-webpages-on-the-fly
   * https://httpd.apache.org/docs/2.4/mod/mod_ext_filter.html
+
+The fix is now part of the Dockerfile there is a followup issues as mentioned in https://stackoverflow.com/questions/42160214/permission-denied-with-apache-filter
 
 #### Initial Ubuntu 18.04 LTS docker image
 * The commit https://github.com/ceurws/lod/commit/fa86d0ae7f451ef9ab2bf5627435ca95b12a9880 has three initial files:
@@ -50,12 +52,12 @@ cd docker
 ```
 The run script has a usage and a few options:
 ```
-run -h
 ./run -h
-./run [-b|--bash|-h|--help|-s|--start]
+./run [-b|--bash|-h|--help|-k|--kill|-s|--start]
 
 -b | --bash: start a bash terminal shell within the currently running container
 -h | --help: show this usage
+-k | --kill: stop the docker image
 -s | --start: start the docker image
 ```
 so to inspect your environment you might want to run
@@ -63,6 +65,15 @@ so to inspect your environment you might want to run
 ./run -b
 ```
 to check what is going on in the Ubuntu 18.04 image file
+
+When you change any of the relevant files while you have running image you might want to use the command sequence:
+```
+./build
+./run -k
+./run -s
+./run -b
+```
+and check everything from your browser and within the console opened with run -b
 
 
 ### Script to analyze static links
