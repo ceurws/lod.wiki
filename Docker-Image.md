@@ -66,14 +66,14 @@ so to inspect your environment you might want to run
 ```
 to check what is going on in the Ubuntu 18.04 image file
 
-When you change any of the relevant files while you have running image you might want to use the command sequence:
+When you change any of the relevant files while you have running container based on the current image you might want to use the command sequence:
 ```
 ./build
 ./run -k
 ./run -s
 ./run -b
 ```
-and check everything from your browser and within the console opened with run -b
+to rebuild the container, stop and remove the currently running container - restart a new container based on the current image and check everything from your browser and within the console opened with run -b.
 
 
 ### Script to analyze static links
