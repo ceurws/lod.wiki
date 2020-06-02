@@ -37,6 +37,7 @@ As of 2020-06 in some 2800 HTML files there are 2-6 hard links to http://ceur-ws
   * Dockerfile
   * build
   * run
+
 that allow to build a special Ubuntu 18.04 Apache 2.4 Webserver and run it against a local www ceur-wg.org copy by mounting that volume to /var/www/html  
 
 
