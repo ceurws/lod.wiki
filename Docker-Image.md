@@ -26,3 +26,59 @@ sudo docker run -dit --name ceur-ws -p 8880:80 -v $www:/usr/local/apache2/htdocs
 
 ### fixing link handling
 The links on the http://ceur-ws.org/ website are relative to http://ceur-ws.org/ which is also the case for the locally hosted website. So with the simple direct serving clicking any link will link to the centrally hosted http://ceur-ws.org/ website and not the local copy. We'd like to change this behaviour.
+
+As of 2020-06 in some 2800 HTML files there are 2-6 hard links to http://ceur-ws.org in the HTML files. On average there a 3.8 such hard links per HTML file.
+
+
+### Script to analyze static links
+```
+#!/bin/bash
+# WF 2020-06-02
+# script to check for external links
+nums=/tmp/ceur-ws-staticlinks.txt
+
+#
+# count the static links to the given link in all
+# html files found
+#
+getLinkCounts() {
+  local l_link="$1"
+  for h in $(find . -name "*.html")
+  do
+    grep "$l_link" "$h"  | wc -l >> $nums
+  done 
+}
+
+# see https://stackoverflow.com/a/9789898/1497139
+calcStatistics() {
+  cat $nums | awk '
+{
+   a += $1;
+   b[++i] = $1;
+}
+END {
+    m = a/NR; # mean
+    for (i in b)
+    {
+        d += (b[i]-m)^2;
+        e += (b[i]-m)^3;
+        f += (b[i]-m)^4;
+    }
+    va = d/NR; # variance
+    sd = sqrt(va); # standard deviation
+    sk = (e/NR)/sd^3; # skewness
+    ku = (f/NR)/sd^4-3; # standardized kurtosis
+    print "N,sum,mean,variance,std,SEM,skewness,kurtosis"
+    print NR "," a "," m "," va "," sd "," sd/sqrt(NR) "," sk "," ku
+}
+'
+}
+
+if [ ! -f $nums ]
+then
+  echo "getting link counts"
+  getLinkCounts  "http://ceur-ws.org" 
+fi
+wc -l $nums
+calcStatistics
+```
