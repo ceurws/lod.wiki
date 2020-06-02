@@ -27,13 +27,13 @@ sudo docker run -dit --name ceur-ws -p 8880:80 -v $www:/usr/local/apache2/htdocs
 ### fixing link handling
 The links on the http://ceur-ws.org/ website are relative to http://ceur-ws.org/ which is also the case for the locally hosted website. So with the simple direct serving clicking any link will link to the centrally hosted http://ceur-ws.org/ website and not the local copy. We'd like to change this behaviour.
 
-As of 2020-06 in some 2800 HTML files there are 2-6 hard links to http://ceur-ws.org in the HTML files. On average there a 3.8 such hard links per HTML file.
+As of 2020-06 in some 2800 HTML files there are 2-6 hard links to http://ceur-ws.org in the HTML files. On average there a 3.8 such hard links per HTML file. See "Script to analyze static links" below on  how this statistic was derived.
 
 #### Idea to fix the static content "on the fly"
 * https://stackoverflow.com/questions/40133/getting-apache-to-modify-static-webpages-on-the-fly
   * https://httpd.apache.org/docs/2.4/mod/mod_ext_filter.html
 
-The fix is now part of the Dockerfile there is a followup issue as mentioned in https://stackoverflow.com/questions/42160214/permission-denied-with-apache-filter
+The fix is now part of the Dockerfile there is a followup issue as mentioned in https://stackoverflow.com/questions/42160214/permission-denied-with-apache-filter. So for the time being the replace is hard coded in filter.conf instead of being in an external script.
 
 #### Initial Ubuntu 18.04 LTS docker image
 * The commit https://github.com/ceurws/lod/commit/fa86d0ae7f451ef9ab2bf5627435ca95b12a9880 has three initial files:
