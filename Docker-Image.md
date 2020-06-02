@@ -57,7 +57,7 @@ run -h
 -h | --help: show this usage
 -s | --start: start the docker image
 ```
-so to inspect your environement you might want to run
+so to inspect your environment you might want to run
 ```
 ./run -b
 ```
