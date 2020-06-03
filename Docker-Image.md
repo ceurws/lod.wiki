@@ -2,7 +2,7 @@ https://github.com/ceurws/lod/issues/16 calls for a docker image to be created
 
 This page describes the steps to run a local CEUR-WS copy using docker
 ### Steps
-1. get a copy of the www directory
+1. get a copy of the www and ftp directories
 2. simple direct serving
 3. fixing link handling
 
