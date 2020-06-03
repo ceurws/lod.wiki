@@ -6,11 +6,27 @@ This page describes the steps to run a local CEUR-WS copy using docker
 2. simple direct serving
 3. fixing link handling
 
-### get a copy of the www directory
+### get a copy of the www and ftp directories
+Adapt user@host in the synchronizing script below
 ```
-mkdir www
-cd www
-rsync -avz <user@host>:www/* .
+#!/bin/bash
+# WF 2020-06-03
+
+wd=$(pwd)
+for dir in www ftp
+do
+  cd $wd
+  # create the target directory if it does not exist yet
+  if [ ! -d $dir ]
+  then
+    echo "creating $dir ..."
+    mkdir $dir 
+  fi
+  cd $dir
+  # synchronize the given directory 
+  rsync -avz <user@host>:$dir/* .
+done
+
 ```
 
 see e.g. https://www.tecmint.com/install-apache-web-server-in-a-docker-container/
